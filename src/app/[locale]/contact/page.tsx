@@ -1,0 +1,66 @@
+'use client';
+
+import { useState } from 'react';
+import { PageHero } from '@/components/layout/PageHero';
+import { ContactForm } from '@/components/contact/ContactForm';
+import { QuoteForm } from '@/components/contact/QuoteForm';
+import { ContactInfo } from '@/components/contact/ContactInfo';
+import { cn } from '@/lib/utils';
+
+export default function ContactPage() {
+  const [tab, setTab] = useState<'contact' | 'quote'>('contact');
+
+  return (
+    <>
+      <PageHero
+        eyebrow="Contact Us"
+        title="Let's Start a Conversation"
+        subtitle="Send us an enquiry or request a quote. We respond within 24 hours."
+      />
+
+      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+            {/* Info column */}
+            <div>
+              <ContactInfo />
+            </div>
+
+            {/* Form column */}
+            <div className="lg:col-span-2">
+              {/* Tabs */}
+              <div className="flex bg-white rounded-xl p-1 shadow-sm border border-slate-100 mb-8 w-fit">
+                <button
+                  onClick={() => setTab('contact')}
+                  className={cn(
+                    'px-6 py-2.5 rounded-lg text-sm font-semibold transition-all',
+                    tab === 'contact'
+                      ? 'bg-primary-900 text-white shadow-md'
+                      : 'text-slate-500 hover:text-primary-900'
+                  )}
+                >
+                  General Enquiry
+                </button>
+                <button
+                  onClick={() => setTab('quote')}
+                  className={cn(
+                    'px-6 py-2.5 rounded-lg text-sm font-semibold transition-all',
+                    tab === 'quote'
+                      ? 'bg-primary-900 text-white shadow-md'
+                      : 'text-slate-500 hover:text-primary-900'
+                  )}
+                >
+                  Request a Quote
+                </button>
+              </div>
+
+              <div className="bg-white rounded-2xl p-8 shadow-sm">
+                {tab === 'contact' ? <ContactForm /> : <QuoteForm />}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

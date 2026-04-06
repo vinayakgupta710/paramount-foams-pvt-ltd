@@ -1,0 +1,63 @@
+export type CategorySlug =
+  | 'sports-fitness'
+  | 'agricultural'
+  | 'kids-education'
+  | 'insulation-thermal'
+  | 'construction-waterproofing';
+
+export interface ProductSpec {
+  label: string;
+  value: string;
+}
+
+export interface Product {
+  id: string;
+  name: string;
+  slug: string;
+  category: CategorySlug;
+  shortDescription: string;
+  description: string;
+  specs: ProductSpec[];
+  features: string[];
+  applicationSlugs: string[];
+  cataloguePdf?: string;
+  image: string;
+}
+
+export interface Category {
+  slug: CategorySlug;
+  name: string;
+  description: string;
+  image: string;
+}
+
+export interface Application {
+  id: string;
+  name: string;
+  slug: string;
+  description: string;
+  image: string;
+  linkedProductSlugs: string[];
+  useCases: string[];
+}
+
+export interface RawMaterial {
+  id: string;
+  name: string;
+  chemicalName: string;
+  role: string;
+  description: string;
+}
+
+export interface QualityStandard {
+  code: string;
+  name: string;
+  description: string;
+  type: 'in-house' | 'third-party';
+}
+
+export interface ProcessStep {
+  step: number;
+  title: string;
+  description: string;
+}

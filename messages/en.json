@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "applications": "Applications",
+    "rawMaterials": "Raw Materials",
+    "quality": "Quality & Testing",
+    "downloads": "Downloads",
+    "contact": "Contact",
+    "getQuote": "Get a Quote"
+  },
+  "hero": {
+    "headline": "Engineering Excellence in XLPE Foam",
+    "subheading": "India's trusted manufacturer of cross-linked polyethylene foam products — engineered for sports, agriculture, insulation, and construction.",
+    "ctaProducts": "Explore Products",
+    "ctaQuote": "Get a Quote"
+  },
+  "stats": {
+    "years": "Years of Experience",
+    "products": "Product Variants",
+    "clients": "Satisfied Clients",
+    "countries": "Export Countries"
+  },
+  "footer": {
+    "tagline": "Engineering Excellence in XLPE Foam",
+    "copyright": "© 2024 Paramount Foams Pvt Ltd. All rights reserved."
+  }
+}

@@ -1,0 +1,35 @@
+import { Button } from '@/components/ui/Button';
+import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { ArrowRight, MessageCircle } from 'lucide-react';
+
+export function CTAStrip() {
+  return (
+    <section className="bg-primary-900 py-16 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-4xl mx-auto text-center">
+        <ScrollReveal>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-white mb-4">
+            Ready to Place a Bulk Order?
+          </h2>
+          <p className="text-primary-200 text-lg mb-8">
+            Send us your requirements and get a competitive quote within 24 hours.
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Button href="/contact" size="lg">
+              Get a Quote
+              <ArrowRight className="w-5 h-5" />
+            </Button>
+            <a
+              href="https://wa.me/91XXXXXXXXXX"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
+            >
+              <MessageCircle className="w-5 h-5" />
+              Chat on WhatsApp
+            </a>
+          </div>
+        </ScrollReveal>
+      </div>
+    </section>
+  );
+}
