@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Inter, Sora } from 'next/font/google';
-import { getLocale } from 'next-intl/server';
+import { Navbar } from '@/components/layout/Navbar';
+import { Footer } from '@/components/layout/Footer';
 import './globals.css';
 
 const inter = Inter({
@@ -30,22 +31,13 @@ export const metadata: Metadata = {
   },
 };
 
-// Root layout: the single place where <html> and <body> are rendered.
-// Nested layouts ([locale]/layout.tsx) must NOT repeat these tags.
-export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  // getLocale() reads the locale set by next-intl middleware.
-  // Falls back to 'en' for the bare / redirect page.
-  let locale = 'en';
-  try {
-    locale = await getLocale();
-  } catch {
-    // No locale context (e.g. the root redirect page) — default to 'en'.
-  }
-
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang={locale} className={`${inter.variable} ${sora.variable} h-full`}>
+    <html lang="en" className={`${inter.variable} ${sora.variable} h-full`}>
       <body className="min-h-full flex flex-col antialiased">
-        {children}
+        <Navbar />
+        <div className="flex-1">{children}</div>
+        <Footer />
       </body>
     </html>
   );

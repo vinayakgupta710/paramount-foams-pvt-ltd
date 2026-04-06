@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { Link } from '@/i18n/navigation';
+import Link from 'next/link';
 import { CheckCircle, Download, ArrowLeft, ArrowRight } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
 import { SpecTable } from '@/components/products/SpecTable';
