@@ -2,6 +2,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { Application } from '@/types';
+import { Badge } from '@/components/ui/Badge';
+
+const INSULOGY_SLUG = 'insulation';
 
 interface ApplicationCardProps {
   application: Application;
@@ -22,8 +25,18 @@ export function ApplicationCard({ application }: ApplicationCardProps) {
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent" />
+        {application.slug === INSULOGY_SLUG && (
+          <div className="absolute top-3 left-3">
+            <span className="inline-flex items-center gap-1 bg-amber-400 text-amber-900 text-xs font-bold px-2.5 py-1 rounded-full shadow">
+              ✦ Insulogy
+            </span>
+          </div>
+        )}
       </div>
       <div className="p-5">
+        {application.slug === INSULOGY_SLUG && (
+          <Badge variant="insulogy" className="mb-2">✦ Insulogy</Badge>
+        )}
         <h3 className="font-heading font-bold text-primary-900 text-lg mb-2 group-hover:text-primary-700 transition-colors">
           {application.name}
         </h3>

@@ -2,6 +2,19 @@ import { Category } from '@/types';
 
 export const categories: Category[] = [
   {
+    slug: 'insulation-thermal',
+    name: 'Insulation & Thermal',
+    description: 'Advanced XLPE foam insulation solutions for thermal management, acoustic dampening, and fire-retardant applications.',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+    isInsulogy: true,
+  },
+  {
+    slug: 'construction-waterproofing',
+    name: 'Construction & Waterproofing',
+    description: 'Robust foam sheets for waterproofing, roofing, and floor underlayment in residential and commercial construction.',
+    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
+  },
+  {
     slug: 'sports-fitness',
     name: 'Sports & Fitness',
     description: 'High-performance XLPE foam mats and accessories engineered for professional sports, yoga, and fitness applications.',
@@ -18,18 +31,6 @@ export const categories: Category[] = [
     name: 'Kids & Education',
     description: 'Safe, colourful, non-toxic foam puzzle mats and blocks for learning environments and play areas.',
     image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
-  },
-  {
-    slug: 'insulation-thermal',
-    name: 'Insulation & Thermal',
-    description: 'Advanced XLPE foam insulation solutions for thermal management, acoustic dampening, and fire-retardant applications.',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
-  },
-  {
-    slug: 'construction-waterproofing',
-    name: 'Construction & Waterproofing',
-    description: 'Robust foam sheets for waterproofing, roofing, and floor underlayment in residential and commercial construction.',
-    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
   },
 ];
 

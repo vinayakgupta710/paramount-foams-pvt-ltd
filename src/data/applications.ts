@@ -2,6 +2,54 @@ import { Application } from '@/types';
 
 export const applications: Application[] = [
   {
+    id: 'a005',
+    name: 'Thermal & Acoustic Insulation',
+    slug: 'insulation',
+    description:
+      'XLPE foam\'s closed-cell structure gives it excellent thermal resistance and sound dampening properties, making it a versatile solution for building insulation and HVAC applications.',
+    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80',
+    linkedProductSlugs: ['acco-isolate-acoustic', 'thermo-isolate', 'fr-xpe', 'reflective-insulation'],
+    useCases: [
+      'HVAC duct and pipe insulation',
+      'Cold-room and refrigeration panels',
+      'Partition wall acoustic treatment',
+      'Under-floor and ceiling insulation',
+      'Industrial noise barriers',
+    ],
+  },
+  {
+    id: 'a006',
+    name: 'Construction',
+    slug: 'construction',
+    description:
+      'From foundation waterproofing to floor underlayment, XLPE foam plays a critical role in modern construction, offering combined moisture, thermal, and acoustic benefits in a single product.',
+    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
+    linkedProductSlugs: ['waterproofing-foam-sheet', 'roofing-sheet', 'floor-underlayment', 'acco-isolate-acoustic', 'thermo-isolate', 'reflective-insulation'],
+    useCases: [
+      'Basement and retaining wall waterproofing',
+      'Flat roof insulation and waterproofing',
+      'Floating floor underlayment',
+      'Expansion joint filler',
+      'Perimeter insulation for slabs',
+    ],
+  },
+  {
+    id: 'a008',
+    name: 'Waterproofing',
+    slug: 'waterproofing',
+    description:
+      'The inherently closed-cell nature of XLPE foam makes it a superior waterproofing material across a wide range of civil and building applications.',
+    image: 'https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80',
+    linkedProductSlugs: ['waterproofing-foam-sheet', 'roofing-sheet', 'reflective-insulation'],
+    useCases: [
+      'Below-grade foundation waterproofing',
+      'Flat and low-pitch roof membranes',
+      'Pond and water feature liners',
+      'Bathroom and kitchen wet-area isolation',
+      'Bridge expansion joints',
+    ],
+  },
+  {
     id: 'a001',
     name: 'Sports & Athletics',
     slug: 'sports',
@@ -66,38 +114,6 @@ export const applications: Application[] = [
     ],
   },
   {
-    id: 'a005',
-    name: 'Thermal & Acoustic Insulation',
-    slug: 'insulation',
-    description:
-      'XLPE foam\'s closed-cell structure gives it excellent thermal resistance and sound dampening properties, making it a versatile solution for building insulation and HVAC applications.',
-    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80',
-    linkedProductSlugs: ['acco-isolate-acoustic', 'thermo-isolate', 'fr-xpe', 'reflective-insulation'],
-    useCases: [
-      'HVAC duct and pipe insulation',
-      'Cold-room and refrigeration panels',
-      'Partition wall acoustic treatment',
-      'Under-floor and ceiling insulation',
-      'Industrial noise barriers',
-    ],
-  },
-  {
-    id: 'a006',
-    name: 'Construction',
-    slug: 'construction',
-    description:
-      'From foundation waterproofing to floor underlayment, XLPE foam plays a critical role in modern construction, offering combined moisture, thermal, and acoustic benefits in a single product.',
-    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
-    linkedProductSlugs: ['waterproofing-foam-sheet', 'roofing-sheet', 'floor-underlayment', 'acco-isolate-acoustic', 'thermo-isolate', 'reflective-insulation'],
-    useCases: [
-      'Basement and retaining wall waterproofing',
-      'Flat roof insulation and waterproofing',
-      'Floating floor underlayment',
-      'Expansion joint filler',
-      'Perimeter insulation for slabs',
-    ],
-  },
-  {
     id: 'a007',
     name: 'Automotive',
     slug: 'automotive',
@@ -111,22 +127,6 @@ export const applications: Application[] = [
       'Floor and roof liner NVH insulation',
       'Seat cushion backing',
       'Battery pack thermal management (EV)',
-    ],
-  },
-  {
-    id: 'a008',
-    name: 'Waterproofing',
-    slug: 'waterproofing',
-    description:
-      'The inherently closed-cell nature of XLPE foam makes it a superior waterproofing material across a wide range of civil and building applications.',
-    image: 'https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80',
-    linkedProductSlugs: ['waterproofing-foam-sheet', 'roofing-sheet', 'reflective-insulation'],
-    useCases: [
-      'Below-grade foundation waterproofing',
-      'Flat and low-pitch roof membranes',
-      'Pond and water feature liners',
-      'Bathroom and kitchen wet-area isolation',
-      'Bridge expansion joints',
     ],
   },
 ];

@@ -1,12 +1,13 @@
 import { cn } from '@/lib/utils';
 
-type BadgeVariant = 'primary' | 'accent' | 'surface' | 'success';
+type BadgeVariant = 'primary' | 'accent' | 'surface' | 'success' | 'insulogy';
 
 const variants: Record<BadgeVariant, string> = {
   primary: 'bg-primary-100 text-primary-900',
   accent: 'bg-accent/10 text-accent-dark',
   surface: 'bg-surface text-slate-600 border border-slate-200',
   success: 'bg-green-100 text-green-800',
+  insulogy: 'bg-amber-100 text-amber-800 border border-amber-200 font-semibold',
 };
 
 interface BadgeProps {

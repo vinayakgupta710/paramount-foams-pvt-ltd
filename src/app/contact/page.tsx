@@ -5,6 +5,7 @@ import { PageHero } from '@/components/layout/PageHero';
 import { ContactForm } from '@/components/contact/ContactForm';
 import { QuoteForm } from '@/components/contact/QuoteForm';
 import { ContactInfo } from '@/components/contact/ContactInfo';
+import { LocationsMap } from '@/components/contact/LocationsMap';
 import { cn } from '@/lib/utils';
 
 export default function ContactPage() {
@@ -61,6 +62,8 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      <LocationsMap />
     </>
   );
 }

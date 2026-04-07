@@ -33,6 +33,13 @@ export function FeaturedCategories() {
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent" />
+                  {cat.isInsulogy && (
+                    <div className="absolute top-3 left-3">
+                      <span className="inline-flex items-center gap-1 bg-amber-400 text-amber-900 text-xs font-bold px-2.5 py-1 rounded-full shadow">
+                        ✦ Insulogy
+                      </span>
+                    </div>
+                  )}
                 </div>
                 <div className="p-6">
                   <h3 className="font-heading font-bold text-lg text-primary-900 mb-2 group-hover:text-primary-700 transition-colors">

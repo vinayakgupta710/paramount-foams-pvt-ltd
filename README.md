@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Paramount Foams Pvt Ltd — Website
 
-## Getting Started
+Next.js 16 website for Paramount Foams Pvt Ltd.
 
-First, run the development server:
+---
+
+## Local development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deploying to Vercel (preview / customer review)
 
-## Learn More
+### First-time setup
 
-To learn more about Next.js, take a look at the following resources:
+**Step 1 — Push the code to GitHub**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+If the project is not already on GitHub, create a repository and push:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+git init                          # skip if already a git repo
+git add .
+git commit -m "initial commit"
+git remote add origin https://github.com/YOUR_USERNAME/paramount-foams.git
+git push -u origin master
+```
 
-## Deploy on Vercel
+**Step 2 — Create a Vercel account**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Go to [vercel.com](https://vercel.com) and sign up (free). Sign in with GitHub so Vercel can access your repositories.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Step 3 — Import the project**
+
+1. In the Vercel dashboard click **Add New → Project**
+2. Find and select the `paramount-foams` repository
+3. Leave all build settings as-is — Vercel detects Next.js automatically
+4. Click **Deploy**
+
+Vercel will build the site and give you a public URL like:
+```
+https://paramount-foams-xyz.vercel.app
+```
+
+Share this link with the customer for feedback. Every new deployment will update the same URL.
+
+---
+
+## Pushing updates (after feedback)
+
+Every `git push` to the `master` branch automatically triggers a new deployment on Vercel. No manual steps needed.
+
+```bash
+# Make your changes, then:
+git add .
+git commit -m "describe what changed"
+git push
+```
+
+Vercel builds and publishes within ~1 minute. The same preview URL updates automatically.
+
+---
+
+## Going live on a custom domain (final version)
+
+Once the customer approves the preview site:
+
+**Step 1 — Add the domain in Vercel**
+
+1. Open the project in the Vercel dashboard
+2. Go to **Settings → Domains**
+3. Enter the domain (e.g. `paramountfoams.com`) and click **Add**
+4. Vercel will show you DNS records to configure
+
+**Step 2 — Update DNS at your domain registrar**
+
+Log in to wherever the domain was purchased (GoDaddy, Namecheap, etc.) and add the records Vercel shows:
+
+| Type | Name | Value |
+|------|------|-------|
+| A | @ | 76.76.21.21 |
+| CNAME | www | cname.vercel-dns.com |
+
+DNS changes can take up to 24 hours to propagate, but usually go live within an hour.
+
+**Step 3 — SSL is automatic**
+
+Vercel provisions a free SSL certificate automatically once the DNS resolves. No extra steps needed.
+
+---
+
+## Making content updates after go-live
+
+The workflow is the same as during development — edit, commit, push:
+
+```bash
+git add .
+git commit -m "update product descriptions"
+git push
+```
+
+The live site updates within ~1 minute. Zero downtime.
+
+### Key files for common updates
+
+| What to update | File |
+|---|---|
+| Products (names, specs, descriptions) | `src/data/products.ts` |
+| Product categories | `src/data/categories.ts` |
+| Applications | `src/data/applications.ts` |
+| Office / factory addresses & map links | `src/components/contact/LocationsMap.tsx` |
+| Phone, email, WhatsApp number | `src/components/layout/Footer.tsx` and `src/components/contact/ContactInfo.tsx` |
+| Social media links | `src/components/layout/Footer.tsx` |
+| Homepage hero text | `src/components/home/HeroSection.tsx` |
