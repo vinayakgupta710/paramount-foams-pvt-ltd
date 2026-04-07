@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import { PageHero } from '@/components/layout/PageHero';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -14,6 +15,41 @@ const values = [
   { title: 'Customer Partnership', description: 'We work with wholesalers and institutions as long-term partners, not just transaction buyers.' },
   { title: 'Innovation', description: 'Continuous investment in formulation R&D and manufacturing technology keeps us ahead of the curve.' },
   { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality — every order, every time.' },
+];
+
+// Replace src values with real photos when available.
+// Recommended dimensions: 1200×800px, JPEG, <300 KB each.
+const facilityPhotos = [
+  {
+    src: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&q=80',
+    alt: 'Factory exterior — Paramount Foams manufacturing plant',
+    caption: 'Manufacturing Plant',
+    span: 'col-span-2',
+  },
+  {
+    src: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80',
+    alt: 'XLPE foam extrusion line',
+    caption: 'Extrusion Line',
+    span: '',
+  },
+  {
+    src: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80',
+    alt: 'Quality control and testing lab',
+    caption: 'QC & Testing Lab',
+    span: '',
+  },
+  {
+    src: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=800&q=80',
+    alt: 'Foam sheet cutting and finishing',
+    caption: 'Cutting & Finishing',
+    span: '',
+  },
+  {
+    src: 'https://images.unsplash.com/photo-1553413077-190dd305871c?w=800&q=80',
+    alt: 'Finished goods warehouse and dispatch',
+    caption: 'Warehouse & Dispatch',
+    span: '',
+  },
 ];
 
 const milestones = [
@@ -59,6 +95,42 @@ export default function AboutPage() {
               </p>
             </div>
           </ScrollReveal>
+        </div>
+      </section>
+
+      {/* Facility */}
+      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <ScrollReveal>
+            <SectionHeading
+              eyebrow="Our Facility"
+              title="Inside the Factory"
+              subtitle="A look at the manufacturing plant, machinery, and processes behind every Paramount Foams product."
+            />
+          </ScrollReveal>
+          <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3 auto-rows-[220px]">
+            {facilityPhotos.map((photo, i) => (
+              <ScrollReveal
+                key={photo.caption}
+                delay={i * 0.07}
+                className={photo.span === 'col-span-2' ? 'col-span-2' : ''}
+              >
+                <div className="relative h-full rounded-2xl overflow-hidden group">
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 768px) 50vw, 25vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent" />
+                  <span className="absolute bottom-3 left-4 text-white text-xs font-semibold tracking-wide">
+                    {photo.caption}
+                  </span>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
         </div>
       </section>
 

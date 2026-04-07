@@ -5,7 +5,17 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { qualityStandards, processSteps } from '@/data/quality';
-import { ShieldCheck, FlaskConical, ArrowRight } from 'lucide-react';
+import { ShieldCheck, FlaskConical, ArrowRight, Award } from 'lucide-react';
+
+// Replace these with real certificate details when available.
+// For each entry: add the actual image path to `image` (e.g. '/certificates/iso-9001.jpg')
+// and update name, issuer, and year.
+const certificates = [
+  { name: 'ISO 9001:2015', issuer: 'Quality Management System', year: '2023', image: null },
+  { name: 'BIS Certification', issuer: 'Bureau of Indian Standards — IS 12544', year: '2022', image: null },
+  { name: 'UL 94 HF-1', issuer: 'Underwriters Laboratories — Fire Retardancy', year: '2023', image: null },
+  { name: 'FMVSS 302', issuer: 'Federal Motor Vehicle Safety Standard', year: '2022', image: null },
+];
 
 export const metadata: Metadata = {
   title: 'Quality & Testing',
@@ -105,6 +115,45 @@ export default function QualityPage() {
                 </ScrollReveal>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Certificates */}
+      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <ScrollReveal>
+            <SectionHeading
+              eyebrow="Certifications"
+              title="Our Certifications"
+              subtitle="Independently verified compliance with national and international standards."
+            />
+          </ScrollReveal>
+          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {certificates.map((cert, i) => (
+              <ScrollReveal key={cert.name} delay={i * 0.08}>
+                <div className="bg-surface border border-slate-100 rounded-2xl p-6 flex flex-col items-center text-center gap-4 h-full">
+                  {/* Certificate image — swap the placeholder once files are available */}
+                  <div className="w-full aspect-[4/3] rounded-xl bg-slate-100 flex items-center justify-center overflow-hidden">
+                    {cert.image ? (
+                      // Once you have the image, replace the div above with:
+                      // <Image src={cert.image} alt={cert.name} fill className="object-contain p-4" />
+                      <span className="text-slate-400 text-xs">Certificate image</span>
+                    ) : (
+                      <div className="flex flex-col items-center gap-2 text-slate-300">
+                        <Award className="w-10 h-10" />
+                        <span className="text-xs font-medium text-slate-400">Certificate coming soon</span>
+                      </div>
+                    )}
+                  </div>
+                  <div>
+                    <p className="font-heading font-bold text-primary-900 text-sm">{cert.name}</p>
+                    <p className="text-slate-500 text-xs mt-1 leading-relaxed">{cert.issuer}</p>
+                    <p className="text-slate-400 text-xs mt-1">{cert.year}</p>
+                  </div>
+                </div>
+              </ScrollReveal>
+            ))}
           </div>
         </div>
       </section>
