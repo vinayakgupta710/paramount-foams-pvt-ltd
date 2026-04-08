@@ -9,7 +9,7 @@ export const qualityStandards: QualityStandard[] = [
   },
   {
     code: 'ISO 844',
-    name: 'Rigid Cellular Plastics   Compression Testing',
+    name: 'Rigid Cellular Plastics - Compression Testing',
     description: 'Standardised test method for determining compressive strength and modulus of rigid cellular plastics.',
     type: 'third-party',
   },
@@ -21,7 +21,7 @@ export const qualityStandards: QualityStandard[] = [
   },
   {
     code: 'ISO 1798',
-    name: 'Flexible Cellular Polymeric Materials   Tensile Strength',
+    name: 'Flexible Cellular Polymeric Materials - Tensile Strength',
     description: 'Test method for determining tensile strength and elongation at break for flexible foam products.',
     type: 'third-party',
   },

@@ -7,14 +7,14 @@ import { CheckCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about Paramount Foams Pvt Ltd   15+ years of XLPE foam manufacturing expertise across 7 product categories, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India and 8+ countries.',
+  description: 'Learn about Paramount Foams Pvt Ltd: 15+ years of XLPE foam manufacturing expertise across 7 product categories, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India and 8+ countries.',
 };
 
 const values = [
   { title: 'Quality First', description: 'Every batch is tested against IS 12544, ISO 844, ASTM D1621, BS 476, and other international standards. Third-party lab verification available on request.' },
-  { title: 'Customer Partnership', description: 'We work with wholesalers, OEM manufacturers, and institutional buyers as long-term partners   with consistent lead times and dedicated account support.' },
+  { title: 'Customer Partnership', description: 'We work with wholesalers, OEM manufacturers, and institutional buyers as long-term partners, with consistent lead times and dedicated account support.' },
   { title: 'Innovation', description: 'From our Insulogy thermal insulation sub-brand to fire protection coatings developed in collaboration with CSIR-CBRI Roorkee, we invest continuously in R&D and formulation technology.' },
-  { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality   every order, every time. What we quote is what you receive.' },
+  { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality: every order, every time. What we quote is what you receive.' },
 ];
 
 // Replace src values with real photos when available.
@@ -63,7 +63,7 @@ const milestones = [
   { year: '2015', event: 'Invested in in-house laser-imprint branding technology, enabling custom OEM logos and patterns on any foam product.' },
   { year: '2018', event: 'Launched FR-XPE fire-retardant foam for automotive and construction markets, achieving Class O (BS 476) and CBRI approval.' },
   { year: '2021', event: 'Expanded export operations to 8+ countries and introduced the Radiant Barrier Hybrid Reflective Insulation for PEB structures.' },
-  { year: '2023', event: 'Launched the Insulogy sub-brand   a dedicated range of advanced thermal and acoustic insulation products including Thermo Isolate, Acco Isolate Acoustic, NBR Elastomeric Foam, and XPE Pipe Insulation.' },
+  { year: '2023', event: 'Launched the Insulogy sub-brand, a dedicated range of advanced thermal and acoustic insulation products including Thermo Isolate, Acco Isolate Acoustic, NBR Elastomeric Foam, and XPE Pipe Insulation.' },
   { year: '2024', event: 'Introduced the ADHINS product line: synthetic rubber adhesives, UV-protective coatings, intumescent fire paint (CSIR-CBRI technology), and food-grade duct sealant.' },
   { year: '2025', event: 'Expanded into Automotive & OEM with Prothin Foam, and Railway & Transit applications with EN 45545-2 and IMO-compliant insulation solutions. Now 27+ products across 7 categories.' },
 ];
@@ -74,7 +74,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="Our Story"
         title="15+ Years of Foam Engineering"
-        subtitle="From a small converter to a manufacturer spanning 7 product categories   built on quality, technical depth, and long-term partnerships."
+        subtitle="From a small converter to a manufacturer spanning 7 product categories, built on quality, technical depth, and long-term partnerships."
       />
 
       {/* Who we are */}

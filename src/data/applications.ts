@@ -104,7 +104,7 @@ export const applications: Application[] = [
     name: 'Kids & Education',
     slug: 'kids-education',
     description:
-      'Safe, non-toxic, and cushioning   XLPE foam products are widely used in early childhood education environments, playrooms, and paediatric care settings.',
+      'Safe, non-toxic, and cushioning: XLPE foam products are widely used in early childhood education environments, playrooms, and paediatric care settings.',
     image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
     linkedProductSlugs: ['kids-puzzle-mat', 'puzzle-block'],
     useCases: [

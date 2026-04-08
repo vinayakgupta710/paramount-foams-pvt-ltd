@@ -8,7 +8,7 @@ import { CustomBrandingBanner } from '@/components/home/CustomBrandingBanner';
 import { CTAStrip } from '@/components/home/CTAStrip';
 
 export const metadata: Metadata = {
-  title: 'Paramount Foams Pvt Ltd   Engineering Excellence in XLPE Foam',
+  title: 'Paramount Foams Pvt Ltd - Engineering Excellence in XLPE Foam',
   description:
     "India's trusted XLPE foam manufacturer. 17+ products across sports, agriculture, insulation, and construction categories. Bulk B2B supply with custom laser branding.",
 };
