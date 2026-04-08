@@ -8,10 +8,10 @@ export function CTAStrip() {
       <div className="max-w-4xl mx-auto text-center">
         <ScrollReveal>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to Place a Bulk Order?
+            Got a requirement? We've got the foam for it.
           </h2>
           <p className="text-primary-200 text-lg mb-8">
-            Send us your requirements and get a competitive quote within 24 hours.
+            Share your specs and we'll get back with a competitive quote within 24 hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/contact" size="lg">
