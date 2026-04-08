@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
 import { HeroSection } from '@/components/home/HeroSection';
-import { StatsBar } from '@/components/home/StatsBar';
+// import { StatsBar } from '@/components/home/StatsBar';
+import { TrustedBySection } from '@/components/home/TrustedBySection';
 import { FeaturedCategories } from '@/components/home/FeaturedCategories';
 import { WhyUsSection } from '@/components/home/WhyUsSection';
 import { CustomBrandingBanner } from '@/components/home/CustomBrandingBanner';
 import { CTAStrip } from '@/components/home/CTAStrip';
 
 export const metadata: Metadata = {
-  title: 'Paramount Foams Pvt Ltd — Engineering Excellence in XLPE Foam',
+  title: 'Paramount Foams Pvt Ltd   Engineering Excellence in XLPE Foam',
   description:
     "India's trusted XLPE foam manufacturer. 17+ products across sports, agriculture, insulation, and construction categories. Bulk B2B supply with custom laser branding.",
 };
@@ -16,7 +17,8 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <StatsBar />
+      <TrustedBySection />
+      {/* <StatsBar /> */}
       <FeaturedCategories />
       <WhyUsSection />
       <CustomBrandingBanner />

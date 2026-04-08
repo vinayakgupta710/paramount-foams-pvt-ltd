@@ -18,7 +18,7 @@ export function CustomBrandingBanner() {
               </h2>
               <p className="text-primary-100 text-lg leading-relaxed max-w-xl">
                 We offer in-house laser-imprint branding on all foam products. Add your logo, pattern,
-                or text with precision — perfect for sports brands, corporate gifting, and OEM supply.
+                or text with precision   perfect for sports brands, corporate gifting, and OEM supply.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4">

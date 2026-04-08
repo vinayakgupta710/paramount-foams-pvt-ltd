@@ -7,7 +7,7 @@ import { Beaker, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Raw Materials',
-  description: 'Learn about the raw materials used in XLPE foam manufacturing — base resin, blowing agents, crosslinking agents, FR additives, and colorants.',
+  description: 'Learn about the raw materials used in XLPE foam manufacturing   base resin, blowing agents, crosslinking agents, FR additives, and colorants.',
 };
 
 const processSteps = [
@@ -23,7 +23,7 @@ export default function RawMaterialsPage() {
       <PageHero
         eyebrow="Manufacturing"
         title="From Resin to Finished Foam"
-        subtitle="Understanding the raw materials behind XLPE foam — the chemistry that drives performance."
+        subtitle="Understanding the raw materials behind XLPE foam   the chemistry that drives performance."
       />
 
       {/* Process overview */}

@@ -17,7 +17,7 @@ export async function POST(req: NextRequest) {
     const data = schema.parse(body);
 
     const html = `
-      <h2>New Contact Enquiry — Paramount Foams</h2>
+      <h2>New Contact Enquiry   Paramount Foams</h2>
       <p><strong>Name:</strong> ${data.name}</p>
       ${data.company ? `<p><strong>Company:</strong> ${data.company}</p>` : ''}
       <p><strong>Email:</strong> ${data.email}</p>

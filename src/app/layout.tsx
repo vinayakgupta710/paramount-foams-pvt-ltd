@@ -18,11 +18,11 @@ const sora = Sora({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Paramount Foams Pvt Ltd — Engineering Excellence in XLPE Foam',
+    default: 'Paramount Foams Pvt Ltd   Engineering Excellence in XLPE Foam',
     template: '%s | Paramount Foams Pvt Ltd',
   },
   description:
-    "India's trusted manufacturer of cross-linked polyethylene (XLPE) foam products — engineered for sports, agriculture, insulation, and construction.",
+    "India's trusted manufacturer of cross-linked polyethylene (XLPE) foam products   engineered for sports, agriculture, insulation, and construction.",
   keywords: ['XLPE foam', 'cross-linked polyethylene', 'foam manufacturer India', 'yoga mat', 'insulation foam', 'cow mat'],
   openGraph: {
     siteName: 'Paramount Foams Pvt Ltd',

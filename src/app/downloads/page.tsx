@@ -16,7 +16,7 @@ export default function DownloadsPage() {
       <PageHero
         eyebrow="Resources"
         title="Downloads & Catalogues"
-        subtitle="Product data sheets, category catalogues, and company brochures — all in one place."
+        subtitle="Product data sheets, category catalogues, and company brochures   all in one place."
       />
 
       <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
@@ -28,7 +28,7 @@ export default function DownloadsPage() {
                 <BookOpen className="w-10 h-10 text-white/80" />
                 <div>
                   <h3 className="font-heading font-bold text-white text-xl">Company Brochure</h3>
-                  <p className="text-primary-200 text-sm">Full overview of Paramount Foams — products, capabilities, and quality standards.</p>
+                  <p className="text-primary-200 text-sm">Full overview of Paramount Foams   products, capabilities, and quality standards.</p>
                 </div>
               </div>
               <Button

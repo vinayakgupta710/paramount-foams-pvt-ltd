@@ -30,7 +30,7 @@ export function HeroSection() {
         </h1>
 
         <p className="text-primary-200 text-xl md:text-2xl leading-relaxed max-w-3xl mx-auto mb-10">
-          India's trusted manufacturer of cross-linked polyethylene foam products — engineered for
+          India's trusted manufacturer of cross-linked polyethylene foam products   engineered for
           sports, agriculture, insulation, and construction.
         </p>
 
