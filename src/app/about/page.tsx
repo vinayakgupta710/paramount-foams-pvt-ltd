@@ -7,14 +7,14 @@ import { CheckCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about Paramount Foams Pvt Ltd — 15+ years of XLPE foam manufacturing expertise, custom branding capability, and B2B wholesale supply.',
+  description: 'Learn about Paramount Foams Pvt Ltd: 15+ years of XLPE foam manufacturing expertise across 7 product categories, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India and 8+ countries.',
 };
 
 const values = [
-  { title: 'Quality First', description: 'Every product is tested against IS 12544 and international standards before dispatch.' },
-  { title: 'Customer Partnership', description: 'We work with wholesalers and institutions as long-term partners, not just transaction buyers.' },
-  { title: 'Innovation', description: 'Continuous investment in formulation R&D and manufacturing technology keeps us ahead of the curve.' },
-  { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality — every order, every time.' },
+  { title: 'Quality First', description: 'Every batch is tested against IS 12544, ISO 844, ASTM D1621, BS 476, and other international standards. Third-party lab verification available on request.' },
+  { title: 'Customer Partnership', description: 'We work with wholesalers, OEM manufacturers, and institutional buyers as long-term partners, with consistent lead times and dedicated account support.' },
+  { title: 'Innovation', description: 'From our Insulogy thermal insulation sub-brand to fire protection coatings developed in collaboration with CSIR-CBRI Roorkee, we invest continuously in R&D and formulation technology.' },
+  { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality: every order, every time. What we quote is what you receive.' },
 ];
 
 // Replace src values with real photos when available.
@@ -22,43 +22,50 @@ const values = [
 const facilityPhotos = [
   {
     src: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&q=80',
-    alt: 'Factory exterior — Paramount Foams manufacturing plant',
+    alt: 'Paramount Foams manufacturing plant',
     caption: 'Manufacturing Plant',
-    span: 'col-span-2',
+    // Top-left: occupies 2 columns × 2 rows (the hero tile)
+    gridClass: 'col-start-1 col-span-2 row-start-1 row-span-2',
   },
   {
     src: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80',
     alt: 'XLPE foam extrusion line',
     caption: 'Extrusion Line',
-    span: '',
+    // Top-right
+    gridClass: 'col-start-3 row-start-1',
   },
   {
     src: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80',
     alt: 'Quality control and testing lab',
     caption: 'QC & Testing Lab',
-    span: '',
+    // Middle-right
+    gridClass: 'col-start-3 row-start-2',
   },
   {
     src: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=800&q=80',
     alt: 'Foam sheet cutting and finishing',
     caption: 'Cutting & Finishing',
-    span: '',
+    // Bottom-left: single tile
+    gridClass: 'col-start-1 row-start-3',
   },
   {
     src: 'https://images.unsplash.com/photo-1553413077-190dd305871c?w=800&q=80',
     alt: 'Finished goods warehouse and dispatch',
     caption: 'Warehouse & Dispatch',
-    span: '',
+    // Bottom-right: spans 2 columns
+    gridClass: 'col-start-2 col-span-2 row-start-3',
   },
 ];
 
 const milestones = [
-  { year: '2008', event: 'Founded in India as a small-scale XLPE foam converter.' },
-  { year: '2012', event: 'Expanded into sports foam — launched first yoga mat and gym mat lines.' },
-  { year: '2015', event: 'Invested in in-house laser imprint branding technology.' },
-  { year: '2018', event: 'Launched FR-XPE for automotive and construction markets.' },
-  { year: '2021', event: 'Expanded export operations to 8+ countries.' },
-  { year: '2024', event: 'Launched new insulation product line: Thermo Isolate and Acco Isolate Acoustic.' },
+  { year: '2008', event: 'Founded in India as a small-scale XLPE foam converter, initially focused on sports and fitness applications.' },
+  { year: '2012', event: 'Expanded the sports range with professional yoga mats, gym mats, wrestling mats, and kabaddi mats for institutional buyers.' },
+  { year: '2015', event: 'Invested in in-house laser-imprint branding technology, enabling custom OEM logos and patterns on any foam product.' },
+  { year: '2018', event: 'Launched FR-XPE fire-retardant foam for automotive and construction markets, achieving Class O (BS 476) and CBRI approval.' },
+  { year: '2021', event: 'Expanded export operations to 8+ countries and introduced the Radiant Barrier Hybrid Reflective Insulation for PEB structures.' },
+  { year: '2023', event: 'Launched the Insulogy sub-brand, a dedicated range of advanced thermal and acoustic insulation products including Thermo Isolate, Acco Isolate Acoustic, NBR Elastomeric Foam, and XPE Pipe Insulation.' },
+  { year: '2024', event: 'Introduced the ADHINS product line: synthetic rubber adhesives, UV-protective coatings, intumescent fire paint (CSIR-CBRI technology), and food-grade duct sealant.' },
+  { year: '2025', event: 'Expanded into Automotive & OEM with Prothin Foam, and Railway & Transit applications with EN 45545-2 and IMO-compliant insulation solutions. Now 27+ products across 7 categories.' },
 ];
 
 export default function AboutPage() {
@@ -67,34 +74,95 @@ export default function AboutPage() {
       <PageHero
         eyebrow="Our Story"
         title="15+ Years of Foam Engineering"
-        subtitle="From a small converter to India's trusted XLPE foam manufacturer — built on quality, trust, and technical expertise."
+        subtitle="From a small converter to a manufacturer spanning 7 product categories, built on quality, technical depth, and long-term partnerships."
       />
 
-      {/* Story */}
-      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+      {/* Who we are */}
+      <section className="bg-white py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-3xl mx-auto text-center">
           <ScrollReveal>
-            <div className="prose prose-lg text-slate-600 max-w-none">
-              <p>
-                Paramount Foams Pvt Ltd was established in India with a single purpose: to manufacture
-                high-quality cross-linked polyethylene (XLPE) foam products that meet the demanding
-                requirements of professional applications. Over 15 years, we have grown from a small
-                foam converter into a recognised manufacturer supplying wholesale buyers across India
-                and internationally.
-              </p>
-              <p>
-                Our product range now spans 17+ variants across five categories — sports and fitness,
-                agricultural, kids and education, thermal insulation, and construction and
-                waterproofing. Every product is manufactured in our facility using quality raw
-                materials and tested to national and international standards.
-              </p>
-              <p>
-                A key differentiator is our in-house laser-imprint branding capability, which allows
-                us to add custom logos, patterns, and text to any foam product — making us a preferred
-                OEM partner for sports brands and institutional buyers.
-              </p>
-            </div>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-6">
+              Foam, engineered for the real world.
+            </h2>
+            <p className="text-slate-500 text-lg leading-relaxed">
+              Paramount Foams manufactures cross-linked polyethylene foam products across seven
+              categories: thermal and acoustic insulation, construction and waterproofing, automotive
+              and OEM, adhesives and coatings, sports and fitness, agricultural, and kids and
+              education. Every product leaves our facility tested, certified, and built to perform
+              in the conditions our customers actually face, whether that is a railway coach in Rajasthan,
+              a cold-storage project in Mumbai, or a school gymnasium in Chennai.
+            </p>
           </ScrollReveal>
+        </div>
+      </section>
+
+      {/* Three pillars */}
+      <section className="bg-surface py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-slate-200 rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+
+            {/* Pillar 1: Made in India */}
+            <ScrollReveal className="p-10 flex flex-col gap-5">
+              <div className="w-12 h-12 rounded-2xl bg-primary-50 flex items-center justify-center flex-shrink-0">
+                <svg className="w-6 h-6 text-primary-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
+                </svg>
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Local Manufacturing</p>
+                <h3 className="font-heading text-xl font-bold text-primary-900 mb-3">
+                  Made in India. Made for India.
+                </h3>
+                <p className="text-slate-500 text-sm leading-relaxed">
+                  Our factory is in India, which means shorter lead times, lower freight costs, and
+                  products tested for Indian conditions. Extreme heat, high humidity, monsoon moisture.
+                  We build for what our customers actually deal with, not what a foreign standard
+                  assumes.
+                </p>
+              </div>
+            </ScrollReveal>
+
+            {/* Pillar 2: Quality & testing */}
+            <ScrollReveal delay={0.1} className="p-10 flex flex-col gap-5">
+              <div className="w-12 h-12 rounded-2xl bg-primary-50 flex items-center justify-center flex-shrink-0">
+                <svg className="w-6 h-6 text-primary-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                </svg>
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Quality</p>
+                <h3 className="font-heading text-xl font-bold text-primary-900 mb-3">
+                  <span className="text-primary-600">Paramount</span> quality. Independently certified.
+                </h3>
+                <p className="text-slate-500 text-sm leading-relaxed">
+                  Every product is tested by accredited independent laboratories against national and
+                  international standards. When a certificate appears on our product sheet, it has
+                  been earned.
+                </p>
+              </div>
+            </ScrollReveal>
+
+            {/* Pillar 3: Sustainability & innovation */}
+            <ScrollReveal delay={0.2} className="p-10 flex flex-col gap-5">
+              <div className="w-12 h-12 rounded-2xl bg-primary-50 flex items-center justify-center flex-shrink-0">
+                <svg className="w-6 h-6 text-primary-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Sustainability and Innovation</p>
+                <h3 className="font-heading text-xl font-bold text-primary-900 mb-3">
+                  Better materials. Lighter footprint.
+                </h3>
+                <p className="text-slate-500 text-sm leading-relaxed">
+                  All our products are free of harmful chemicals and built to last longer, which means
+                  less replacement and less waste. We invest in new formulations, including India-first
+                  products developed with CSIR-CBRI, that raise the bar on what foam can do.
+                </p>
+              </div>
+            </ScrollReveal>
+
+          </div>
         </div>
       </section>
 
@@ -108,12 +176,12 @@ export default function AboutPage() {
               subtitle="A look at the manufacturing plant, machinery, and processes behind every Paramount Foams product."
             />
           </ScrollReveal>
-          <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3 auto-rows-[220px]">
+          <div className="mt-12 grid grid-cols-3 auto-rows-[220px] gap-3">
             {facilityPhotos.map((photo, i) => (
               <ScrollReveal
                 key={photo.caption}
                 delay={i * 0.07}
-                className={photo.span === 'col-span-2' ? 'col-span-2' : ''}
+                className={photo.gridClass}
               >
                 <div className="relative h-full rounded-2xl overflow-hidden group">
                   <Image
@@ -121,7 +189,7 @@ export default function AboutPage() {
                     alt={photo.alt}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    sizes="(max-width: 768px) 50vw, 25vw"
+                    sizes="(max-width: 768px) 100vw, 50vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent" />
                   <span className="absolute bottom-3 left-4 text-white text-xs font-semibold tracking-wide">

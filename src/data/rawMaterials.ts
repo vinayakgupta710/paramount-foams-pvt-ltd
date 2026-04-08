@@ -21,7 +21,7 @@ export const rawMaterials: RawMaterial[] = [
     id: 'rm003',
     name: 'Crosslinking Agent',
     chemicalName: 'Dicumyl Peroxide (DCP) or Silane-based systems',
-    role: 'Network formation — thermal and mechanical stability',
+    role: 'Network formation: thermal and mechanical stability',
     description:
       'Crosslinking creates covalent bonds between polyethylene chains, transforming linear PE into a three-dimensional network. This is what gives XLPE foam its superior temperature resistance, resilience, and dimensional stability compared to non-crosslinked PE foam.',
   },
@@ -31,7 +31,7 @@ export const rawMaterials: RawMaterial[] = [
     chemicalName: 'Halogen-free phosphorus/nitrogen synergist system',
     role: 'Flame retardancy for FR-XPE grade',
     description:
-      'Our FR-XPE product line uses a halogen-free intumescent FR additive package that meets UL 94 HF-1 and FMVSS 302 requirements. The halogen-free system minimises toxic smoke generation in the event of fire — an important consideration for automotive and building applications.',
+      'Our FR-XPE product line uses a halogen-free intumescent FR additive package that meets UL 94 HF-1 and FMVSS 302 requirements. The halogen-free system minimises toxic smoke generation in the event of fire, an important consideration for automotive and building applications.',
   },
   {
     id: 'rm005',

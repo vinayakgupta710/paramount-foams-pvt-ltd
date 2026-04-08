@@ -12,14 +12,14 @@ import { ShieldCheck, FlaskConical, ArrowRight, Award } from 'lucide-react';
 // and update name, issuer, and year.
 const certificates = [
   { name: 'ISO 9001:2015', issuer: 'Quality Management System', year: '2023', image: null },
-  { name: 'BIS Certification', issuer: 'Bureau of Indian Standards — IS 12544', year: '2022', image: null },
-  { name: 'UL 94 HF-1', issuer: 'Underwriters Laboratories — Fire Retardancy', year: '2023', image: null },
+  { name: 'BIS Certification', issuer: 'Bureau of Indian Standards - IS 12544', year: '2022', image: null },
+  { name: 'UL 94 HF-1', issuer: 'Underwriters Laboratories - Fire Retardancy', year: '2023', image: null },
   { name: 'FMVSS 302', issuer: 'Federal Motor Vehicle Safety Standard', year: '2022', image: null },
 ];
 
 export const metadata: Metadata = {
   title: 'Quality & Testing',
-  description: 'Paramount Foams quality standards — IS 12544, ISO 844, ASTM D1621, UL 94, FMVSS 302. In-house and third-party testing for every product batch.',
+  description: 'Paramount Foams quality standards: IS 12544, ISO 844, ASTM D1621, UL 94, FMVSS 302. In-house and third-party testing for every product batch.',
 };
 
 export default function QualityPage() {
@@ -133,7 +133,7 @@ export default function QualityPage() {
             {certificates.map((cert, i) => (
               <ScrollReveal key={cert.name} delay={i * 0.08}>
                 <div className="bg-surface border border-slate-100 rounded-2xl p-6 flex flex-col items-center text-center gap-4 h-full">
-                  {/* Certificate image — swap the placeholder once files are available */}
+                  {/* Certificate image - swap the placeholder once files are available */}
                   <div className="w-full aspect-[4/3] rounded-xl bg-slate-100 flex items-center justify-center overflow-hidden">
                     {cert.image ? (
                       // Once you have the image, replace the div above with:

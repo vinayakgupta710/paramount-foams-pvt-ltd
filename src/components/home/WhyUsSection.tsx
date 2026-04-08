@@ -13,7 +13,7 @@ const reasons = [
     icon: Paintbrush,
     title: 'Custom Laser Branding',
     description:
-      'We offer in-house laser-imprint technology for custom logos, patterns, and text on any foam product — ideal for branded sports equipment and promotional items.',
+      'We offer in-house laser-imprint technology for custom logos, patterns, and text on any foam product, ideal for branded sports equipment and promotional items.',
   },
   {
     icon: Truck,
@@ -25,7 +25,7 @@ const reasons = [
     icon: Award,
     title: '15+ Years of Expertise',
     description:
-      'Over a decade and a half of specialised XLPE foam manufacturing knowledge — ensuring every product meets the performance requirements of its application.',
+      'Over a decade and a half of specialised XLPE foam manufacturing knowledge, ensuring every product meets the performance requirements of its application.',
   },
 ];
 

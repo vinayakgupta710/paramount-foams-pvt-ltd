@@ -107,7 +107,7 @@ export function LocationsMap() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title={`Map — ${active.label}`}
+              title={`Map - ${active.label}`}
             />
           </div>
 

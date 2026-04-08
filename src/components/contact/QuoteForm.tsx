@@ -114,7 +114,7 @@ export function QuoteForm() {
         <div className="flex gap-4">
           <label className="flex items-center gap-2 cursor-pointer">
             <input type="radio" value="yes" {...register('branding')} className="accent-primary-700" />
-            <span className="text-sm text-slate-600">Yes — laser imprint branding</span>
+            <span className="text-sm text-slate-600">Yes - laser imprint branding</span>
           </label>
           <label className="flex items-center gap-2 cursor-pointer">
             <input type="radio" value="no" {...register('branding')} className="accent-primary-700" />

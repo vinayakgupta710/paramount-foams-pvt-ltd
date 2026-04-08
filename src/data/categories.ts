@@ -15,6 +15,18 @@ export const categories: Category[] = [
     image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
   },
   {
+    slug: 'automotive-oem',
+    name: 'Automotive & OEM',
+    description: 'Precision-engineered thin foam sheets and rolls for automotive interiors, OEM assemblies, packaging, and industrial sealing applications.',
+    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80',
+  },
+  {
+    slug: 'adhesives-coatings',
+    name: 'Adhesives & Coatings',
+    description: 'High-performance synthetic rubber adhesives, UV-protective coatings, intumescent fire paints, and duct sealants for insulation and construction applications.',
+    image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80',
+  },
+  {
     slug: 'sports-fitness',
     name: 'Sports & Fitness',
     description: 'High-performance XLPE foam mats and accessories engineered for professional sports, yoga, and fitness applications.',

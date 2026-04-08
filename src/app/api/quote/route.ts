@@ -21,7 +21,7 @@ export async function POST(req: NextRequest) {
     const data = schema.parse(body);
 
     const html = `
-      <h2>New Quote Request — Paramount Foams</h2>
+      <h2>New Quote Request - Paramount Foams</h2>
       <p><strong>Name:</strong> ${data.name}</p>
       ${data.company ? `<p><strong>Company:</strong> ${data.company}</p>` : ''}
       <p><strong>Email:</strong> ${data.email}</p>
@@ -30,14 +30,14 @@ export async function POST(req: NextRequest) {
       <p><strong>Product:</strong> ${data.product}</p>
       <p><strong>Quantity:</strong> ${data.quantity}</p>
       ${data.dimensions ? `<p><strong>Dimensions:</strong> ${data.dimensions}</p>` : ''}
-      <p><strong>Custom Branding:</strong> ${data.branding === 'yes' ? 'Yes — laser imprint required' : 'No'}</p>
+      <p><strong>Custom Branding:</strong> ${data.branding === 'yes' ? 'Yes - laser imprint required' : 'No'}</p>
       ${data.notes ? `<p><strong>Notes:</strong> ${data.notes}</p>` : ''}
     `;
 
     const whatsappMsg = `Quote request from ${data.name}${data.company ? ` (${data.company})` : ''}\nProduct: ${data.product}\nQty: ${data.quantity}\nBranding: ${data.branding}`;
 
     await Promise.all([
-      sendEmail({ subject: `Quote Request from ${data.name} — ${data.product}`, html }),
+      sendEmail({ subject: `Quote Request from ${data.name} - ${data.product}`, html }),
       sendWhatsAppNotification({ message: whatsappMsg }),
     ]);
 

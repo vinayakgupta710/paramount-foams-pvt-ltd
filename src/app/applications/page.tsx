@@ -14,7 +14,7 @@ export default function ApplicationsPage() {
       <PageHero
         eyebrow="Use Cases"
         title="Where Our Foam Works"
-        subtitle="From professional sports arenas to cold-chain logistics — XLPE foam is engineered for demanding real-world applications."
+        subtitle="From professional sports arenas to cold-chain logistics, XLPE foam is engineered for demanding real-world applications."
       />
       <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">

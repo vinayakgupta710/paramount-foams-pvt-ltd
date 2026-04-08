@@ -3,7 +3,9 @@ export type CategorySlug =
   | 'agricultural'
   | 'kids-education'
   | 'insulation-thermal'
-  | 'construction-waterproofing';
+  | 'construction-waterproofing'
+  | 'adhesives-coatings'
+  | 'automotive-oem';
 
 export interface ProductSpec {
   label: string;

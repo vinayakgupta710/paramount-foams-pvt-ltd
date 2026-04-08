@@ -4,7 +4,7 @@ import { ProductsCatalogue } from '@/components/products/ProductsCatalogue';
 
 export const metadata: Metadata = {
   title: 'Products',
-  description: 'Browse our complete range of 17+ XLPE foam products across 5 categories — sports, agricultural, kids, insulation, and construction.',
+  description: 'Browse our complete range of 17+ XLPE foam products across 5 categories: sports, agricultural, kids, insulation, and construction.',
 };
 
 export default function ProductsPage() {
