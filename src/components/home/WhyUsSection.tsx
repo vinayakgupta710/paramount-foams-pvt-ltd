@@ -23,9 +23,9 @@ const reasons = [
   },
   {
     icon: Award,
-    title: '15+ Years of Expertise',
+    title: '25+ Years of Expertise',
     description:
-      'Over a decade and a half of specialised XLPE foam manufacturing knowledge, ensuring every product meets the performance requirements of its application.',
+      'Incorporated in 2000, Paramount Foam Pvt Ltd brings over two decades of specialised XLPE foam manufacturing knowledge, ensuring every product meets the performance requirements of its application.',
   },
 ];
 

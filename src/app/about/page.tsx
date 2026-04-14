@@ -7,7 +7,7 @@ import { CheckCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about Paramount Foams Pvt Ltd: 15+ years of XLPE foam manufacturing expertise across 7 product categories, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India and 8+ countries.',
+  description: 'Learn about Paramount Foams Pvt Ltd: India\'s first indigenous manufacturer of XPE Polyethylene Insulation, incorporated in 2000. 25+ years of XLPE foam manufacturing expertise across 7 product categories, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India and 8+ countries.',
 };
 
 const values = [
@@ -58,14 +58,15 @@ const facilityPhotos = [
 ];
 
 const milestones = [
-  { year: '2008', event: 'Founded in India as a small-scale XLPE foam converter, initially focused on sports and fitness applications.' },
-  { year: '2012', event: 'Expanded the sports range with professional yoga mats, gym mats, wrestling mats, and kabaddi mats for institutional buyers.' },
+  { year: '2000', event: 'Paramount Foam Pvt Ltd incorporated on 14th February 2000, registered with Dy. Registrar of Companies, N.C.T. of Delhi and Haryana. Manufacturing operations commenced at 0-1 and 0-1A, Industrial Area, Sonepat, Haryana, under Director Ajay Gupta (MTech, University of Sheffield). Became the first Indian company to indigenously manufacture XPE Polyethylene Insulation.' },
+  { year: '2008', event: 'Expanded the foam product range with a dedicated sports and fitness line, introducing yoga mats, gym mats, and play mats for institutional and wholesale buyers.' },
+  { year: '2012', event: 'Grew the sports range further with professional wrestling mats, kabaddi mats, and sports flooring systems for institutional buyers across India.' },
   { year: '2015', event: 'Invested in in-house laser-imprint branding technology, enabling custom OEM logos and patterns on any foam product.' },
   { year: '2018', event: 'Launched FR-XPE fire-retardant foam for automotive and construction markets, achieving Class O (BS 476) and CBRI approval.' },
   { year: '2021', event: 'Expanded export operations to 8+ countries and introduced the Radiant Barrier Hybrid Reflective Insulation for PEB structures.' },
   { year: '2023', event: 'Launched the Insulogy sub-brand, a dedicated range of advanced thermal and acoustic insulation products including Thermo Isolate, Acco Isolate Acoustic, NBR Elastomeric Foam, and XPE Pipe Insulation.' },
   { year: '2024', event: 'Introduced the ADHINS product line: synthetic rubber adhesives, UV-protective coatings, intumescent fire paint (CSIR-CBRI technology), and food-grade duct sealant.' },
-  { year: '2025', event: 'Expanded into Automotive & OEM with Prothin Foam, and Railway & Transit applications with EN 45545-2 and IMO-compliant insulation solutions. Now 27+ products across 7 categories.' },
+  { year: '2025', event: 'Added IXPE Irradiation Crosslinked foam to the product range, expanded into Automotive & OEM with Prothin Foam, and Railway & Transit applications with EN 45545-2 and IMO-compliant insulation solutions. Now 9 official product lines across 7 categories.' },
 ];
 
 export default function AboutPage() {
@@ -73,8 +74,8 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="Our Story"
-        title="15+ Years of Foam Engineering"
-        subtitle="From a small converter to a manufacturer spanning 7 product categories, built on quality, technical depth, and long-term partnerships."
+        title="25+ Years of Foam Engineering"
+        subtitle="Incorporated in 2000, Paramount Foam Pvt Ltd is India's first company to indigenously manufacture XPE Polyethylene Insulation, spanning 7 product categories across India and international markets."
       />
 
       {/* Who we are */}
@@ -85,12 +86,13 @@ export default function AboutPage() {
               Foam, engineered for the real world.
             </h2>
             <p className="text-slate-500 text-lg leading-relaxed">
-              Paramount Foams manufactures cross-linked polyethylene foam products across seven
-              categories: thermal and acoustic insulation, construction and waterproofing, automotive
-              and OEM, adhesives and coatings, sports and fitness, agricultural, and kids and
-              education. Every product leaves our facility tested, certified, and built to perform
-              in the conditions our customers actually face, whether that is a railway coach in Rajasthan,
-              a cold-storage project in Mumbai, or a school gymnasium in Chennai.
+              Paramount Foam Pvt Ltd is the first Indian company to indigenously manufacture
+              Polyethylene Insulation for both thermal and sound insulation. From our state-of-the-art
+              facility in Sonepat, Haryana, we manufacture cross-linked polyethylene foam products
+              across seven categories: thermal and acoustic insulation, construction and waterproofing,
+              automotive and OEM, adhesives and coatings, sports and fitness, agricultural, and kids
+              and education. Every product leaves our facility tested, certified, and built to perform
+              in the conditions our customers actually face.
             </p>
           </ScrollReveal>
         </div>
@@ -114,10 +116,10 @@ export default function AboutPage() {
                   Made in India. Made for India.
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Our factory is in India, which means shorter lead times, lower freight costs, and
-                  products tested for Indian conditions. Extreme heat, high humidity, monsoon moisture.
-                  We build for what our customers actually deal with, not what a foreign standard
-                  assumes.
+                  Our factory at 0-1 and 0-1A, Industrial Area, Sonepat, Haryana is entirely
+                  home-grown. Shorter lead times, lower freight costs, and products tested for Indian
+                  conditions including extreme heat, high humidity, and monsoon moisture. We build for
+                  what our customers actually deal with, not what a foreign standard assumes.
                 </p>
               </div>
             </ScrollReveal>
@@ -202,11 +204,40 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Mission & Vision */}
+      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto">
+          <ScrollReveal>
+            <SectionHeading eyebrow="Purpose" title="Mission & Vision" />
+          </ScrollReveal>
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <ScrollReveal>
+              <div className="bg-primary-900 text-white p-8 rounded-2xl h-full">
+                <p className="text-xs font-semibold uppercase tracking-widest text-primary-300 mb-3">Mission</p>
+                <p className="text-white/90 leading-relaxed">
+                  It is our mission, the basis of our existence, to successfully develop, produce and sell
+                  high-quality Paramount FR-XPE contributing to a better quality of life and a healthy environment.
+                </p>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={0.1}>
+              <div className="bg-surface border border-slate-200 p-8 rounded-2xl h-full">
+                <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-3">Vision</p>
+                <p className="text-slate-600 leading-relaxed">
+                  Our customers acknowledge us as the leading producer and partner when it comes to
+                  Paramount FR-XPE both in terms of performance and the environment.
+                </p>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
       {/* Values */}
       <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
-            <SectionHeading eyebrow="What We Stand For" title="Mission & Values" />
+            <SectionHeading eyebrow="What We Stand For" title="Our Values" />
           </ScrollReveal>
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
             {values.map((v, i) => (

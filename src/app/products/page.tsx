@@ -4,7 +4,7 @@ import { ProductsCatalogue } from '@/components/products/ProductsCatalogue';
 
 export const metadata: Metadata = {
   title: 'Products',
-  description: 'Browse our complete range of 17+ XLPE foam products across 5 categories: sports, agricultural, kids, insulation, and construction.',
+  description: 'Browse our complete range of XLPE foam products across sports, agricultural, kids, insulation, and construction categories.',
 };
 
 export default function ProductsPage() {
@@ -12,8 +12,8 @@ export default function ProductsPage() {
     <>
       <PageHero
         eyebrow="Our Catalogue"
-        title="17+ XLPE Foam Products"
-        subtitle="Filter by category to find the right foam solution for your application."
+        title="Our Products"
+        subtitle="Browse by category or filter to find the right foam solution for your application."
       />
       <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">

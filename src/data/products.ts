@@ -4,10 +4,10 @@ export const products: Product[] = [
   // ── Insulation & Thermal (Insulogy) ───────────────────────────────────────
   {
     id: 'p011',
-    name: 'Acco Isolate Acoustic',
+    name: 'Oxide-Acetate Foam',
     slug: 'acco-isolate-acoustic',
     category: 'insulation-thermal',
-    shortDescription: 'Open/closed-cell oxide acetate foam acoustic insulation with exceptional NRC ratings for walls, floors, D.G. rooms, and theatres.',
+    shortDescription: 'Open/closed-cell oxide-acetate foam with exceptional NRC ratings for acoustic insulation in walls, floors, D.G. rooms, and theatres.',
     description:
       'Acco Isolate Acoustic is our premium acoustic insulation solution based on oxide acetate foam technology. The exposed surface is open-cell for superior sound absorption while the pasting surface is closed-cell for structural integrity. It delivers outstanding noise reduction coefficients (NRC up to 0.86 at 35mm) and is used in HVAC ducts, D.G. rooms, theatres, and building partitions. Rated Class O and Class 1 under BS 476, and IMO MSC 307(88) compliant.',
     specs: [
@@ -59,10 +59,10 @@ export const products: Product[] = [
   },
   {
     id: 'p013',
-    name: 'FR-XPE',
+    name: 'XLPE/XPE Chemically Cross-linked Foam Sheets & Rolls',
     slug: 'fr-xpe',
     category: 'insulation-thermal',
-    shortDescription: 'Chemically crosslinked closed-cell fire-retardant XPE foam for HVAC, duct insulation, and automotive applications.',
+    shortDescription: 'Chemically cross-linked closed-cell fire-retardant XPE foam sheets and rolls for HVAC, duct insulation, and automotive applications.',
     description:
       'FR-XPE is our fire-retardant chemically crosslinked closed-cell polyethylene insulation foam. It incorporates a halogen-free phosphorus/nitrogen FR system that makes it self-extinguishing and non-dripping. Available in sheets, pipes, and rolls with optional factory-laminated aluminium foil, metalized foil, UV-laminated foil, or fibre glass cloth facings. Rated Class O (BS 476 Pt 6) and Class 1 (BS 476 Pt 7).',
     specs: [
@@ -89,6 +89,7 @@ export const products: Product[] = [
     applicationSlugs: ['insulation', 'construction', 'automotive', 'railway'],
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
   },
+  /* Not in official product list
   {
     id: 'p014',
     name: 'Radiant Barrier Hybrid Reflective Insulation',
@@ -126,8 +127,10 @@ export const products: Product[] = [
     applicationSlugs: ['insulation', 'construction', 'waterproofing'],
     image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80',
   },
+  */
 
   // ── Construction & Waterproofing ──────────────────────────────────────────
+  /* Not in official product list
   {
     id: 'p015',
     name: 'Waterproofing Foam Sheet',
@@ -154,6 +157,8 @@ export const products: Product[] = [
     applicationSlugs: ['construction', 'waterproofing'],
     image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
   },
+  */
+  /* Not in official product list
   {
     id: 'p016',
     name: 'Roofing Sheet',
@@ -180,6 +185,8 @@ export const products: Product[] = [
     applicationSlugs: ['construction', 'waterproofing'],
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
   },
+  */
+  /* Not in official product list
   {
     id: 'p017',
     name: 'Floor Underlayment',
@@ -206,6 +213,7 @@ export const products: Product[] = [
     applicationSlugs: ['construction'],
     image: 'https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80',
   },
+  */
 
   // ── Sports & Fitness ──────────────────────────────────────────────────────
   {
@@ -476,10 +484,10 @@ export const products: Product[] = [
   // ── New Insulation & Thermal Products ────────────────────────────────────
   {
     id: 'p018',
-    name: 'XPE Pipe Insulation',
+    name: 'XLPE Foam Tubes for Insulation',
     slug: 'xpe-pipe-insulation',
     category: 'insulation-thermal',
-    shortDescription: 'Pre-formed chemically crosslinked XPE foam pipe sections for AC copper tubes and HVAC piping systems.',
+    shortDescription: 'Pre-formed chemically cross-linked XPE foam tubes for AC copper pipes and HVAC piping insulation systems.',
     description:
       'Our XPE Pipe Insulation consists of pre-formed closed-cell crosslinked polyethylene foam tubes designed to fit standard AC copper tubing and HVAC piping from 6mm (1/4") to 114mm (4.5") diameter. The factory-laminated UV-protection layer makes them suitable for outdoor installations, and the fire-retardant grade meets Class 1 (BS 476 Pt 7). Available in multiple thickness options and colours.',
     specs: [
@@ -504,6 +512,7 @@ export const products: Product[] = [
     applicationSlugs: ['insulation', 'construction', 'railway'],
     image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
   },
+  /* Not in official product list
   {
     id: 'p019',
     name: 'NBR Elastomeric Foam',
@@ -535,12 +544,13 @@ export const products: Product[] = [
     applicationSlugs: ['insulation', 'construction', 'railway', 'automotive'],
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
   },
+  */
   {
     id: 'p020',
-    name: 'Acoustic Noise Barrier Sheet',
+    name: 'Acoustic Insulation',
     slug: 'acoustic-noise-barrier',
     category: 'insulation-thermal',
-    shortDescription: 'High-density flexible mass loaded noise barrier sheet for sound reduction in walls, floors, and industrial enclosures.',
+    shortDescription: 'High-density flexible mass loaded acoustic insulation sheet for sound reduction in walls, floors, and industrial enclosures.',
     description:
       'Our Acoustic Noise Barrier Sheet is a solid flexible rubber-based noise barrier engineered for high sound attenuation. With a density of 1800–2100 kg/m³, it provides a Sound Transmission Class (STC) of 30 dB and a sound reduction index of 12–17 dB. It is Class O fire rated (BS 476 Pt 6 & 7) and is used to suppress noise in generators, compressors, machinery enclosures, railway coaches, road vehicles, and building partitions.',
     specs: [
@@ -565,7 +575,41 @@ export const products: Product[] = [
     image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80',
   },
 
+  // ── IXPE Irradiation Crosslinked PE Foam ─────────────────────────────────
+  {
+    id: 'p028',
+    name: 'IXPE Irradiation Crosslinked PE Foam Sheets & Rolls',
+    slug: 'ixpe-foam',
+    category: 'insulation-thermal',
+    shortDescription: 'Irradiation (electron beam) crosslinked PE foam sheets and rolls with fine uniform cell structure for high-performance insulation, packaging, and automotive applications.',
+    description:
+      'IXPE (Irradiation Crosslinked Polyethylene) foam is produced by crosslinking polyethylene using electron beam radiation rather than chemical crosslinking agents. This process creates a finer, more uniform closed-cell structure with superior consistency in density and mechanical properties compared to chemically crosslinked XLPE foam. Available in sheets and rolls, IXPE foam offers excellent thermal insulation, vibration dampening, chemical resistance, and a clean smooth surface finish. Widely used in electronics packaging, automotive interiors, sports equipment, medical devices, and premium insulation applications.',
+    specs: [
+      { label: 'Material', value: 'Irradiation Crosslinked Polyethylene (IXPE) Foam' },
+      { label: 'Crosslinking Method', value: 'Electron beam (radiation) crosslinking' },
+      { label: 'Thickness', value: '2mm – 50mm' },
+      { label: 'Density', value: '20–100 kg/m³' },
+      { label: 'Thermal Conductivity', value: '0.033–0.038 W/m·K' },
+      { label: 'Temp Range', value: '-60°C to +120°C' },
+      { label: 'Water Absorption', value: '< 0.01 g/cm²' },
+      { label: 'Cell Structure', value: 'Fine, uniform closed-cell' },
+      { label: 'Surface', value: 'Smooth, clean finish' },
+    ],
+    features: [
+      'Finer, more uniform cell structure than chemically crosslinked XLPE foam',
+      'Superior consistency in density and mechanical properties across the sheet',
+      'Higher temperature resistance up to 120°C',
+      'Excellent chemical resistance, suitable for harsh environments',
+      'Clean smooth surface finish, ideal for visible or contact applications',
+      'No chemical residue from crosslinking agents',
+      'Available as sheets and rolls in custom thicknesses and densities',
+    ],
+    applicationSlugs: ['insulation', 'automotive', 'packaging-oem'],
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+  },
+
   // ── Automotive & OEM ──────────────────────────────────────────────────────
+  /* Not in official product list
   {
     id: 'p021',
     name: 'Prothin Foam',
@@ -601,8 +645,10 @@ export const products: Product[] = [
     applicationSlugs: ['automotive', 'railway', 'packaging-oem'],
     image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80',
   },
+  */
 
   // ── Adhesives & Coatings ──────────────────────────────────────────────────
+  /* Not in official product list
   {
     id: 'p022',
     name: 'ADHINS Contact Adhesive',
@@ -633,6 +679,8 @@ export const products: Product[] = [
     applicationSlugs: ['insulation', 'construction', 'automotive'],
     image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80',
   },
+  */
+  /* Not in official product list
   {
     id: 'p023',
     name: 'ADHINS UV Coat',
@@ -666,6 +714,8 @@ export const products: Product[] = [
     applicationSlugs: ['insulation', 'construction', 'waterproofing'],
     image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80',
   },
+  */
+  /* Not in official product list
   {
     id: 'p024',
     name: 'ADHINS Intumescent Fire Paint',
@@ -698,6 +748,8 @@ export const products: Product[] = [
     applicationSlugs: ['insulation', 'construction', 'automotive'],
     image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80',
   },
+  */
+  /* Not in official product list
   {
     id: 'p025',
     name: 'ADHINS Air-Seal Duct Sealant',
@@ -730,6 +782,7 @@ export const products: Product[] = [
     applicationSlugs: ['insulation', 'construction'],
     image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80',
   },
+  */
 
   // ── Additional Kids & Education ───────────────────────────────────────────
   {
@@ -762,6 +815,7 @@ export const products: Product[] = [
   },
 
   // ── Additional Construction & Waterproofing ───────────────────────────────
+  /* Not in official product list
   {
     id: 'p027',
     name: 'Corrugated Asphalt Roofing Sheet',
@@ -791,6 +845,7 @@ export const products: Product[] = [
     applicationSlugs: ['construction', 'waterproofing'],
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
   },
+  */
 
 ];
 
