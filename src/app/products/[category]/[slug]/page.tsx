@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { CheckCircle, Download, ArrowLeft, ArrowRight } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
+import { Container } from '@/components/layout/Container';
 import { SpecTable } from '@/components/products/SpecTable';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -50,7 +51,7 @@ export default async function ProductDetailPage({ params }: Props) {
     <PageWrapper>
       {/* Breadcrumb */}
       <div className="bg-white border-b border-slate-100 pt-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <Container size="content" className="py-4">
           <nav className="flex items-center gap-2 text-sm text-slate-500">
             <Link href="/" className="hover:text-primary-700">Home</Link>
             <span>/</span>
@@ -64,12 +65,12 @@ export default async function ProductDetailPage({ params }: Props) {
             )}
             <span className="text-primary-900 font-medium">{product.name}</span>
           </nav>
-        </div>
+        </Container>
       </div>
 
       {/* Hero */}
-      <section className="bg-white py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-white py-12">
+        <Container size="content">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <ScrollReveal>
               <div className="relative aspect-square rounded-2xl overflow-hidden bg-slate-100">
@@ -117,25 +118,25 @@ export default async function ProductDetailPage({ params }: Props) {
               </div>
             </ScrollReveal>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Specs */}
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="prose">
           <ScrollReveal>
             <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">
               Technical Specifications
             </h2>
             <SpecTable specs={product.specs} />
           </ScrollReveal>
-        </div>
+        </Container>
       </section>
 
       {/* Applications */}
       {relatedApps.length > 0 && (
-        <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-7xl mx-auto">
+        <section className="bg-white py-16">
+          <Container size="content">
             <ScrollReveal>
               <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">
                 Applications
@@ -153,14 +154,14 @@ export default async function ProductDetailPage({ params }: Props) {
                 ))}
               </div>
             </ScrollReveal>
-          </div>
+          </Container>
         </section>
       )}
 
       {/* Related Products */}
       {relatedProducts.length > 0 && (
-        <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-7xl mx-auto">
+        <section className="bg-surface py-16">
+          <Container size="wide">
             <ScrollReveal>
               <div className="flex items-center justify-between mb-8">
                 <h2 className="font-heading text-2xl font-bold text-primary-900">
@@ -191,17 +192,17 @@ export default async function ProductDetailPage({ params }: Props) {
                 ))}
               </div>
             </ScrollReveal>
-          </div>
+          </Container>
         </section>
       )}
 
       {/* Back link */}
-      <div className="bg-white py-8 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <div className="bg-white py-8">
+        <Container size="content">
           <Link href="/products" className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm">
             <ArrowLeft className="w-4 h-4" /> Back to all products
           </Link>
-        </div>
+        </Container>
       </div>
     </PageWrapper>
   );

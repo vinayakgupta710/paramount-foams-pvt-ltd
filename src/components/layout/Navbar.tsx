@@ -5,6 +5,7 @@ import { useState, useEffect } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/Button';
+import { Container } from '@/components/layout/Container';
 import { categories } from '@/data/categories';
 
 const navLinks = [
@@ -36,7 +37,7 @@ export function Navbar() {
         scrolled ? 'bg-white/95 backdrop-blur-md shadow-md' : 'bg-transparent'
       )}
     >
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Container as="nav" size="content">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 flex-shrink-0">
@@ -194,7 +195,7 @@ export function Navbar() {
             </div>
           </div>
         )}
-      </nav>
+      </Container>
     </header>
   );
 }

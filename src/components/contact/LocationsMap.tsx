@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { MapPin, Building2, Factory, ChevronRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { Container } from '@/components/layout/Container';
 
 const locations = [
   {
@@ -28,8 +29,8 @@ export function LocationsMap() {
   const active = locations.find((l) => l.id === selected)!;
 
   return (
-    <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-white py-16">
+      <Container size="content">
         <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">Our Locations</h2>
 
         <div className="flex flex-col lg:flex-row gap-4 lg:gap-0 rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
@@ -112,7 +113,7 @@ export function LocationsMap() {
           </div>
 
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

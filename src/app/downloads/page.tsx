@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PageHero } from '@/components/layout/PageHero';
+import { Container } from '@/components/layout/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Button } from '@/components/ui/Button';
 import { categories } from '@/data/categories';
@@ -19,8 +20,8 @@ export default function DownloadsPage() {
         subtitle="Product data sheets, category catalogues, and company brochures, all in one place."
       />
 
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="content">
           {/* Company brochure */}
           <ScrollReveal>
             <div className="bg-gradient-brand rounded-2xl p-8 flex flex-col sm:flex-row items-center justify-between gap-6 mb-12">
@@ -70,7 +71,7 @@ export default function DownloadsPage() {
               * PDF files are placeholders. Contact us to receive the latest product data sheets.
             </p>
           </ScrollReveal>
-        </div>
+        </Container>
       </section>
     </>
   );

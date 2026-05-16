@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { PageHero } from '@/components/layout/PageHero';
+import { Container } from '@/components/layout/Container';
 import { ContactForm } from '@/components/contact/ContactForm';
 import { QuoteForm } from '@/components/contact/QuoteForm';
 import { ContactInfo } from '@/components/contact/ContactInfo';
@@ -19,8 +20,8 @@ export default function ContactPage() {
         subtitle="Send us an enquiry or request a quote. We respond within 24 hours."
       />
 
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="content">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             {/* Info column */}
             <div>
@@ -60,7 +61,7 @@ export default function ContactPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       <LocationsMap />

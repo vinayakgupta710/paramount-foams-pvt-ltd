@@ -1,5 +1,6 @@
 import { AnimatedCounter } from '@/components/ui/AnimatedCounter';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { Container } from '@/components/layout/Container';
 
 const stats = [
   { value: 15, suffix: '+', label: 'Years of Experience' },
@@ -11,7 +12,7 @@ const stats = [
 export function StatsBar() {
   return (
     <section className="bg-white py-16 shadow-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Container size="content">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
           {stats.map((stat, i) => (
             <ScrollReveal key={stat.label} delay={i * 0.1}>
@@ -24,7 +25,7 @@ export function StatsBar() {
             </ScrollReveal>
           ))}
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

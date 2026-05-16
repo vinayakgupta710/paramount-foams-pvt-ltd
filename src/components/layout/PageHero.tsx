@@ -1,4 +1,5 @@
 import { cn } from '@/lib/utils';
+import { Container } from '@/components/layout/Container';
 
 interface PageHeroProps {
   eyebrow?: string;
@@ -11,11 +12,11 @@ export function PageHero({ eyebrow, title, subtitle, className }: PageHeroProps)
   return (
     <section
       className={cn(
-        'bg-gradient-hero pt-32 pb-20 px-4 sm:px-6 lg:px-8',
+        'bg-gradient-hero pt-32 pb-20',
         className
       )}
     >
-      <div className="max-w-4xl mx-auto text-center">
+      <Container size="prose" className="text-center">
         {eyebrow && (
           <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">
             {eyebrow}
@@ -29,7 +30,7 @@ export function PageHero({ eyebrow, title, subtitle, className }: PageHeroProps)
             {subtitle}
           </p>
         )}
-      </div>
+      </Container>
     </section>
   );
 }

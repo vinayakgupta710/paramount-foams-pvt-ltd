@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PageHero } from '@/components/layout/PageHero';
+import { Container } from '@/components/layout/Container';
 import { ProductsCatalogue } from '@/components/products/ProductsCatalogue';
 // import { ProductRecommender } from '@/components/products/ProductRecommender';
 
@@ -16,11 +17,11 @@ export default function ProductsPage() {
         title="Our Products"
         subtitle="Browse by category or filter to find the right foam solution for your application."
       />
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto space-y-10">
+      <section className="bg-surface py-16">
+        <Container size="wide" className="space-y-10">
           {/* <ProductRecommender /> */}
           <ProductsCatalogue />
-        </div>
+        </Container>
       </section>
     </>
   );

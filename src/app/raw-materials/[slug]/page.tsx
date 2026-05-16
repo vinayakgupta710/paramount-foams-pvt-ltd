@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight, CheckCircle } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
+import { Container } from '@/components/layout/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { FoamPlaceholder } from '@/components/foams/FoamPlaceholder';
 import { getFoamBySlug, foams } from '@/data/foams';
@@ -43,12 +44,12 @@ export default async function FoamDetailPage({ params }: Props) {
   return (
     <PageWrapper>
       {/* Hero */}
-      <section className="relative bg-gradient-hero pt-32 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+      <section className="relative bg-gradient-hero pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 opacity-25">
           <FoamPlaceholder foam={foam} variant="hero" />
         </div>
         <div className="absolute inset-0 bg-gradient-hero opacity-80" />
-        <div className="relative max-w-4xl mx-auto text-center">
+        <Container size="prose" className="relative text-center">
           <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">
             Raw Material
           </p>
@@ -56,12 +57,12 @@ export default async function FoamDetailPage({ params }: Props) {
             {foam.name}
           </h1>
           <p className="text-primary-200 text-lg leading-relaxed">{foam.shortDescription}</p>
-        </div>
+        </Container>
       </section>
 
       {/* Overview + Properties */}
-      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
+      <section className="bg-white py-16">
+        <Container size="content" className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
           <ScrollReveal className="lg:col-span-3">
             <h2 className="font-heading text-2xl font-bold text-primary-900 mb-6">Overview</h2>
             <p className="text-slate-600 text-base leading-relaxed">{foam.description}</p>
@@ -90,12 +91,12 @@ export default async function FoamDetailPage({ params }: Props) {
               <FoamPlaceholder foam={foam} variant="inline" />
             </div>
           </ScrollReveal>
-        </div>
+        </Container>
       </section>
 
       {/* Specifications */}
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
+      <section className="bg-surface py-16">
+        <Container size="content" className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
           <ScrollReveal className="lg:col-span-2 w-full order-2 lg:order-1">
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-sm">
               <FoamPlaceholder foam={foam} variant="inline" />
@@ -121,12 +122,12 @@ export default async function FoamDetailPage({ params }: Props) {
               </table>
             </div>
           </ScrollReveal>
-        </div>
+        </Container>
       </section>
 
       {/* Key Features */}
-      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
+      <section className="bg-white py-16">
+        <Container size="content" className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
           <ScrollReveal className="lg:col-span-3">
             <h2 className="font-heading text-2xl font-bold text-primary-900 mb-6">Key Features</h2>
             <div className="grid grid-cols-1 gap-3">
@@ -144,12 +145,12 @@ export default async function FoamDetailPage({ params }: Props) {
               <FoamPlaceholder foam={foam} variant="inline" />
             </div>
           </ScrollReveal>
-        </div>
+        </Container>
       </section>
 
       {/* Applications strip */}
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="content">
           <ScrollReveal>
             <p className="text-xs font-semibold uppercase tracking-widest text-primary-700 mb-4">
               Used Across
@@ -168,28 +169,20 @@ export default async function FoamDetailPage({ params }: Props) {
                 ))}
               </div>
             )}
-            <div className="mt-5">
-              <Link
-                href="/applications"
-                className="inline-flex items-center gap-1 text-primary-600 hover:text-primary-800 text-sm font-medium"
-              >
-                Browse all applications <ArrowUpRight className="w-3.5 h-3.5" />
-              </Link>
-            </div>
           </ScrollReveal>
-        </div>
+        </Container>
       </section>
 
       {/* Back */}
-      <div className="bg-white py-8 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <div className="bg-white py-8">
+        <Container size="content">
           <Link
             href="/raw-materials"
             className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm"
           >
             <ArrowLeft className="w-4 h-4" /> Back to Raw Materials
           </Link>
-        </div>
+        </Container>
       </div>
     </PageWrapper>
   );

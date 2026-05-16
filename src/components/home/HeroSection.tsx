@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/Button';
+import { Container } from '@/components/layout/Container';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 
 export function HeroSection() {
@@ -17,7 +18,7 @@ export function HeroSection() {
       <div className="absolute top-1/4 right-0 w-[600px] h-[600px] bg-primary-500/20 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-primary-700/20 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
+      <Container size="wide" className="relative py-32 text-center">
         <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-8">
           <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
           <span className="text-white/90 text-sm font-medium">ISO 9001 Certified · Made in India · Exported Worldwide</span>
@@ -43,7 +44,7 @@ export function HeroSection() {
             Get a Quote
           </Button>
         </div>
-      </div>
+      </Container>
 
       {/* Scroll indicator */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">

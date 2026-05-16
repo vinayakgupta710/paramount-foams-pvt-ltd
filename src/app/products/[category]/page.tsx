@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { PageHero } from '@/components/layout/PageHero';
+import { Container } from '@/components/layout/Container';
 import { ProductGrid } from '@/components/products/ProductGrid';
 import { getCategoryBySlug } from '@/data/categories';
 import { getProductsByCategory } from '@/data/products';
@@ -41,8 +42,8 @@ export default async function CategoryPage({ params }: Props) {
         title={cat.name}
         subtitle={cat.description}
       />
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="wide">
           <Link
             href="/products"
             className="inline-flex items-center gap-2 text-slate-500 hover:text-primary-900 text-sm font-medium mb-10 transition-colors group"
@@ -51,7 +52,7 @@ export default async function CategoryPage({ params }: Props) {
             All Products
           </Link>
           <ProductGrid products={categoryProducts} />
-        </div>
+        </Container>
       </section>
     </>
   );

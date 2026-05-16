@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Button } from '@/components/ui/Button';
+import { Container } from '@/components/layout/Container';
 import { categories } from '@/data/categories';
 
 export function FeaturedCategories() {
@@ -17,8 +18,8 @@ export function FeaturedCategories() {
   }
 
   return (
-    <section className="bg-surface py-20 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-surface py-20">
+      <Container size="wide">
 
         {/* Header row */}
         <ScrollReveal>
@@ -103,7 +104,7 @@ export function FeaturedCategories() {
           </div>
         </div>
 
-      </div>
+      </Container>
     </section>
   );
 }

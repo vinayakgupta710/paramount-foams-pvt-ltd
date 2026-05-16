@@ -1,11 +1,12 @@
 import { Sparkles, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { Container } from '@/components/layout/Container';
 
 export function CustomBrandingBanner() {
   return (
-    <section className="bg-surface py-24 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-surface py-24">
+      <Container size="content">
         <ScrollReveal>
           <div className="bg-gradient-brand rounded-3xl p-10 md:p-16 flex flex-col lg:flex-row items-center gap-10">
             <div className="flex-1 text-center lg:text-left">
@@ -42,7 +43,7 @@ export function CustomBrandingBanner() {
             </div>
           </div>
         </ScrollReveal>
-      </div>
+      </Container>
     </section>
   );
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PageHero } from '@/components/layout/PageHero';
+import { Container } from '@/components/layout/Container';
 import { FoamGrid } from '@/components/foams/FoamGrid';
 import { foams } from '@/data/foams';
 
@@ -17,10 +18,10 @@ export default function RawMaterialsPage() {
         title="Cross-Linked Polyolefin Foams"
         subtitle="The range of foam materials we manufacture, from general-purpose XPE to ultra-thin films, conductive grades, and laminated insulation systems."
       />
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="wide">
           <FoamGrid foams={foams} />
-        </div>
+        </Container>
       </section>
     </>
   );

@@ -1,6 +1,7 @@
 import { Shield, Award, Truck, Paintbrush } from 'lucide-react';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { Container } from '@/components/layout/Container';
 
 const reasons = [
   {
@@ -31,8 +32,8 @@ const reasons = [
 
 export function WhyUsSection() {
   return (
-    <section className="bg-white py-24 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-white py-24">
+      <Container size="content">
         <ScrollReveal>
           <SectionHeading
             eyebrow="Why Paramount"
@@ -58,7 +59,7 @@ export function WhyUsSection() {
             </ScrollReveal>
           ))}
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

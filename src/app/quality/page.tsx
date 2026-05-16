@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PageHero } from '@/components/layout/PageHero';
+import { Container } from '@/components/layout/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
@@ -35,8 +36,8 @@ export default function QualityPage() {
       />
 
       {/* Process */}
-      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-white py-16">
+        <Container size="content">
           <ScrollReveal>
             <SectionHeading
               eyebrow="Our Process"
@@ -58,12 +59,12 @@ export default function QualityPage() {
               </ScrollReveal>
             ))}
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Standards */}
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="content">
           <ScrollReveal>
             <SectionHeading
               eyebrow="Standards"
@@ -116,12 +117,12 @@ export default function QualityPage() {
               ))}
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Certificates */}
-      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-white py-16">
+        <Container size="content">
           <ScrollReveal>
             <SectionHeading
               eyebrow="Certifications"
@@ -155,12 +156,13 @@ export default function QualityPage() {
               </ScrollReveal>
             ))}
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* CTA */}
-      <section className="bg-primary-900 py-16 px-4 sm:px-6 lg:px-8 text-center">
-        <ScrollReveal>
+      <section className="bg-primary-900 py-16">
+        <Container size="prose" className="text-center">
+          <ScrollReveal>
           <h2 className="font-heading text-2xl font-bold text-white mb-4">Need Test Reports?</h2>
           <p className="text-primary-200 mb-8 max-w-xl mx-auto">
             We can provide third-party test certificates on request for any product category.
@@ -169,6 +171,7 @@ export default function QualityPage() {
             Request Test Reports <ArrowRight className="w-4 h-4" />
           </Button>
         </ScrollReveal>
+        </Container>
       </section>
     </>
   );

@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { CheckCircle, ArrowLeft } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
+import { Container } from '@/components/layout/Container';
 import { ProductGrid } from '@/components/products/ProductGrid';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -38,21 +39,21 @@ export default async function ApplicationDetailPage({ params }: Props) {
   return (
     <PageWrapper>
       {/* Hero */}
-      <section className="relative bg-gradient-hero pt-32 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+      <section className="relative bg-gradient-hero pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <Image src={app.image} alt={app.name} fill className="object-cover" />
         </div>
         <div className="absolute inset-0 bg-gradient-hero opacity-80" />
-        <div className="relative max-w-4xl mx-auto text-center">
+        <Container size="prose" className="relative text-center">
           <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">Application</p>
           <h1 className="font-heading text-4xl md:text-5xl font-bold text-white mb-6">{app.name}</h1>
           <p className="text-primary-200 text-lg leading-relaxed">{app.description}</p>
-        </div>
+        </Container>
       </section>
 
       {/* Use Cases */}
-      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+      <section className="bg-white py-16">
+        <Container size="prose">
           <ScrollReveal>
             <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">Use Cases</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -64,13 +65,13 @@ export default async function ApplicationDetailPage({ params }: Props) {
               ))}
             </div>
           </ScrollReveal>
-        </div>
+        </Container>
       </section>
 
       {/* Recommended Products */}
       {linkedProducts.length > 0 && (
-        <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-7xl mx-auto">
+        <section className="bg-surface py-16">
+          <Container size="wide">
             <ScrollReveal>
               <SectionHeading
                 eyebrow="Recommended Products"
@@ -81,17 +82,17 @@ export default async function ApplicationDetailPage({ params }: Props) {
             <div className="mt-10">
               <ProductGrid products={linkedProducts} />
             </div>
-          </div>
+          </Container>
         </section>
       )}
 
       {/* Back */}
-      <div className="bg-white py-8 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <div className="bg-white py-8">
+        <Container size="content">
           <Link href="/applications" className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm">
             <ArrowLeft className="w-4 h-4" /> Back to Applications
           </Link>
-        </div>
+        </Container>
       </div>
     </PageWrapper>
   );

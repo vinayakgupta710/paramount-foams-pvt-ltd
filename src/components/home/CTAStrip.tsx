@@ -1,11 +1,12 @@
 import { Button } from '@/components/ui/Button';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { Container } from '@/components/layout/Container';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 
 export function CTAStrip() {
   return (
-    <section className="bg-primary-900 py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-4xl mx-auto text-center">
+    <section className="bg-primary-900 py-16">
+      <Container size="prose" className="text-center">
         <ScrollReveal>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-white mb-4">
             Got a requirement? We've got the foam for it.
@@ -29,7 +30,7 @@ export function CTAStrip() {
             </a>
           </div>
         </ScrollReveal>
-      </div>
+      </Container>
     </section>
   );
 }

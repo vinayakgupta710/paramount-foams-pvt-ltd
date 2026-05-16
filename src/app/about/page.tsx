@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { PageHero } from '@/components/layout/PageHero';
+import { Container } from '@/components/layout/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { CheckCircle } from 'lucide-react';
@@ -79,8 +80,8 @@ export default function AboutPage() {
       />
 
       {/* Who we are */}
-      <section className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-3xl mx-auto text-center">
+      <section className="bg-white py-20">
+        <Container size="prose" className="text-center">
           <ScrollReveal>
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-6">
               Pioneers of XPE foam in India.
@@ -97,12 +98,12 @@ export default function AboutPage() {
               it leaves our facility.
             </p>
           </ScrollReveal>
-        </div>
+        </Container>
       </section>
 
       {/* Three pillars */}
-      <section className="bg-surface py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+      <section className="bg-surface py-20">
+        <Container size="content">
           <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-slate-200 rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-sm">
 
             {/* Pillar 1: Made in India */}
@@ -169,12 +170,12 @@ export default function AboutPage() {
             </ScrollReveal>
 
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Facility */}
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="wide">
           <ScrollReveal>
             <SectionHeading
               eyebrow="Our Facility"
@@ -205,12 +206,12 @@ export default function AboutPage() {
               </ScrollReveal>
             ))}
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Mission & Vision */}
-      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-5xl mx-auto">
+      <section className="bg-white py-16">
+        <Container size="content">
           <ScrollReveal>
             <SectionHeading eyebrow="Purpose" title="Mission & Vision" />
           </ScrollReveal>
@@ -234,12 +235,12 @@ export default function AboutPage() {
               </div>
             </ScrollReveal>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Values */}
-      <section className="bg-surface py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-surface py-16">
+        <Container size="content">
           <ScrollReveal>
             <SectionHeading eyebrow="What We Stand For" title="Our Values" />
           </ScrollReveal>
@@ -256,12 +257,12 @@ export default function AboutPage() {
               </ScrollReveal>
             ))}
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Timeline */}
-      <section className="bg-white py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-3xl mx-auto">
+      <section className="bg-white py-16">
+        <Container size="prose">
           <ScrollReveal>
             <SectionHeading eyebrow="Our Journey" title="Company Milestones" align="left" />
           </ScrollReveal>
@@ -283,7 +284,7 @@ export default function AboutPage() {
               ))}
             </div>
           </div>
-        </div>
+        </Container>
       </section>
     </>
   );
