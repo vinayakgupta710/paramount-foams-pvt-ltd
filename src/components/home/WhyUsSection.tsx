@@ -5,27 +5,27 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 const reasons = [
   {
     icon: Shield,
-    title: 'ISO-Tested Quality',
+    title: 'ISO 9001 Certified',
     description:
-      'Every batch is tested against IS 12544, ISO 844, ASTM D1621, and other international standards. Third-party lab verification available on request.',
+      'Paramount Foam Pvt Ltd is certified under ISO 9001 Quality Management System. Every product is built to national and international standards, with third-party lab verification available on request.',
   },
   {
     icon: Paintbrush,
     title: 'Custom Laser Branding',
     description:
-      'We offer in-house laser-imprint technology for custom logos, patterns, and text on any foam product, ideal for branded sports equipment and promotional items.',
+      'We offer in-house laser-imprint technology for custom logos, patterns, and text on any foam product, ideal for branded sports equipment, yoga mats, and promotional items.',
   },
   {
     icon: Truck,
     title: 'Bulk B2B Supply',
     description:
-      'Serving wholesalers, distributors, and institutional buyers with bulk order capability, consistent lead times, and competitive pricing for large volumes.',
+      'Serving wholesalers, distributors, and institutional buyers with bulk order capability across sheets, rolls, pipes, and finished products. Competitive pricing with consistent lead times.',
   },
   {
     icon: Award,
-    title: '25+ Years of Expertise',
+    title: 'India\'s First XPE Manufacturer',
     description:
-      'Incorporated in 2000, Paramount Foam Pvt Ltd brings over two decades of specialised XLPE foam manufacturing knowledge, ensuring every product meets the performance requirements of its application.',
+      'Incorporated in 2000, Paramount was the first Indian company to indigenously manufacture Polyethylene Insulation for both thermal and sound insulation, with over 25 years of specialised XPE foam expertise.',
   },
 ];
 

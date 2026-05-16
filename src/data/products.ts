@@ -62,9 +62,9 @@ export const products: Product[] = [
     name: 'XLPE/XPE Chemically Cross-linked Foam Sheets & Rolls',
     slug: 'fr-xpe',
     category: 'insulation-thermal',
-    shortDescription: 'Chemically cross-linked closed-cell fire-retardant XPE foam sheets and rolls for HVAC, duct insulation, and automotive applications.',
+    shortDescription: 'Paramount FR-XPE: India\'s first indigenously manufactured chemically cross-linked closed-cell polyethylene foam for HVAC, duct insulation, automotive, and PEB applications.',
     description:
-      'FR-XPE is our fire-retardant chemically crosslinked closed-cell polyethylene insulation foam. It incorporates a halogen-free phosphorus/nitrogen FR system that makes it self-extinguishing and non-dripping. Available in sheets, pipes, and rolls with optional factory-laminated aluminium foil, metalized foil, UV-laminated foil, or fibre glass cloth facings. Rated Class O (BS 476 Pt 6) and Class 1 (BS 476 Pt 7).',
+      'Paramount FR-XPE is our flagship fire-retardant chemically crosslinked closed-cell polyethylene insulation foam. XPE is produced by cross-linking hydrocarbon molecules tri-dimensionally, forming millions of independent, non-intercommunicating closed cells that entrap nitrogen gas. This unique cellular structure is what gives the material its outstanding thermal resistance: thermal conductivity remains low and constant for the entire lifetime of the installation, with no degradation from moisture. FR-XPE incorporates a halogen-free phosphorus/nitrogen fire-retardant system, making it self-extinguishing and non-dripping. Available in sheets, pipes, and rolls with optional factory-laminated aluminium foil, metalized foil, UV-laminated foil, or fibre glass cloth facings. It also delivers excellent sound insulation and vibration dampening. Rated Class O (BS 476 Pt 6) and Class 1 (BS 476 Pt 7).',
     specs: [
       { label: 'Material', value: 'Chemically Crosslinked XLPE Foam' },
       { label: 'Thickness', value: '3mm – 50mm' },

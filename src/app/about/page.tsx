@@ -74,8 +74,8 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="Our Story"
-        title="25+ Years of Foam Engineering"
-        subtitle="Incorporated in 2000, Paramount Foam Pvt Ltd is India's first company to indigenously manufacture XPE Polyethylene Insulation, spanning 7 product categories across India and international markets."
+        title="India's Original XPE Pioneer"
+        subtitle="Incorporated on 14th February 2000, Paramount Foam Pvt Ltd became the first Indian company to indigenously manufacture Polyethylene Insulation for thermal and sound insulation, operating from Sonepat, Haryana."
       />
 
       {/* Who we are */}
@@ -83,16 +83,18 @@ export default function AboutPage() {
         <div className="max-w-3xl mx-auto text-center">
           <ScrollReveal>
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-6">
-              Foam, engineered for the real world.
+              Pioneers of XPE foam in India.
             </h2>
             <p className="text-slate-500 text-lg leading-relaxed">
               Paramount Foam Pvt Ltd is the first Indian company to indigenously manufacture
-              Polyethylene Insulation for both thermal and sound insulation. From our state-of-the-art
-              facility in Sonepat, Haryana, we manufacture cross-linked polyethylene foam products
-              across seven categories: thermal and acoustic insulation, construction and waterproofing,
-              automotive and OEM, adhesives and coatings, sports and fitness, agricultural, and kids
-              and education. Every product leaves our facility tested, certified, and built to perform
-              in the conditions our customers actually face.
+              Polyethylene Insulation for both thermal and sound insulation. Founded in 2000 at our
+              state-of-the-art facility in Sonepat, Haryana, we produce Paramount FR-XPE: a
+              cross-linked closed-cell polyethylene foam where millions of independent, non-intercommunicating
+              cells trap nitrogen gas, giving the material its outstanding thermal resistance,
+              moisture barrier, and vibration-dampening properties that remain stable for the lifetime
+              of the installation. From sheets, rolls, and pre-formed pipes to yoga mats, baby play
+              mats, and sports flooring, every product is engineered, tested, and certified before
+              it leaves our facility.
             </p>
           </ScrollReveal>
         </div>
@@ -117,9 +119,10 @@ export default function AboutPage() {
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
                   Our factory at 0-1 and 0-1A, Industrial Area, Sonepat, Haryana is entirely
-                  home-grown. Shorter lead times, lower freight costs, and products tested for Indian
-                  conditions including extreme heat, high humidity, and monsoon moisture. We build for
-                  what our customers actually deal with, not what a foreign standard assumes.
+                  home-grown. We handle everything in-house: from indigenous compound formation right
+                  through to finished product. Shorter lead times, lower freight costs, and products
+                  engineered for Indian conditions including extreme heat, high humidity, and monsoon
+                  moisture.
                 </p>
               </div>
             </ScrollReveal>
@@ -157,9 +160,10 @@ export default function AboutPage() {
                   Better materials. Lighter footprint.
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  All our products are free of harmful chemicals and built to last longer, which means
-                  less replacement and less waste. We invest in new formulations, including India-first
-                  products developed with CSIR-CBRI, that raise the bar on what foam can do.
+                  Paramount FR-XPE is CFC/HCFC-free, RoHS compliant, and built to outlast conventional
+                  insulation materials. The closed-cell structure means insulation properties are
+                  retained for the life of the product, eliminating the thermal degradation that
+                  affects open-cell and fibre-based alternatives.
                 </p>
               </div>
             </ScrollReveal>
