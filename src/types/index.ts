@@ -44,12 +44,26 @@ export interface Application {
   useCases: string[];
 }
 
-export interface RawMaterial {
+export interface FoamSpec {
+  label: string;
+  value: string;
+}
+
+export interface FoamApplication {
+  label: string;
+  applicationSlug?: string;
+}
+
+export interface Foam {
   id: string;
   name: string;
-  chemicalName: string;
-  role: string;
+  slug: string;
+  shortDescription: string;
   description: string;
+  specs: FoamSpec[];
+  features: string[];
+  properties: string[];
+  applications: FoamApplication[];
 }
 
 export interface QualityStandard {

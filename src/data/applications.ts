@@ -171,3 +171,9 @@ export const applications: Application[] = [
 export function getApplicationBySlug(slug: string): Application | undefined {
   return applications.find((a) => a.slug === slug);
 }
+
+export function getApplicationsBySlugs(slugs: string[]): Application[] {
+  return slugs
+    .map((slug) => applications.find((a) => a.slug === slug))
+    .filter((a): a is Application => Boolean(a));
+}
