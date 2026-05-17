@@ -165,7 +165,7 @@ export default function QualityPage() {
           <ScrollReveal>
           <h2 className="font-heading text-2xl font-bold text-white mb-4">Need Test Reports?</h2>
           <p className="text-primary-200 mb-8 max-w-xl mx-auto">
-            We can provide third-party test certificates on request for any product category.
+            Need certifications, datasheets, or technical specs for your application? Get in touch and our team will share what's relevant for the product you're evaluating.
           </p>
           <Button href="/contact">
             Request Test Reports <ArrowRight className="w-4 h-4" />

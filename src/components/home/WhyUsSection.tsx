@@ -8,7 +8,7 @@ const reasons = [
     icon: Shield,
     title: 'ISO 9001 Certified',
     description:
-      'Paramount Foam Pvt Ltd is certified under ISO 9001 Quality Management System. Every product is built to national and international standards, with third-party lab verification available on request.',
+      'Paramount Foam Pvt Ltd is certified under ISO 9001 Quality Management System. Every product is built to national and international standards.',
   },
   {
     icon: Paintbrush,
@@ -24,9 +24,9 @@ const reasons = [
   },
   {
     icon: Award,
-    title: 'India\'s First XPE Manufacturer',
+    title: 'Among India\'s First XPE Manufacturers',
     description:
-      'Incorporated in 2000, Paramount was the first Indian company to indigenously manufacture Polyethylene Insulation for both thermal and sound insulation, with over 25 years of specialised XPE foam expertise.',
+      'Incorporated in 2000, Paramount was one of the first homegrown manufacturers of Polyethylene Insulation for both thermal and sound insulation, with over 25 years of specialised XPE foam expertise across HVAC, automotive, PEB, defence, sports, and waterproofing.',
   },
 ];
 

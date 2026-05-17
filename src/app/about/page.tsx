@@ -8,13 +8,13 @@ import { CheckCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about Paramount Foams Pvt Ltd: India\'s first indigenous manufacturer of XPE Polyethylene Insulation, incorporated in 2000. 25+ years of XLPE foam manufacturing expertise across 7 product categories, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India and 8+ countries.',
+  description: 'Learn about Paramount Foams Pvt Ltd: one of India\'s first homegrown manufacturers of XPE Polyethylene Insulation, incorporated in 2000. 25+ years of XLPE foam manufacturing expertise across HVAC, automotive, PEB, defence, sports, and waterproofing, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India and 8+ countries.',
 };
 
 const values = [
-  { title: 'Quality First', description: 'Every batch is tested against IS 12544, ISO 844, ASTM D1621, BS 476, and other international standards. Third-party lab verification available on request.' },
+  { title: 'Quality First', description: 'Every batch is tested against IS 12544, ISO 844, ASTM D1621, BS 476, and other international standards.' },
   { title: 'Customer Partnership', description: 'We work with wholesalers, OEM manufacturers, and institutional buyers as long-term partners, with consistent lead times and dedicated account support.' },
-  { title: 'Innovation', description: 'From our Insulogy thermal insulation sub-brand to fire protection coatings developed in collaboration with CSIR-CBRI Roorkee, we invest continuously in R&D and formulation technology.' },
+  { title: 'Innovation', description: 'From our Insulogy thermal insulation sub-brand to fire protection coatings, we invest continuously in R&D and formulation technology.' },
   { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality: every order, every time. What we quote is what you receive.' },
 ];
 
@@ -59,15 +59,14 @@ const facilityPhotos = [
 ];
 
 const milestones = [
-  { year: '2000', event: 'Paramount Foam Pvt Ltd incorporated on 14th February 2000, registered with Dy. Registrar of Companies, N.C.T. of Delhi and Haryana. Manufacturing operations commenced at 0-1 and 0-1A, Industrial Area, Sonepat, Haryana, under Director Ajay Gupta (MTech, University of Sheffield). Became the first Indian company to indigenously manufacture XPE Polyethylene Insulation.' },
+  { year: '2000', event: 'Paramount Foam Pvt Ltd incorporated on 14th February 2000. Manufacturing operations commenced at Sonepat, Haryana, under Director Ajay Gupta. Became one of the first homegrown manufacturers of XPE Polyethylene Insulation, certified to ISO 9001:2007.' },
   { year: '2008', event: 'Expanded the foam product range with a dedicated sports and fitness line, introducing yoga mats, gym mats, and play mats for institutional and wholesale buyers.' },
   { year: '2012', event: 'Grew the sports range further with professional wrestling mats, kabaddi mats, and sports flooring systems for institutional buyers across India.' },
   { year: '2015', event: 'Invested in in-house laser-imprint branding technology, enabling custom OEM logos and patterns on any foam product.' },
-  { year: '2018', event: 'Launched FR-XPE fire-retardant foam for automotive and construction markets, achieving Class O (BS 476) and CBRI approval.' },
+  { year: '2018', event: 'Launched FR-XPE fire-retardant foam for automotive and construction markets.' },
   { year: '2021', event: 'Expanded export operations to 8+ countries and introduced the Radiant Barrier Hybrid Reflective Insulation for PEB structures.' },
   { year: '2023', event: 'Launched the Insulogy sub-brand, a dedicated range of advanced thermal and acoustic insulation products including Thermo Isolate, Acco Isolate Acoustic, NBR Elastomeric Foam, and XPE Pipe Insulation.' },
-  { year: '2024', event: 'Introduced the ADHINS product line: synthetic rubber adhesives, UV-protective coatings, intumescent fire paint (CSIR-CBRI technology), and food-grade duct sealant.' },
-  { year: '2025', event: 'Added IXPE Irradiation Crosslinked foam to the product range, expanded into Automotive & OEM with Prothin Foam, and Railway & Transit applications with EN 45545-2 and IMO-compliant insulation solutions. Now 9 official product lines across 7 categories.' },
+  { year: '2024', event: 'Introduced the ADHINS product line: synthetic rubber adhesives, UV-protective coatings, intumescent fire paint, and food-grade duct sealant.' },
 ];
 
 export default function AboutPage() {
@@ -76,7 +75,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="Our Story"
         title="India's Original XPE Pioneer"
-        subtitle="Incorporated on 14th February 2000, Paramount Foam Pvt Ltd became the first Indian company to indigenously manufacture Polyethylene Insulation for thermal and sound insulation, operating from Sonepat, Haryana."
+        subtitle="Incorporated on 14th February 2000, Paramount Foam Pvt Ltd became one of the first homegrown manufacturers of Polyethylene Insulation for thermal and sound insulation, operating from Sonepat, Haryana."
       />
 
       {/* Who we are */}
@@ -87,15 +86,17 @@ export default function AboutPage() {
               Pioneers of XPE foam in India.
             </h2>
             <p className="text-slate-500 text-lg leading-relaxed">
-              Paramount Foam Pvt Ltd is the first Indian company to indigenously manufacture
+              Paramount Foam Pvt Ltd is one of the first homegrown manufacturers of
               Polyethylene Insulation for both thermal and sound insulation. Founded in 2000 at our
               state-of-the-art facility in Sonepat, Haryana, we produce Paramount FR-XPE: a
               cross-linked closed-cell polyethylene foam where millions of independent, non-intercommunicating
               cells trap nitrogen gas, giving the material its outstanding thermal resistance,
               moisture barrier, and vibration-dampening properties that remain stable for the lifetime
-              of the installation. From sheets, rolls, and pre-formed pipes to yoga mats, baby play
-              mats, and sports flooring, every product is engineered, tested, and certified before
-              it leaves our facility.
+              of the installation. The result outperforms conventional materials including nitrile
+              rubber at significantly lower equivalent thickness, and is trusted across HVAC,
+              automotive, PEB structures, defence, sports, and waterproofing. From sheets, rolls,
+              and pre-formed pipes to yoga mats, baby play mats, and sports flooring, every product
+              is engineered, tested, and certified before it leaves our facility.
             </p>
           </ScrollReveal>
         </Container>
@@ -119,11 +120,12 @@ export default function AboutPage() {
                   Made in India. Made for India.
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Our factory at 0-1 and 0-1A, Industrial Area, Sonepat, Haryana is entirely
-                  home-grown. We handle everything in-house: from indigenous compound formation right
-                  through to finished product. Shorter lead times, lower freight costs, and products
-                  engineered for Indian conditions including extreme heat, high humidity, and monsoon
-                  moisture.
+                  Our factory at Sonepat, Haryana is entirely
+                  home-grown. We handle everything end-to-end: from compound formulation right
+                  through to finished product, with optional metalized foil, aluminium foil, UV
+                  barrier film, and adhesive-coated finishes. Shorter lead times, lower freight
+                  costs, and products engineered for Indian conditions including extreme heat, high
+                  humidity, and monsoon moisture.
                 </p>
               </div>
             </ScrollReveal>
