@@ -38,7 +38,7 @@ export const foamThemes: Record<string, FoamTheme> = {
     icon: Zap,
   },
   'thermal-insulation-foam': {
-    gradient: 'from-accent-400 via-accent-600 to-red-900',
+    gradient: 'from-amber-400 via-orange-600 to-red-800',
     icon: Sun,
   },
   'duct-insulation-foam': {

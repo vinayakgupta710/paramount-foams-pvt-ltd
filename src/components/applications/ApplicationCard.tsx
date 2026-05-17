@@ -27,7 +27,7 @@ export function ApplicationCard({ application }: ApplicationCardProps) {
         <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent" />
         {application.slug === INSULOGY_SLUG && (
           <div className="absolute top-3 left-3">
-            <span className="inline-flex items-center gap-1 bg-accent-500 text-white text-xs font-bold px-2.5 py-1 rounded-full shadow">
+            <span className="inline-flex items-center gap-1 bg-amber-400 text-amber-900 text-xs font-bold px-2.5 py-1 rounded-full shadow">
               ✦ Insulogy
             </span>
           </div>
