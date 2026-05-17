@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { CheckCircle, Download, ArrowLeft, ArrowRight } from 'lucide-react';
+import { CheckCircle, ArrowLeft, ArrowRight } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
 import { Container } from '@/components/layout/Container';
 import { ProductGallery } from '@/components/products/ProductGallery';
@@ -95,10 +95,6 @@ export default async function ProductDetailPage({ params }: Props) {
                   <Button href="/contact" size="lg">
                     Request a Quote
                     <ArrowRight className="w-5 h-5" />
-                  </Button>
-                  <Button href="/downloads" variant="outline" size="lg">
-                    <Download className="w-5 h-5" />
-                    Download Catalogue
                   </Button>
                 </div>
 
