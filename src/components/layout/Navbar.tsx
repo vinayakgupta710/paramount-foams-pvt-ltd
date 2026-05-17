@@ -2,8 +2,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { usePathname } from 'next/navigation';
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/Button';
@@ -14,7 +13,6 @@ const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
   { label: 'Products', href: '/products', hasDropdown: true },
-  { label: 'Foams', href: '/foams' },
   { label: 'Applications', href: '/applications' },
   { label: 'Quality & Testing', href: '/quality' },
   { label: 'Downloads', href: '/downloads' },
@@ -23,28 +21,10 @@ const navLinks = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [productsOpen, setProductsOpen] = useState(false);
-  const pathname = usePathname();
-  const isLightBgPage =
-    /^\/products\/[^/]+\/[^/]+$/.test(pathname) ||
-    /^\/foams\/[^/]+$/.test(pathname) ||
-    /^\/applications\/[^/]+$/.test(pathname);
-  const solid = isLightBgPage || scrolled;
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
 
   return (
-    <header
-      className={cn(
-        'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-        solid ? 'bg-white/95 backdrop-blur-md shadow-md' : 'bg-transparent'
-      )}
-    >
+    <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-md">
       <Container as="nav" size="content">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
@@ -55,27 +35,12 @@ export function Navbar() {
           >
             <div className="relative w-[110px] h-10 lg:w-[132px] lg:h-12">
               <Image
-                src="/paramount-foams-logo-white.png"
+                src="/paramount-foams-logo.png"
                 alt="Paramount Foams Pvt Ltd"
                 fill
                 priority
                 sizes="132px"
-                className={cn(
-                  'object-contain object-left transition-opacity duration-300',
-                  solid ? 'opacity-0' : 'opacity-100'
-                )}
-              />
-              <Image
-                src="/paramount-foams-logo.png"
-                alt=""
-                aria-hidden
-                fill
-                priority
-                sizes="132px"
-                className={cn(
-                  'object-contain object-left transition-opacity duration-300',
-                  solid ? 'opacity-100' : 'opacity-0'
-                )}
+                className="object-contain object-left"
               />
             </div>
           </Link>
@@ -85,14 +50,7 @@ export function Navbar() {
             {navLinks.map((link) =>
               link.hasDropdown ? (
                 <div key={link.href} className="relative group">
-                  <button
-                    className={cn(
-                      'flex items-center gap-1 px-3 py-2 rounded-md text-sm font-medium transition-colors',
-                      solid
-                        ? 'text-slate-700 hover:text-primary-900 hover:bg-primary-50'
-                        : 'text-white/90 hover:text-white hover:bg-white/10'
-                    )}
-                  >
+                  <button className="flex items-center gap-1 px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:text-primary-900 hover:bg-primary-50 transition-colors">
                     {link.label}
                     <ChevronDown className="w-3 h-3" />
                   </button>
@@ -123,12 +81,7 @@ export function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={cn(
-                    'px-3 py-2 rounded-md text-sm font-medium transition-colors',
-                    solid
-                      ? 'text-slate-700 hover:text-primary-900 hover:bg-primary-50'
-                      : 'text-white/90 hover:text-white hover:bg-white/10'
-                  )}
+                  className="px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:text-primary-900 hover:bg-primary-50 transition-colors"
                 >
                   {link.label}
                 </Link>
@@ -146,10 +99,7 @@ export function Navbar() {
           {/* Mobile hamburger */}
           <button
             onClick={() => setOpen(!open)}
-            className={cn(
-              'lg:hidden p-2 rounded-md transition-colors',
-              solid ? 'text-slate-700' : 'text-white'
-            )}
+            className="lg:hidden p-2 rounded-md text-slate-700 transition-colors"
             aria-label="Toggle menu"
           >
             {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}

@@ -25,7 +25,7 @@ export const applications: Application[] = [
       '/applications/construction/foam-underlayment.jpg',
       '/applications/construction/pe-underlayment.jpg',
     ],
-    linkedProductSlugs: ['flooring-underlay', 'insulated-foam-tube'],
+    linkedProductSlugs: ['insulated-foam-tube', 'xpe-foam', 'ixpe-foam', 'thermal-duct-insulation-foam'],
     useCases: [
       'Roof and air reflective insulation',
       'Building wall insulation',
@@ -49,7 +49,7 @@ export const applications: Application[] = [
       '/applications/automotive/automotive-3-1.jpg',
       '/applications/automotive/automotive-4.jpg',
     ],
-    linkedProductSlugs: ['insulated-foam-tube'],
+    linkedProductSlugs: ['insulated-foam-tube', 'xpe-foam', 'ixpe-foam', 'open-cell-foam'],
     useCases: [
       'Interior door and trim panels',
       'Air ducts and HVAC routing',
@@ -72,7 +72,7 @@ export const applications: Application[] = [
       '/applications/hvac/central-air-conditioning-pipe-cladding.jpg',
       '/applications/hvac/Hot-and-cold-water-pipe-cladding.jpg',
     ],
-    linkedProductSlugs: ['insulated-foam-tube', 'flooring-underlay'],
+    linkedProductSlugs: ['insulated-foam-tube', 'xpe-foam', 'ixpe-foam', 'thermal-duct-insulation-foam', 'pipe-insulation-foam', 'open-cell-foam'],
     useCases: [
       'AC pipe insulation for small and large-diameter copper lines',
       'Air conditioning panel insulation',
@@ -96,7 +96,7 @@ export const applications: Application[] = [
       '/applications/foam-tape/foam-tape-5.jpg',
       '/applications/foam-tape/foam-tape-6.jpg',
     ],
-    linkedProductSlugs: [],
+    linkedProductSlugs: ['xpe-foam', 'ixpe-foam', 'ultra-thin-ixpe-foam'],
     useCases: [
       'Building and construction sealing tapes',
       'Automotive trim, gasket, and mounting tapes',
@@ -143,7 +143,7 @@ export const applications: Application[] = [
       '/applications/packaging/packing-4.jpg',
       '/applications/packaging/QQ20200925085118.jpg',
     ],
-    linkedProductSlugs: [],
+    linkedProductSlugs: ['xpe-foam', 'ixpe-foam', 'ultra-thin-ixpe-foam', 'open-cell-foam'],
     useCases: [
       'General protective packing for fragile and high-value goods',
       'Foam inserts for electronics and precision instruments',
@@ -178,7 +178,7 @@ export const applications: Application[] = [
       '/applications/sport-liesure/archery.jpg',
       '/applications/sport-liesure/Foam-shose.png',
     ],
-    linkedProductSlugs: ['camping-pad', 'floating-mat', 'shock-pad', 'pool-cover'],
+    linkedProductSlugs: ['camping-mat', 'floating-mat', 'shock-pad', 'pool-cover', 'xpe-foam', 'ixpe-foam'],
     useCases: [
       'Camping pads and hiking mats',
       'Army and sleeping mats',

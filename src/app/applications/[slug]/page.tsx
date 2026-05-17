@@ -5,14 +5,12 @@ import { CheckCircle, ArrowLeft } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
 import { Container } from '@/components/layout/Container';
 import { ProductGrid } from '@/components/products/ProductGrid';
-import { FoamGrid } from '@/components/foams/FoamGrid';
 import { ProductGallery } from '@/components/products/ProductGallery';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
 import { getApplicationBySlug, applications } from '@/data/applications';
 import { getProductsBySlugs } from '@/data/products';
-import { getFoamsByApplicationSlug } from '@/data/foams';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -38,7 +36,6 @@ export default async function ApplicationDetailPage({ params }: Props) {
   if (!app) notFound();
 
   const linkedProducts = getProductsBySlugs(app.linkedProductSlugs);
-  const relatedFoams = getFoamsByApplicationSlug(app.slug);
 
   return (
     <PageWrapper>
@@ -112,24 +109,6 @@ export default async function ApplicationDetailPage({ params }: Props) {
             </ScrollReveal>
             <div className="mt-10">
               <ProductGrid products={linkedProducts} />
-            </div>
-          </Container>
-        </section>
-      )}
-
-      {/* Related Foam Materials */}
-      {relatedFoams.length > 0 && (
-        <section className={`${linkedProducts.length > 0 ? 'bg-surface' : 'bg-white'} py-16`}>
-          <Container size="wide">
-            <ScrollReveal>
-              <SectionHeading
-                eyebrow="Related Materials"
-                title="Foams used in this application"
-                align="left"
-              />
-            </ScrollReveal>
-            <div className="mt-10">
-              <FoamGrid foams={relatedFoams} />
             </div>
           </Container>
         </section>

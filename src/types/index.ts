@@ -45,30 +45,6 @@ export interface Application {
   useCases: string[];
 }
 
-export interface FoamSpec {
-  label: string;
-  value: string;
-}
-
-export interface FoamApplication {
-  label: string;
-  applicationSlug?: string;
-}
-
-export interface Foam {
-  id: string;
-  name: string;
-  slug: string;
-  shortDescription: string;
-  description: string;
-  specs: FoamSpec[];
-  features: string[];
-  properties: string[];
-  applications: FoamApplication[];
-  image?: string;
-  gallery?: string[];
-}
-
 export interface QualityStandard {
   code: string;
   name: string;
