@@ -18,43 +18,30 @@ const values = [
   { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality: every order, every time. What we quote is what you receive.' },
 ];
 
-// Replace src values with real photos when available.
-// Recommended dimensions: 1200×800px, JPEG, <300 KB each.
 const facilityPhotos = [
   {
-    src: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&q=80',
+    src: '/paramount-factory/CTF-foam-machine.jpg',
     alt: 'Paramount Foams manufacturing plant',
     caption: 'Manufacturing Plant',
-    // Top-left: occupies 2 columns × 2 rows (the hero tile)
     gridClass: 'col-start-1 col-span-2 row-start-1 row-span-2',
   },
   {
-    src: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80',
-    alt: 'XLPE foam extrusion line',
+    src: '/paramount-factory/CTF-foam-machine2.jpg',
+    alt: 'XPE foam extrusion line',
     caption: 'Extrusion Line',
-    // Top-right
     gridClass: 'col-start-3 row-start-1',
   },
   {
-    src: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80',
-    alt: 'Quality control and testing lab',
-    caption: 'QC & Testing Lab',
-    // Middle-right
+    src: '/paramount-factory/CTF-foam-machine3.jpg',
+    alt: 'Foam processing on the production floor',
+    caption: 'Foam Processing',
     gridClass: 'col-start-3 row-start-2',
   },
   {
-    src: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=800&q=80',
-    alt: 'Foam sheet cutting and finishing',
-    caption: 'Cutting & Finishing',
-    // Bottom-left: single tile
-    gridClass: 'col-start-1 row-start-3',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1553413077-190dd305871c?w=800&q=80',
-    alt: 'Finished goods warehouse and dispatch',
-    caption: 'Warehouse & Dispatch',
-    // Bottom-right: spans 2 columns
-    gridClass: 'col-start-2 col-span-2 row-start-3',
+    src: '/paramount-factory/ScreenShot_2026-04-13_132442_062.png',
+    alt: 'Paramount Foams production floor',
+    caption: 'Production Floor',
+    gridClass: 'col-start-1 col-span-3 row-start-3',
   },
 ];
 
