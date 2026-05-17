@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { HeroSection } from '@/components/home/HeroSection';
 // import { StatsBar } from '@/components/home/StatsBar';
-import { TrustedBySection } from '@/components/home/TrustedBySection';
+// import { TrustedBySection } from '@/components/home/TrustedBySection';
 import { FeaturedCategories } from '@/components/home/FeaturedCategories';
 import { WhyUsSection } from '@/components/home/WhyUsSection';
 import { CustomBrandingBanner } from '@/components/home/CustomBrandingBanner';
@@ -17,7 +17,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <TrustedBySection />
+      {/* <TrustedBySection /> */}
       {/* <StatsBar /> */}
       <FeaturedCategories />
       <WhyUsSection />
