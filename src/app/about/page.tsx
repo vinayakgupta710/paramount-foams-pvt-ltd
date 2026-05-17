@@ -20,19 +20,19 @@ const values = [
 
 const facilityPhotos = [
   {
-    src: '/paramount-factory/CTF-foam-machine.jpg',
+    src: '/paramount-factory/paramount-foam-machine.jpg',
     alt: 'Paramount Foams manufacturing plant',
     caption: 'Manufacturing Plant',
     gridClass: 'col-start-1 col-span-2 row-start-1 row-span-2',
   },
   {
-    src: '/paramount-factory/CTF-foam-machine2.jpg',
+    src: '/paramount-factory/paramount-foam-machine2.jpg',
     alt: 'XPE foam extrusion line',
     caption: 'Extrusion Line',
     gridClass: 'col-start-3 row-start-1',
   },
   {
-    src: '/paramount-factory/CTF-foam-machine3.jpg',
+    src: '/paramount-factory/paramount-foam-machine3.jpg',
     alt: 'Foam processing on the production floor',
     caption: 'Foam Processing',
     gridClass: 'col-start-3 row-start-2',

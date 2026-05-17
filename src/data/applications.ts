@@ -18,7 +18,7 @@ export const applications: Application[] = [
       '/applications/construction/alu-foam-underlayment.jpg',
       '/applications/construction/building-floor.jpg',
       '/applications/construction/building-wall.jpg',
-      '/applications/construction/CTF-Foam-Shock-pad.png',
+      '/applications/construction/paramount-Foam-Shock-pad.png',
       '/applications/construction/construction-2.jpg',
       '/applications/construction/floor-underlayment.jpg',
       '/applications/construction/foam-underlayment-1.jpg',

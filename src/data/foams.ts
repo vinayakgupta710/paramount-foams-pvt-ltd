@@ -53,7 +53,7 @@ export const foams: Foam[] = [
       { label: 'Industrial, electronic, and medical foam tapes', applicationSlug: 'foam-tape' },
       { label: 'Protective packaging for fragile and high-value goods', applicationSlug: 'packaging-oem' },
     ],
-    image: '/foams/XPE-foams/ctf-xpe-foam-roll.png',
+    image: '/foams/XPE-foams/paramount-xpe-foam-roll.png',
     gallery: [
       '/foams/XPE-foams/xpe-foam-5.jpg',
       '/foams/XPE-foams/xpe-foam-1.jpg',
@@ -449,7 +449,7 @@ export const foams: Foam[] = [
       { label: 'Cold storage and process refrigeration piping', applicationSlug: 'insulation' },
       { label: 'Insulation upgrades on existing pipework', applicationSlug: 'insulation' },
     ],
-    image: '/foams/pipe-insulation/ctf-xlpe-Insulation-pipe.jpg',
+    image: '/foams/pipe-insulation/paramount-xlpe-Insulation-pipe.jpg',
     gallery: [
       '/foams/pipe-insulation/xlpe-Pipe-insulation-1.jpg',
       '/foams/pipe-insulation/xlpe-Pipe-insulation-2.jpg',
