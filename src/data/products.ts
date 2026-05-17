@@ -152,7 +152,7 @@ export const products: Product[] = [
       '/products/floating-mat/2207841248049-0-cib-1.jpg',
       '/products/floating-mat/2213990271610-2-1.jpg',
       '/products/floating-mat/2213990271610-1.jpg',
-      '/products/floating-mat/e61e6684-fbdc-4598-9d92-1-845x684.jpg',
+      '/products/floating-mat/e61e6684-fbdc-4598-9d92-1.jpg',
       '/products/floating-mat/OsZvmU1NlQVOxhlr3-1.jpg',
     ],
   },
