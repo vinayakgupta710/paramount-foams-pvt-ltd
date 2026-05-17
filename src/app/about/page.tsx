@@ -189,10 +189,6 @@ export default function AboutPage() {
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent" />
-                  <span className="absolute bottom-3 left-4 text-white text-xs font-semibold tracking-wide">
-                    {photo.caption}
-                  </span>
                 </div>
               </ScrollReveal>
             ))}
