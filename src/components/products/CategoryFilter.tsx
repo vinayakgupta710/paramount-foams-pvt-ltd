@@ -31,16 +31,16 @@ export function CategoryFilter({ selected, onChange }: CategoryFilterProps) {
             'px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-200',
             selected === cat.slug
               ? cat.isInsulogy
-                ? 'bg-amber-400 text-amber-900 shadow-md'
+                ? 'bg-accent-500 text-white shadow-md'
                 : 'bg-primary-900 text-white shadow-md'
               : cat.isInsulogy
-                ? 'bg-amber-50 text-amber-800 border border-amber-300 hover:bg-amber-100'
+                ? 'bg-accent-50 text-accent-800 border border-accent-300 hover:bg-accent-100'
                 : 'bg-white text-slate-600 border border-slate-200 hover:border-primary-300 hover:text-primary-700'
           )}
         >
           {cat.isInsulogy ? (
             <span className="flex items-center gap-1.5">
-              <span className="text-amber-500">✦</span> Insulogy
+              <span className="text-accent-500">✦</span> Insulogy
             </span>
           ) : (
             cat.name
