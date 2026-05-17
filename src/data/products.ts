@@ -386,11 +386,10 @@ export const products: Product[] = [
       'CFC and HCFC free, RoHS compliant',
     ],
     applicationSlugs: ['insulation', 'construction'],
-    // TODO: Drop real Oxide-Acetete photos into public/products/oxide-acetete-foam/
-    // and update the paths below. Currently reusing the open-cell foam image
-    // as a placeholder so the page does not 404 a missing image.
-    image: '/foams/open-cell-foam/open-cell-foam.jpg',
-    gallery: [],
+    image: '/foams/oxide-acetota-foam/oxide-acetate-duct-and-pipe-insulation-sheet.jpg',
+    gallery: [
+      '/foams/oxide-acetota-foam/acco-isolate-insulation-sheet.jpg',
+    ],
   },
 
   // ── Sports & Fitness ──────────────────────────────────────────────────────
