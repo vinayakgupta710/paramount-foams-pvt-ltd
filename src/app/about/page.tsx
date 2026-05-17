@@ -80,8 +80,9 @@ export default function AboutPage() {
 
       {/* Who we are */}
       <section className="bg-white py-20">
-        <Container size="prose" className="text-center">
+        <Container size="content" className="text-center">
           <ScrollReveal>
+            <div className="max-w-4xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-6">
               Pioneers of XPE foam in India.
             </h2>
@@ -98,6 +99,7 @@ export default function AboutPage() {
               and pre-formed pipes to yoga mats, baby play mats, and sports flooring, every product
               is engineered, tested, and certified before it leaves our facility.
             </p>
+            </div>
           </ScrollReveal>
         </Container>
       </section>
