@@ -13,7 +13,18 @@ export const applications: Application[] = [
     slug: 'construction',
     description:
       'Cross-linked PE foam combines thermal insulation, waterproofing, and sound insulation in a single closed-cell sheet, making it a workhorse material for modern construction and home appliance assemblies. Building a comfortable future with foam solutions, from roof and wall systems through to floating floors and artificial turf shock pads.',
-    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
+    image: '/applications/construction/construction-1-1.jpg',
+    gallery: [
+      '/applications/construction/alu-foam-underlayment.jpg',
+      '/applications/construction/building-floor.jpg',
+      '/applications/construction/building-wall.jpg',
+      '/applications/construction/CTF-Foam-Shock-pad.png',
+      '/applications/construction/construction-2.jpg',
+      '/applications/construction/floor-underlayment.jpg',
+      '/applications/construction/foam-underlayment-1.jpg',
+      '/applications/construction/foam-underlayment.jpg',
+      '/applications/construction/pe-underlayment.jpg',
+    ],
     linkedProductSlugs: ['flooring-underlay', 'insulated-foam-tube'],
     useCases: [
       'Roof and air reflective insulation',
@@ -31,7 +42,13 @@ export const applications: Application[] = [
     slug: 'automotive',
     description:
       'Foam materials are used across the automotive industry to deliver NVH (noise, vibration, harshness) control and vehicle lightweighting in the same component. Cross-linked polyolefin foams cover door panels, air ducts, headliners, sunvisors, sealing tape, and floor mats, supporting weight reduction targets while improving acoustic and thermal comfort inside the cabin.',
-    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80',
+    image: '/applications/automotive/automotive-2.jpg',
+    gallery: [
+      '/applications/automotive/automotive-2-1.jpg',
+      '/applications/automotive/car-floor-mats.jpg',
+      '/applications/automotive/automotive-3-1.jpg',
+      '/applications/automotive/automotive-4.jpg',
+    ],
     linkedProductSlugs: ['insulated-foam-tube'],
     useCases: [
       'Interior door and trim panels',
@@ -48,7 +65,13 @@ export const applications: Application[] = [
     slug: 'insulation',
     description:
       'The low thermal conductivity of cross-linked polyolefin foam is excellent for thermal insulation across HVAC systems. It is used for sound and thermal insulation of air ducts and large-diameter air conditioning pipes, for insulation of pipes around the building, and for hot and cold water lines. The closed-cell wall prevents surface condensation while reducing thermal loss across the run.',
-    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80',
+    image: '/applications/hvac/Air-Conditioning-thermal-insulation-foam-3.jpg',
+    gallery: [
+      '/applications/hvac/Air-Conditioning-thermal-insulation-foam.jpg',
+      '/applications/hvac/Air-Conditioning-thermal-insulation-foam-2.jpg',
+      '/applications/hvac/central-air-conditioning-pipe-cladding.jpg',
+      '/applications/hvac/Hot-and-cold-water-pipe-cladding.jpg',
+    ],
     linkedProductSlugs: ['insulated-foam-tube', 'flooring-underlay'],
     useCases: [
       'AC pipe insulation for small and large-diameter copper lines',
@@ -65,7 +88,14 @@ export const applications: Application[] = [
     slug: 'foam-tape',
     description:
       'Closed-cell polyethylene foam makes a stable, heat-insulating carrier for adhesive tapes used across building, automotive, and industrial sectors. The same chemistry runs through industrial, electronic, and medical-grade tapes, and can be supplied with a flame-proof feature when codes or specifications demand it.',
-    image: 'https://images.unsplash.com/photo-1581092446327-9b52bd1570c2?w=800&q=80',
+    image: '/applications/foam-tape/foam-tape-2.jpg',
+    gallery: [
+      '/applications/foam-tape/application-foam-tape-2.jpg',
+      '/applications/foam-tape/foam-tape-3.jpg',
+      '/applications/foam-tape/foam-tape-4.jpg',
+      '/applications/foam-tape/foam-tape-5.jpg',
+      '/applications/foam-tape/foam-tape-6.jpg',
+    ],
     linkedProductSlugs: [],
     useCases: [
       'Building and construction sealing tapes',
@@ -82,7 +112,13 @@ export const applications: Application[] = [
     slug: 'esd-solution',
     description:
       'After 18 years of innovation in anti-static materials, our partner cygtefa is one of the pioneer producers of ESD foam and conductive foam solutions. The conductive IXPE grade is permanently anti-static, environmentally friendly, odourless, and supports glue-free heat-bonded processing, making it the standard cushion for protecting static-sensitive electronics in storage and transit.',
-    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80',
+    image: '/applications/esd-solution/esd-1.jpg',
+    gallery: [
+      '/applications/esd-solution/esd-2.jpg',
+      '/applications/esd-solution/esd-3.jpg',
+      '/applications/esd-solution/esd-4.jpg',
+      '/applications/esd-solution/esd-5.jpg',
+    ],
     linkedProductSlugs: [],
     useCases: [
       'ESD packaging for semiconductors and ICs',
@@ -99,7 +135,14 @@ export const applications: Application[] = [
     slug: 'packaging-oem',
     description:
       'Closed-cell PE foam is an excellent packing material thanks to its shock absorption: an outstanding performer for delicate, fragile, electronic, medical, heavyweight, and sensitive high-value devices. The same material can be moulded into cap gaskets where good sealing is required, doubling as a protective layer and a functional seal in the same assembly.',
-    image: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&q=80',
+    image: '/applications/packaging/packing-main.jpg',
+    gallery: [
+      '/applications/packaging/packing-1.jpg',
+      '/applications/packaging/packing-2.jpg',
+      '/applications/packaging/packing-3.jpg',
+      '/applications/packaging/packing-4.jpg',
+      '/applications/packaging/QQ20200925085118.jpg',
+    ],
     linkedProductSlugs: [],
     useCases: [
       'General protective packing for fragile and high-value goods',
@@ -116,7 +159,25 @@ export const applications: Application[] = [
     slug: 'sports',
     description:
       'We make foam fun and enjoyable. The uniform cell structure of soft XPE and IXPE foam with a cross-linked network delivers consistent shock absorption while retaining the rigidity needed to perform in finished products, from camping and water sports to play and sleep mats.',
-    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
+    image: '/applications/sport-liesure/floating-mat-3.jpg',
+    gallery: [
+      '/applications/sport-liesure/floating-mat-.jpg',
+      '/applications/sport-liesure/floating-mat-2.jpg',
+      '/applications/sport-liesure/floating-mat.jpg',
+      '/applications/sport-liesure/shock-pad.jpg',
+      '/applications/sport-liesure/artificial-grass.jpg',
+      '/applications/sport-liesure/artificial-grass-2.jpg',
+      '/applications/sport-liesure/army-mat.jpg',
+      '/applications/sport-liesure/army-mat-2.jpg',
+      '/applications/sport-liesure/foam-mattress.jpg',
+      '/applications/sport-liesure/foam-mattress-2.jpg',
+      '/applications/sport-liesure/application-foam-mattress-4.jpg',
+      '/applications/sport-liesure/application-foam-mattress-5.jpg',
+      '/applications/sport-liesure/surfboard.jpg',
+      '/applications/sport-liesure/surfboard-2.jpg',
+      '/applications/sport-liesure/archery.jpg',
+      '/applications/sport-liesure/Foam-shose.png',
+    ],
     linkedProductSlugs: ['camping-pad', 'floating-mat', 'shock-pad', 'pool-cover'],
     useCases: [
       'Camping pads and hiking mats',

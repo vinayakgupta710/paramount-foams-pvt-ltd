@@ -1,12 +1,13 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight, CheckCircle } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
 import { Container } from '@/components/layout/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { Badge } from '@/components/ui/Badge';
 import { FoamPlaceholder } from '@/components/foams/FoamPlaceholder';
+import { ProductGallery } from '@/components/products/ProductGallery';
 import { getFoamBySlug, foams } from '@/data/foams';
 import { getApplicationsBySlugs } from '@/data/applications';
 
@@ -44,88 +45,75 @@ export default async function FoamDetailPage({ params }: Props) {
 
   return (
     <PageWrapper>
-      {/* Hero */}
-      <section className="relative bg-gradient-hero pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 opacity-25">
-          <FoamPlaceholder foam={foam} variant="hero" />
-        </div>
-        <div className="absolute inset-0 bg-gradient-hero opacity-80" />
-        <Container size="prose" className="relative text-center">
-          <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">
-            Foam
-          </p>
-          <h1 className="font-heading text-4xl md:text-5xl font-bold text-white mb-6">
-            {foam.name}
-          </h1>
-          <p className="text-primary-200 text-lg leading-relaxed">{foam.shortDescription}</p>
+      {/* Breadcrumb */}
+      <div className="bg-white border-b border-slate-100 pt-24">
+        <Container size="content" className="py-4">
+          <nav className="flex items-center gap-2 text-sm text-slate-500">
+            <Link href="/" className="hover:text-primary-700">Home</Link>
+            <span>/</span>
+            <Link href="/foams" className="hover:text-primary-700">Foams</Link>
+            <span>/</span>
+            <span className="text-primary-900 font-medium">{foam.name}</span>
+          </nav>
         </Container>
-      </section>
+      </div>
 
-      {/* Overview + Properties */}
-      <section className="bg-white py-16">
-        <Container size="content" className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
-          <ScrollReveal className="lg:col-span-3">
-            <h2 className="font-heading text-2xl font-bold text-primary-900 mb-6">Overview</h2>
-            <p className="text-slate-600 text-base leading-relaxed">{foam.description}</p>
-
-            {foam.properties.length > 0 && (
-              <div className="mt-8 pt-8 border-t border-slate-100">
-                <p className="text-xs font-semibold uppercase tracking-widest text-primary-700 mb-3">
-                  Properties
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {foam.properties.map((prop) => (
-                    <span
-                      key={prop}
-                      className="inline-flex items-center bg-primary-50 text-primary-800 text-xs font-medium px-3 py-1.5 rounded-full"
-                    >
-                      {prop}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            )}
-          </ScrollReveal>
-
-          <ScrollReveal className="lg:col-span-2 w-full">
-            <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-sm">
+      {/* Hero */}
+      <section className="bg-white py-12">
+        <Container size="content">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <ScrollReveal>
               {foam.image ? (
-                <Image
-                  src={foam.image}
+                <ProductGallery
+                  image={foam.image}
+                  gallery={foam.gallery}
                   alt={foam.name}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 40vw"
                 />
               ) : (
-                <FoamPlaceholder foam={foam} variant="inline" />
+                <div className="relative aspect-square rounded-2xl overflow-hidden">
+                  <FoamPlaceholder foam={foam} variant="inline" />
+                </div>
               )}
-            </div>
-          </ScrollReveal>
+            </ScrollReveal>
+
+            <ScrollReveal delay={0.1}>
+              <div>
+                <Badge variant="primary" className="mb-4">Foam</Badge>
+                <h1 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-4">
+                  {foam.name}
+                </h1>
+                <p className="text-slate-600 text-lg leading-relaxed mb-8">
+                  {foam.description}
+                </p>
+
+                {foam.properties.length > 0 && (
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-widest text-primary-700 mb-3">
+                      Properties
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      {foam.properties.map((prop) => (
+                        <span
+                          key={prop}
+                          className="inline-flex items-center bg-primary-50 text-primary-800 text-xs font-medium px-3 py-1.5 rounded-full"
+                        >
+                          {prop}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            </ScrollReveal>
+          </div>
         </Container>
       </section>
 
       {/* Specifications */}
       <section className="bg-surface py-16">
-        <Container size="content" className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
-          <ScrollReveal className="lg:col-span-2 w-full order-2 lg:order-1">
-            <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-sm">
-              {foam.image ? (
-                <Image
-                  src={foam.image}
-                  alt={foam.name}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                />
-              ) : (
-                <FoamPlaceholder foam={foam} variant="inline" />
-              )}
-            </div>
-          </ScrollReveal>
-
-          <ScrollReveal className="lg:col-span-3 order-1 lg:order-2">
-            <h2 className="font-heading text-2xl font-bold text-primary-900 mb-6">
+        <Container size="prose">
+          <ScrollReveal>
+            <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">
               Specifications
             </h2>
             <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
@@ -148,10 +136,10 @@ export default async function FoamDetailPage({ params }: Props) {
 
       {/* Key Features */}
       <section className="bg-white py-16">
-        <Container size="content" className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
-          <ScrollReveal className="lg:col-span-3">
-            <h2 className="font-heading text-2xl font-bold text-primary-900 mb-6">Key Features</h2>
-            <div className="grid grid-cols-1 gap-3">
+        <Container size="prose">
+          <ScrollReveal>
+            <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">Key Features</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {foam.features.map((feature) => (
                 <div key={feature} className="flex items-start gap-3 p-4 bg-surface rounded-xl">
                   <CheckCircle className="w-5 h-5 text-primary-600 mt-0.5 shrink-0" />
@@ -160,33 +148,17 @@ export default async function FoamDetailPage({ params }: Props) {
               ))}
             </div>
           </ScrollReveal>
-
-          <ScrollReveal className="lg:col-span-2 w-full">
-            <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-sm">
-              {foam.image ? (
-                <Image
-                  src={foam.image}
-                  alt={foam.name}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                />
-              ) : (
-                <FoamPlaceholder foam={foam} variant="inline" />
-              )}
-            </div>
-          </ScrollReveal>
         </Container>
       </section>
 
       {/* Applications strip */}
-      <section className="bg-surface py-16">
-        <Container size="content">
-          <ScrollReveal>
-            <p className="text-xs font-semibold uppercase tracking-widest text-primary-700 mb-4">
-              Used Across
-            </p>
-            {linkedApplications.length > 0 && (
+      {linkedApplications.length > 0 && (
+        <section className="bg-surface py-16">
+          <Container size="content">
+            <ScrollReveal>
+              <p className="text-xs font-semibold uppercase tracking-widest text-primary-700 mb-4">
+                Used Across
+              </p>
               <div className="flex flex-wrap gap-2">
                 {linkedApplications.map((app) => (
                   <Link
@@ -199,10 +171,10 @@ export default async function FoamDetailPage({ params }: Props) {
                   </Link>
                 ))}
               </div>
-            )}
-          </ScrollReveal>
-        </Container>
-      </section>
+            </ScrollReveal>
+          </Container>
+        </section>
+      )}
 
       {/* Back */}
       <div className="bg-white py-8">

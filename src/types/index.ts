@@ -41,6 +41,7 @@ export interface Application {
   slug: string;
   description: string;
   image: string;
+  gallery?: string[];
   linkedProductSlugs: string[];
   useCases: string[];
 }
@@ -66,6 +67,7 @@ export interface Foam {
   properties: string[];
   applications: FoamApplication[];
   image?: string;
+  gallery?: string[];
 }
 
 export interface QualityStandard {

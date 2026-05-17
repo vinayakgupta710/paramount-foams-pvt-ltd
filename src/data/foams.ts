@@ -53,6 +53,14 @@ export const foams: Foam[] = [
       { label: 'Industrial, electronic, and medical foam tapes', applicationSlug: 'foam-tape' },
       { label: 'Protective packaging for fragile and high-value goods', applicationSlug: 'packaging-oem' },
     ],
+    image: '/foams/XPE-foams/ctf-xpe-foam-roll.png',
+    gallery: [
+      '/foams/XPE-foams/xpe-foam-5.jpg',
+      '/foams/XPE-foams/xpe-foam-1.jpg',
+      '/foams/XPE-foams/xpe-foam-2.jpg',
+      '/foams/XPE-foams/xpe-foam-3-1.jpg',
+      '/foams/XPE-foams/xpe-foam-4-1.jpg',
+    ],
   },
   {
     id: 'f002',
@@ -106,6 +114,12 @@ export const foams: Foam[] = [
       { label: 'Foam tape carriers for industrial and electronic tapes', applicationSlug: 'foam-tape' },
       { label: 'Sheet stock for die-cut converters', applicationSlug: 'packaging-oem' },
     ],
+    image: '/foams/IXPE-foam/ixpe-foam-e1626160053291.jpg',
+    gallery: [
+      '/foams/IXPE-foam/IXPE00_22_001_0018-1.jpg',
+      '/foams/IXPE-foam/IXPE00_22_001_0018-4.jpg',
+      '/foams/IXPE-foam/IXPE00_22_001_0018-5.jpg',
+    ],
   },
   {
     id: 'f003',
@@ -158,6 +172,14 @@ export const foams: Foam[] = [
       { label: 'Display and battery cushioning' },
       { label: 'Thin acoustic and dust seals', applicationSlug: 'insulation' },
     ],
+    image: '/foams/ultra-thin-IXPE-foam/ixpe-thin-sheet-495x400.jpg',
+    gallery: [
+      '/foams/ultra-thin-IXPE-foam/thin-foam-sheet.jpg',
+      '/foams/ultra-thin-IXPE-foam/black-foam-roll.jpg',
+      '/foams/ultra-thin-IXPE-foam/1.5mm-foam-e1626164307243.jpg',
+      '/foams/ultra-thin-IXPE-foam/0.5mm-foam-e1626164214999.jpg',
+      '/foams/ultra-thin-IXPE-foam/0.4mm-foam-e1626226481171.jpg',
+    ],
   },
   {
     id: 'f004',
@@ -202,6 +224,12 @@ export const foams: Foam[] = [
       { label: 'Marine and ship machinery insulation', applicationSlug: 'insulation' },
       { label: 'Industrial gaskets exposed to heat', applicationSlug: 'packaging-oem' },
       { label: 'Leisure and outdoor equipment components', applicationSlug: 'sports' },
+    ],
+    image: '/foams/IXPP-foam/ixpp-foam-1.jpg',
+    gallery: [
+      '/foams/IXPP-foam/IXPP-Foam-2-e1626226571991.jpg',
+      '/foams/IXPP-foam/ixpp-foam-roll.jpg',
+      '/foams/IXPP-foam/ixpp.jpg',
     ],
   },
   {
@@ -250,6 +278,15 @@ export const foams: Foam[] = [
       { label: 'Glue-free heat-bonded ESD assemblies', applicationSlug: 'esd-solution' },
       { label: 'Protective packaging for sensitive communication and military electronics', applicationSlug: 'packaging-oem' },
       { label: 'Anti-static work surface padding' },
+    ],
+    image: '/foams/ESD-foam/esd.jpg',
+    gallery: [
+      '/foams/ESD-foam/pe-foam-for-tape-e1626250628429.jpg',
+      '/foams/ESD-foam/application-esd-2.jpg',
+      '/foams/ESD-foam/application-esd-4.jpg',
+      '/foams/ESD-foam/application-eva-foam-toox-box.jpg',
+      '/foams/ESD-foam/black-foam-roll.jpg',
+      '/foams/ESD-foam/conductive.jpg',
     ],
   },
   {
@@ -300,6 +337,14 @@ export const foams: Foam[] = [
       { label: 'Pre-engineered building (PEB) envelopes', applicationSlug: 'construction' },
       { label: 'Caravan, container, and portable cabin insulation', applicationSlug: 'insulation' },
     ],
+    image: '/foams/thermal-insulation-foam/Double-foil-foam-6.jpg',
+    gallery: [
+      '/foams/thermal-insulation-foam/Double-foil-foam-2.jpg',
+      '/foams/thermal-insulation-foam/Double-foil-foam-3.jpg',
+      '/foams/thermal-insulation-foam/Double-foil-foam-4.jpg',
+      '/foams/thermal-insulation-foam/Double-foil-foam-5-800x630.jpg',
+      '/foams/thermal-insulation-foam/Double-foil-foam-1.jpg',
+    ],
   },
   {
     id: 'f007',
@@ -346,6 +391,14 @@ export const foams: Foam[] = [
       { label: 'Hot water line insulation up to 80 °C', applicationSlug: 'insulation' },
       { label: 'Tank and vessel insulation', applicationSlug: 'insulation' },
       { label: 'Under-deck insulation in plant rooms', applicationSlug: 'insulation' },
+    ],
+    image: '/foams/duct-insulation-foam/thermal-insulation-foam-845x684.jpg',
+    gallery: [
+      '/foams/duct-insulation-foam/Duct-Insulation-foam-2.jpg',
+      '/foams/duct-insulation-foam/Duct-Insulation-foam-3.jpg',
+      '/foams/duct-insulation-foam/Duct-Insulation-foam-1.jpg',
+      '/foams/duct-insulation-foam/cell-foam4.jpg',
+      '/foams/duct-insulation-foam/cell-foam5.jpg',
     ],
   },
   {
@@ -396,6 +449,14 @@ export const foams: Foam[] = [
       { label: 'Cold storage and process refrigeration piping', applicationSlug: 'insulation' },
       { label: 'Insulation upgrades on existing pipework', applicationSlug: 'insulation' },
     ],
+    image: '/foams/pipe-insulation/ctf-xlpe-Insulation-pipe.jpg',
+    gallery: [
+      '/foams/pipe-insulation/xlpe-Pipe-insulation-1.jpg',
+      '/foams/pipe-insulation/xlpe-Pipe-insulation-2.jpg',
+      '/foams/pipe-insulation/xlpe-Pipe-insulation-3-845x684.webp',
+      '/foams/pipe-insulation/xlpe-Pipe-insulation-4.jpg',
+      '/foams/pipe-insulation/xlpe-Pipe-insulation-5.jpg',
+    ],
   },
   {
     id: 'f009',
@@ -444,6 +505,14 @@ export const foams: Foam[] = [
       { label: 'Soundproof flooring underlayment', applicationSlug: 'construction' },
       { label: 'Wall and ceiling acoustic panels', applicationSlug: 'insulation' },
       { label: 'Electronic enclosure liners and packaging cushioning', applicationSlug: 'packaging-oem' },
+    ],
+    image: '/foams/open-cell-foam/open-cell-foam.jpg',
+    gallery: [
+      '/foams/open-cell-foam/open-cell-pe-foam-1.jpg',
+      '/foams/open-cell-foam/open-cell-pe-foam-2-1-495x400.jpg',
+      '/foams/open-cell-foam/open-cell-pe-foam-3-1.webp',
+      '/foams/open-cell-foam/open-cell-pe-foam-blue-1.jpg',
+      '/foams/open-cell-foam/open-cell-pe-foam-blue-2.jpg',
     ],
   },
 ];
