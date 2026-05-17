@@ -32,6 +32,11 @@ export const products: Product[] = [
     ],
     applicationSlugs: ['construction', 'insulation'],
     image: 'https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80',
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
+      'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80',
+    ],
   },
   {
     id: 'p102',
@@ -61,6 +66,11 @@ export const products: Product[] = [
     ],
     applicationSlugs: ['insulation', 'construction', 'automotive'],
     image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1581094288338-2314dddb7ece?w=800&q=80',
+      'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80',
+      'https://images.unsplash.com/photo-1597009295249-7da14012c648?w=800&q=80',
+    ],
   },
 
   // ── Sports & Fitness ──────────────────────────────────────────────────────
@@ -92,6 +102,11 @@ export const products: Product[] = [
     ],
     applicationSlugs: ['sports' /*, 'wellness' DEACTIVATED 2026-05-17: not in cygtefa taxonomy */],
     image: 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1496545672447-f699b503d270?w=800&q=80',
+      'https://images.unsplash.com/photo-1510312305653-8ed496efae75?w=800&q=80',
+      'https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=800&q=80',
+    ],
   },
   {
     id: 'p104',
@@ -121,6 +136,11 @@ export const products: Product[] = [
     ],
     applicationSlugs: ['sports' /*, 'wellness' DEACTIVATED 2026-05-17: not in cygtefa taxonomy */],
     image: 'https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=800&q=80',
+      'https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=800&q=80',
+      'https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80',
+    ],
   },
   {
     id: 'p105',
@@ -148,6 +168,11 @@ export const products: Product[] = [
     ],
     applicationSlugs: ['sports'],
     image: 'https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1556056504-5c7696c4c28d?w=800&q=80',
+      'https://images.unsplash.com/photo-1540552965323-39b0ad6cb40d?w=800&q=80',
+      'https://images.unsplash.com/photo-1551958219-acbc608c6377?w=800&q=80',
+    ],
   },
   {
     id: 'p106',
@@ -177,6 +202,11 @@ export const products: Product[] = [
     ],
     applicationSlugs: ['sports'],
     image: 'https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=800&q=80',
+      'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80',
+      'https://images.unsplash.com/photo-1562182384-08115de5ee97?w=800&q=80',
+    ],
   },
 
   // ── Kids & Education ──────────────────────────────────────────────────────
@@ -207,6 +237,11 @@ export const products: Product[] = [
     ],
     applicationSlugs: [/* 'kids-education' DEACTIVATED 2026-05-17: not in cygtefa taxonomy */],
     image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800&q=80',
+      'https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=800&q=80',
+      'https://images.unsplash.com/photo-1587923896230-50e3a59f49e5?w=800&q=80',
+    ],
   },
 
   /* ─────────────────────────────────────────────────────────────────────────

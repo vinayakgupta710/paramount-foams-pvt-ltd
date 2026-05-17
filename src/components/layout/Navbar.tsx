@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { useState, useEffect } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -24,6 +25,12 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [productsOpen, setProductsOpen] = useState(false);
+  const pathname = usePathname();
+  const isLightBgPage =
+    /^\/products\/[^/]+\/[^/]+$/.test(pathname) ||
+    /^\/foams\/[^/]+$/.test(pathname) ||
+    /^\/applications\/[^/]+$/.test(pathname);
+  const solid = isLightBgPage || scrolled;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -35,7 +42,7 @@ export function Navbar() {
     <header
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-        scrolled ? 'bg-white/95 backdrop-blur-md shadow-md' : 'bg-transparent'
+        solid ? 'bg-white/95 backdrop-blur-md shadow-md' : 'bg-transparent'
       )}
     >
       <Container as="nav" size="content">
@@ -55,7 +62,7 @@ export function Navbar() {
                 sizes="132px"
                 className={cn(
                   'object-contain object-left transition-opacity duration-300',
-                  scrolled ? 'opacity-0' : 'opacity-100'
+                  solid ? 'opacity-0' : 'opacity-100'
                 )}
               />
               <Image
@@ -67,7 +74,7 @@ export function Navbar() {
                 sizes="132px"
                 className={cn(
                   'object-contain object-left transition-opacity duration-300',
-                  scrolled ? 'opacity-100' : 'opacity-0'
+                  solid ? 'opacity-100' : 'opacity-0'
                 )}
               />
             </div>
@@ -81,7 +88,7 @@ export function Navbar() {
                   <button
                     className={cn(
                       'flex items-center gap-1 px-3 py-2 rounded-md text-sm font-medium transition-colors',
-                      scrolled
+                      solid
                         ? 'text-slate-700 hover:text-primary-900 hover:bg-primary-50'
                         : 'text-white/90 hover:text-white hover:bg-white/10'
                     )}
@@ -118,7 +125,7 @@ export function Navbar() {
                   href={link.href}
                   className={cn(
                     'px-3 py-2 rounded-md text-sm font-medium transition-colors',
-                    scrolled
+                    solid
                       ? 'text-slate-700 hover:text-primary-900 hover:bg-primary-50'
                       : 'text-white/90 hover:text-white hover:bg-white/10'
                   )}
@@ -141,7 +148,7 @@ export function Navbar() {
             onClick={() => setOpen(!open)}
             className={cn(
               'lg:hidden p-2 rounded-md transition-colors',
-              scrolled ? 'text-slate-700' : 'text-white'
+              solid ? 'text-slate-700' : 'text-white'
             )}
             aria-label="Toggle menu"
           >

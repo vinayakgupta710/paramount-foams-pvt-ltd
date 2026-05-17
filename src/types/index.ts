@@ -24,6 +24,7 @@ export interface Product {
   applicationSlugs: string[];
   cataloguePdf?: string;
   image: string;
+  gallery?: string[];
 }
 
 export interface Category {
@@ -64,6 +65,7 @@ export interface Foam {
   features: string[];
   properties: string[];
   applications: FoamApplication[];
+  image?: string;
 }
 
 export interface QualityStandard {

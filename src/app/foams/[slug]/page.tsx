@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight, CheckCircle } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
@@ -88,7 +89,17 @@ export default async function FoamDetailPage({ params }: Props) {
 
           <ScrollReveal className="lg:col-span-2 w-full">
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-sm">
-              <FoamPlaceholder foam={foam} variant="inline" />
+              {foam.image ? (
+                <Image
+                  src={foam.image}
+                  alt={foam.name}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                />
+              ) : (
+                <FoamPlaceholder foam={foam} variant="inline" />
+              )}
             </div>
           </ScrollReveal>
         </Container>
@@ -99,7 +110,17 @@ export default async function FoamDetailPage({ params }: Props) {
         <Container size="content" className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
           <ScrollReveal className="lg:col-span-2 w-full order-2 lg:order-1">
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-sm">
-              <FoamPlaceholder foam={foam} variant="inline" />
+              {foam.image ? (
+                <Image
+                  src={foam.image}
+                  alt={foam.name}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                />
+              ) : (
+                <FoamPlaceholder foam={foam} variant="inline" />
+              )}
             </div>
           </ScrollReveal>
 
@@ -142,7 +163,17 @@ export default async function FoamDetailPage({ params }: Props) {
 
           <ScrollReveal className="lg:col-span-2 w-full">
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-sm">
-              <FoamPlaceholder foam={foam} variant="inline" />
+              {foam.image ? (
+                <Image
+                  src={foam.image}
+                  alt={foam.name}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                />
+              ) : (
+                <FoamPlaceholder foam={foam} variant="inline" />
+              )}
             </div>
           </ScrollReveal>
         </Container>

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { CheckCircle, Download, ArrowLeft, ArrowRight } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
 import { Container } from '@/components/layout/Container';
+import { ProductGallery } from '@/components/products/ProductGallery';
 import { SpecTable } from '@/components/products/SpecTable';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -73,16 +74,11 @@ export default async function ProductDetailPage({ params }: Props) {
         <Container size="content">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <ScrollReveal>
-              <div className="relative aspect-square rounded-2xl overflow-hidden bg-slate-100">
-                <Image
-                  src={product.image}
-                  alt={product.name}
-                  fill
-                  className="object-cover"
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                />
-              </div>
+              <ProductGallery
+                image={product.image}
+                gallery={product.gallery}
+                alt={product.name}
+              />
             </ScrollReveal>
 
             <ScrollReveal delay={0.1}>
