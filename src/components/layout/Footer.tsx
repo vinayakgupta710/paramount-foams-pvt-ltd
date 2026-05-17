@@ -77,7 +77,7 @@ export function Footer() {
               polyethylene foam products for sports, agriculture, insulation, and construction.
             </p>
             <a
-              href="https://wa.me/91XXXXXXXXXX"
+              href="https://wa.me/919217002767"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
@@ -128,20 +128,29 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" />
                 <span className="text-primary-200 text-sm">
-                  Paramount Foams Pvt Ltd<br />
-                  Industrial Area, India
+                  <span className="font-semibold text-white">Delhi Office:</span><br />
+                  350, SF, Tarun Enclave,<br />
+                  Pitampura, New Delhi-110034
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" />
+                <span className="text-primary-200 text-sm">
+                  <span className="font-semibold text-white">Factory:</span><br />
+                  O1 and O1A, Industrial Area,<br />
+                  Sonipat-131001, Haryana
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent shrink-0" />
-                <a href="tel:+91XXXXXXXXXX" className="text-primary-200 hover:text-accent text-sm transition-colors">
-                  +91 XXXXX XXXXX
+                <a href="tel:+919217002767" className="text-primary-200 hover:text-accent text-sm transition-colors">
+                  +91 92170 02767
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-accent shrink-0" />
-                <a href="mailto:info@paramountfoams.com" className="text-primary-200 hover:text-accent text-sm transition-colors">
-                  info@paramountfoams.com
+                <a href="mailto:sales@foamparamount.com" className="text-primary-200 hover:text-accent text-sm transition-colors">
+                  sales@foamparamount.com
                 </a>
               </li>
             </ul>

@@ -14,8 +14,16 @@ export function ContactInfo() {
         <div className="flex items-start gap-4 p-4 bg-surface rounded-xl">
           <MapPin className="w-5 h-5 text-accent mt-0.5 shrink-0" />
           <div>
-            <p className="font-semibold text-primary-900 text-sm mb-1">Address</p>
-            <p className="text-slate-500 text-sm">Paramount Foams Pvt Ltd<br />Industrial Area<br />India</p>
+            <p className="font-semibold text-primary-900 text-sm mb-1">Delhi Office</p>
+            <p className="text-slate-500 text-sm">350, SF, Tarun Enclave,<br />Pitampura, New Delhi-110034</p>
+          </div>
+        </div>
+
+        <div className="flex items-start gap-4 p-4 bg-surface rounded-xl">
+          <MapPin className="w-5 h-5 text-accent mt-0.5 shrink-0" />
+          <div>
+            <p className="font-semibold text-primary-900 text-sm mb-1">Factory</p>
+            <p className="text-slate-500 text-sm">O1 and O1A, Industrial Area,<br />Sonipat-131001, Haryana</p>
           </div>
         </div>
 
@@ -23,7 +31,7 @@ export function ContactInfo() {
           <Phone className="w-5 h-5 text-accent shrink-0" />
           <div>
             <p className="font-semibold text-primary-900 text-sm mb-1">Phone</p>
-            <a href="tel:+91XXXXXXXXXX" className="text-primary-600 hover:text-primary-800 text-sm">+91 XXXXX XXXXX</a>
+            <a href="tel:+919217002767" className="text-primary-600 hover:text-primary-800 text-sm">+91 92170 02767</a>
           </div>
         </div>
 
@@ -31,7 +39,7 @@ export function ContactInfo() {
           <Mail className="w-5 h-5 text-accent shrink-0" />
           <div>
             <p className="font-semibold text-primary-900 text-sm mb-1">Email</p>
-            <a href="mailto:info@paramountfoams.com" className="text-primary-600 hover:text-primary-800 text-sm">info@paramountfoams.com</a>
+            <a href="mailto:sales@foamparamount.com" className="text-primary-600 hover:text-primary-800 text-sm">sales@foamparamount.com</a>
           </div>
         </div>
 
@@ -45,7 +53,7 @@ export function ContactInfo() {
       </div>
 
       <a
-        href="https://wa.me/91XXXXXXXXXX"
+        href="https://wa.me/919217002767"
         target="_blank"
         rel="noopener noreferrer"
         className="flex items-center justify-center gap-3 bg-green-600 hover:bg-green-700 text-white px-6 py-4 rounded-xl font-semibold transition-colors w-full"

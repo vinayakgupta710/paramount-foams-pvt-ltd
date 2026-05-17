@@ -11,16 +11,16 @@ const locations = [
     label: 'Factory',
     sublabel: 'Manufacturing Unit',
     icon: Factory,
-    address: 'Plot No. 12, GIDC Industrial Estate, Sachin, Surat, Gujarat 394230, India',
-    mapSrc: 'https://maps.google.com/maps?q=GIDC+Industrial+Estate+Sachin+Surat+Gujarat+India&output=embed',
+    address: 'O1 and O1A, Industrial Area, Sonipat-131001, Haryana, India',
+    mapSrc: 'https://maps.google.com/maps?q=Industrial+Area+Sonipat+Haryana+131001+India&output=embed',
   },
   {
     id: 'office' as const,
     label: 'Office',
-    sublabel: 'Corporate Office',
+    sublabel: 'Delhi Office',
     icon: Building2,
-    address: '302, Jolly Plaza, Athwalines, Surat, Gujarat 395001, India',
-    mapSrc: 'https://maps.google.com/maps?q=Jolly+Plaza+Athwalines+Surat+Gujarat+India&output=embed',
+    address: '350, SF, Tarun Enclave, Pitampura, New Delhi-110034, India',
+    mapSrc: 'https://maps.google.com/maps?q=350+Tarun+Enclave+Pitampura+New+Delhi+110034&output=embed',
   },
 ];
 
