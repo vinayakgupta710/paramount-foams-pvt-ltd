@@ -28,12 +28,24 @@ export const metadata: Metadata = {
     siteName: 'Paramount Foams Pvt Ltd',
     locale: 'en_IN',
     type: 'website',
+    images: [
+      {
+        url: '/paramount-foams-logo.png',
+        width: 1024,
+        height: 374,
+        alt: 'Paramount Foams Pvt Ltd',
+      },
+    ],
   },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${sora.variable} h-full`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${sora.variable} h-full`}
+      data-scroll-behavior="smooth"
+    >
       <body className="min-h-full flex flex-col antialiased">
         <Navbar />
         <div className="flex-1">{children}</div>

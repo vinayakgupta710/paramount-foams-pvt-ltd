@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 
 const socialLinks = [
@@ -62,15 +63,15 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 bg-gradient-brand rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm font-heading">PF</span>
-              </div>
-              <div>
-                <div className="font-heading font-bold text-sm">Paramount Foams</div>
-                <div className="text-xs text-primary-300">Pvt Ltd</div>
-              </div>
-            </div>
+            <Link href="/" className="inline-block mb-4" aria-label="Paramount Foams Pvt Ltd home">
+              <Image
+                src="/paramount-foams-logo-white.png"
+                alt="Paramount Foams Pvt Ltd"
+                width={140}
+                height={51}
+                className="h-12 w-auto"
+              />
+            </Link>
             <p className="text-primary-200 text-sm leading-relaxed mb-6">
               Engineering Excellence in XLPE Foam. India's trusted manufacturer of cross-linked
               polyethylene foam products for sports, agriculture, insulation, and construction.

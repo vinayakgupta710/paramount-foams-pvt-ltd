@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState, useEffect } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -40,27 +41,35 @@ export function Navbar() {
       <Container as="nav" size="content">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 flex-shrink-0">
-            <div className="w-8 h-8 bg-gradient-brand rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-sm font-heading">PF</span>
-            </div>
-            <div>
-              <div
+          <Link
+            href="/"
+            className="block flex-shrink-0"
+            aria-label="Paramount Foams Pvt Ltd home"
+          >
+            <div className="relative w-[110px] h-10 lg:w-[132px] lg:h-12">
+              <Image
+                src="/paramount-foams-logo-white.png"
+                alt="Paramount Foams Pvt Ltd"
+                fill
+                priority
+                sizes="132px"
                 className={cn(
-                  'font-heading font-bold text-sm leading-tight transition-colors',
-                  scrolled ? 'text-primary-900' : 'text-white'
+                  'object-contain object-left transition-opacity duration-300',
+                  scrolled ? 'opacity-0' : 'opacity-100'
                 )}
-              >
-                Paramount Foams
-              </div>
-              <div
+              />
+              <Image
+                src="/paramount-foams-logo.png"
+                alt=""
+                aria-hidden
+                fill
+                priority
+                sizes="132px"
                 className={cn(
-                  'text-xs transition-colors',
-                  scrolled ? 'text-slate-500' : 'text-primary-200'
+                  'object-contain object-left transition-opacity duration-300',
+                  scrolled ? 'opacity-100' : 'opacity-0'
                 )}
-              >
-                Pvt Ltd
-              </div>
+              />
             </div>
           </Link>
 
