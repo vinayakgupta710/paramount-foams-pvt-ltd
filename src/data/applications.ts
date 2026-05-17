@@ -1,118 +1,28 @@
 import { Application } from '@/types';
 
+// Applications list aligned to cygtefa.com (the OEM whose foam catalogue we
+// represent in India). Order and copy follow cygtefa's published taxonomy:
+// Construction, Automotive, HVAC System, Foam Tape, ESD Solution, Packaging,
+// Sports & Leisure. Five legacy entries that are not part of the cygtefa
+// taxonomy are preserved below as block comments for future use.
+
 export const applications: Application[] = [
-  {
-    id: 'a005',
-    name: 'Thermal & Acoustic Insulation',
-    slug: 'insulation',
-    description:
-      'XLPE and elastomeric foam\'s closed-cell structure gives it excellent thermal resistance and sound dampening properties, making it a versatile solution for building insulation, HVAC applications, and industrial noise control.',
-    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80',
-    linkedProductSlugs: ['acco-isolate-acoustic', 'thermo-isolate', 'fr-xpe', 'reflective-insulation', 'xpe-pipe-insulation', 'nbr-elastomeric-foam', 'acoustic-noise-barrier'],
-    useCases: [
-      'HVAC duct and pipe insulation',
-      'Cold-room, chilled water, and refrigeration systems',
-      'Partition wall and ceiling acoustic treatment',
-      'Under-floor and over-deck insulation',
-      'Industrial noise barriers and compressor/generator enclosures',
-      'Fire-rated ductwork (ventilation, smoke exhaust, kitchen exhaust)',
-    ],
-  },
   {
     id: 'a006',
     name: 'Construction',
     slug: 'construction',
     description:
-      'From foundation waterproofing to floor underlayment and fire-rated ductwork, our foam products and coatings play a critical role in modern construction, offering combined moisture, thermal, acoustic, and fire protection benefits.',
+      'Cross-linked PE foam combines thermal insulation, waterproofing, and sound insulation in a single closed-cell sheet, making it a workhorse material for modern construction and home appliance assemblies. Building a comfortable future with foam solutions, from roof and wall systems through to floating floors and artificial turf shock pads.',
     image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',
-    linkedProductSlugs: ['waterproofing-foam-sheet', 'roofing-sheet', 'floor-underlayment', 'corrugated-asphalt-roofing-sheet', 'acco-isolate-acoustic', 'thermo-isolate', 'reflective-insulation', 'adhins-contact-adhesive', 'adhins-uv-coat', 'adhins-fire-paint', 'adhins-duct-sealant'],
+    linkedProductSlugs: ['flooring-underlay', 'insulated-foam-tube'],
     useCases: [
-      'Basement and retaining wall waterproofing',
-      'Flat roof and PEB over-deck/under-deck insulation',
-      'Floating floor underlayment',
-      'Expansion joint filler and ductwork sealing',
-      'Structural steel fire protection (up to 120 minutes)',
-      'Perimeter insulation for slabs and thermal break applications',
-    ],
-  },
-  {
-    id: 'a008',
-    name: 'Waterproofing',
-    slug: 'waterproofing',
-    description:
-      'The inherently closed-cell nature of XLPE foam makes it a superior waterproofing material across a wide range of civil and building applications.',
-    image: 'https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80',
-    linkedProductSlugs: ['waterproofing-foam-sheet', 'roofing-sheet', 'reflective-insulation'],
-    useCases: [
-      'Below-grade foundation waterproofing',
-      'Flat and low-pitch roof membranes',
-      'Pond and water feature liners',
-      'Bathroom and kitchen wet-area isolation',
-      'Bridge expansion joints',
-    ],
-  },
-  {
-    id: 'a001',
-    name: 'Sports & Athletics',
-    slug: 'sports',
-    description:
-      'XLPE foam is the material of choice for professional sports surfaces worldwide. Its consistent density, resilience, and shock absorption make it ideal for competition and training environments.',
-    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
-    linkedProductSlugs: ['yoga-mat', 'gym-mat', 'wrestling-mat', 'kabaddi-mat', 'sports-flooring-mat', 'yoga-block', 'yoga-roller'],
-    useCases: [
-      'Competition wrestling and martial arts arenas',
-      'Commercial and school gymnasiums',
-      'Kabaddi and indoor court sports',
-      'Weightlifting and CrossFit facilities',
-      'Athletics warm-up and stretching areas',
-    ],
-  },
-  {
-    id: 'a002',
-    name: 'Wellness & Yoga',
-    slug: 'wellness',
-    description:
-      'The moisture-resistant, non-toxic properties of XLPE foam make it ideal for yoga studios, physiotherapy clinics, and home wellness spaces.',
-    image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&q=80',
-    linkedProductSlugs: ['yoga-mat', 'yoga-block', 'yoga-roller'],
-    useCases: [
-      'Yoga studios and meditation centres',
-      'Physiotherapy and rehabilitation clinics',
-      'Home wellness and stretching routines',
-      'Pilates and barre studios',
-      'Corporate wellness programmes',
-    ],
-  },
-  {
-    id: 'a003',
-    name: 'Agriculture & Livestock',
-    slug: 'agriculture',
-    description:
-      'In livestock management, foam matting significantly improves animal welfare, reduces veterinary costs, and boosts productivity by providing a hygienic, cushioned surface.',
-    image: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80',
-    linkedProductSlugs: ['cow-mat'],
-    useCases: [
-      'Dairy cow stall matting',
-      'Poultry house flooring',
-      'Equine stable mats',
-      'Livestock transport padding',
-      'Veterinary examination tables',
-    ],
-  },
-  {
-    id: 'a004',
-    name: 'Kids & Education',
-    slug: 'kids-education',
-    description:
-      'Safe, non-toxic, and cushioning: XLPE foam products are widely used in early childhood education environments, playrooms, and paediatric care settings.',
-    image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
-    linkedProductSlugs: ['kids-puzzle-mat', 'puzzle-block', 'baby-playmat'],
-    useCases: [
-      'Nursery and kindergarten play areas',
-      'School gymnasium and PE rooms',
-      'Indoor play centres',
-      'Paediatric wards and play therapy',
-      'Home playroom flooring',
+      'Roof and air reflective insulation',
+      'Building wall insulation',
+      'Floating floor slab shock absorption and sound insulation',
+      'Leak-proof and moisture-proof floor mats',
+      'Artificial turf shock pads',
+      'Impact and airborne sound insulation',
+      'Corrugated steel sheet insulation',
     ],
   },
   {
@@ -120,52 +30,200 @@ export const applications: Application[] = [
     name: 'Automotive',
     slug: 'automotive',
     description:
-      'The automotive industry relies on fire-retardant XLPE and elastomeric foam for interior trim, under-bonnet insulation, door seals, and noise-vibration-harshness (NVH) management. Our thin-gauge Prothin Foam is especially suited to OEM die-cut and thermoformed components.',
+      'Foam materials are used across the automotive industry to deliver NVH (noise, vibration, harshness) control and vehicle lightweighting in the same component. Cross-linked polyolefin foams cover door panels, air ducts, headliners, sunvisors, sealing tape, and floor mats, supporting weight reduction targets while improving acoustic and thermal comfort inside the cabin.',
     image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80',
-    linkedProductSlugs: ['fr-xpe', 'acco-isolate-acoustic', 'nbr-elastomeric-foam', 'prothin-foam', 'acoustic-noise-barrier'],
+    linkedProductSlugs: ['insulated-foam-tube'],
     useCases: [
-      'Dashboard and door panel padding',
-      'Engine compartment heat shields',
-      'Floor and roof liner NVH insulation',
-      'Door seals, hatch gaskets, and weatherstripping',
-      'Battery pack thermal management (EV)',
-      'Seat cushion backing and protective liners',
+      'Interior door and trim panels',
+      'Air ducts and HVAC routing',
+      'Roof, headliner, and pillar material',
+      'Floor mats and load-floor padding',
+      'Sealing tape and weatherstripping',
+      'Sunvisor padding and overhead trim',
     ],
   },
   {
-    id: 'a009',
-    name: 'Railway & Transit',
-    slug: 'railway',
+    id: 'a005',
+    name: 'HVAC System',
+    slug: 'insulation',
     description:
-      'Modern railway coaches and transit vehicles demand insulation and acoustic solutions that meet the most stringent fire, smoke, and toxicity standards. Our EN 45545-2 (HL3) rated and IMO-compliant products are engineered for rolling stock applications.',
-    image: 'https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80',
-    linkedProductSlugs: ['fr-xpe', 'nbr-elastomeric-foam', 'xpe-pipe-insulation', 'acco-isolate-acoustic', 'acoustic-noise-barrier', 'prothin-foam'],
+      'The low thermal conductivity of cross-linked polyolefin foam is excellent for thermal insulation across HVAC systems. It is used for sound and thermal insulation of air ducts and large-diameter air conditioning pipes, for insulation of pipes around the building, and for hot and cold water lines. The closed-cell wall prevents surface condensation while reducing thermal loss across the run.',
+    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80',
+    linkedProductSlugs: ['insulated-foam-tube', 'flooring-underlay'],
     useCases: [
-      'AC duct and pipe insulation in railway coaches',
-      'Heating, ventilation, and lavatory insulation',
-      'Floor, wall, and roof thermal insulation',
-      'Door seals and hatch seals',
-      'Power pack and undercarriage noise suppression',
-      'Interior acoustic treatment and road/rail noise reduction',
+      'AC pipe insulation for small and large-diameter copper lines',
+      'Air conditioning panel insulation',
+      'Air duct thermal and acoustic insulation',
+      'Hot and cold water pipe cladding',
+      'Central air conditioning pipework cladding',
+      'Building perimeter and plant-room piping insulation',
+    ],
+  },
+  {
+    id: 'a011',
+    name: 'Foam Tape',
+    slug: 'foam-tape',
+    description:
+      'Closed-cell polyethylene foam makes a stable, heat-insulating carrier for adhesive tapes used across building, automotive, and industrial sectors. The same chemistry runs through industrial, electronic, and medical-grade tapes, and can be supplied with a flame-proof feature when codes or specifications demand it.',
+    image: 'https://images.unsplash.com/photo-1581092446327-9b52bd1570c2?w=800&q=80',
+    linkedProductSlugs: [],
+    useCases: [
+      'Building and construction sealing tapes',
+      'Automotive trim, gasket, and mounting tapes',
+      'Industrial bonding and double-sided assembly tapes',
+      'Electronic device foam tapes for displays and batteries',
+      'Medical-grade skin-contact foam tapes',
+      'Flame-retardant tape grades for regulated assemblies',
+    ],
+  },
+  {
+    id: 'a012',
+    name: 'ESD Solution',
+    slug: 'esd-solution',
+    description:
+      'After 18 years of innovation in anti-static materials, our partner cygtefa is one of the pioneer producers of ESD foam and conductive foam solutions. The conductive IXPE grade is permanently anti-static, environmentally friendly, odourless, and supports glue-free heat-bonded processing, making it the standard cushion for protecting static-sensitive electronics in storage and transit.',
+    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80',
+    linkedProductSlugs: [],
+    useCases: [
+      'ESD packaging for semiconductors and ICs',
+      'Conductive IXPE foam liners and trays',
+      'Anti-static device trays and inserts',
+      'Static-controlled component protection in transit',
+      'Glue-free heat-bonded ESD assemblies',
+      'ESD foam inserts for shipping cases',
     ],
   },
   {
     id: 'a010',
-    name: 'Packaging & OEM',
+    name: 'Packaging',
     slug: 'packaging-oem',
     description:
-      'Closed-cell foam\'s impact absorption, moisture resistance, and die-cuttability make it the preferred choice for protective packaging, OEM assemblies, industrial gaskets, and custom-shaped protective components.',
+      'Closed-cell PE foam is an excellent packing material thanks to its shock absorption: an outstanding performer for delicate, fragile, electronic, medical, heavyweight, and sensitive high-value devices. The same material can be moulded into cap gaskets where good sealing is required, doubling as a protective layer and a functional seal in the same assembly.',
     image: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&q=80',
-    linkedProductSlugs: ['prothin-foam', 'fr-xpe'],
+    linkedProductSlugs: [],
     useCases: [
-      'Protective packaging for electronics and fragile goods',
-      'Custom die-cut OEM gaskets and seals',
-      'Padded protective clothing and safety equipment liners',
-      'Industrial vibration dampening pads',
-      'Craft and hobby foam applications',
-      'Load deflection and cushioning in shipping cases',
+      'General protective packing for fragile and high-value goods',
+      'Foam inserts for electronics and precision instruments',
+      'Tool box foam organisation and custom cavities',
+      'Medical device and sensitive equipment packaging',
+      'Heavyweight equipment cushioning and load deflection',
+      'Cap-gasket sealing applications',
     ],
   },
+  {
+    id: 'a001',
+    name: 'Sports & Leisure',
+    slug: 'sports',
+    description:
+      'We make foam fun and enjoyable. The uniform cell structure of soft XPE and IXPE foam with a cross-linked network delivers consistent shock absorption while retaining the rigidity needed to perform in finished products, from camping and water sports to play and sleep mats.',
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
+    linkedProductSlugs: ['camping-pad', 'floating-mat', 'shock-pad', 'pool-cover'],
+    useCases: [
+      'Camping pads and hiking mats',
+      'Army and sleeping mats',
+      'Floating pool mats and pool covers',
+      'Shock pads for artificial grass',
+      'Play mats and sport mats',
+      'Surfboards, archery equipment, and foam shoes',
+    ],
+  },
+
+  /* ─────────────────────────────────────────────────────────────────────────
+   * DEACTIVATED 2026-05-17 during cygtefa.com alignment.
+   * The five entries below are not part of cygtefa's published taxonomy.
+   * Preserved verbatim so they can be restored if the catalogue expands.
+   * ──────────────────────────────────────────────────────────────────────── */
+
+  /* DEACTIVATED a008: Waterproofing
+     {
+       id: 'a008',
+       name: 'Waterproofing',
+       slug: 'waterproofing',
+       description:
+         'The inherently closed-cell nature of XLPE foam makes it a superior waterproofing material across a wide range of civil and building applications.',
+       image: 'https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80',
+       linkedProductSlugs: ['waterproofing-foam-sheet', 'roofing-sheet', 'reflective-insulation'],
+       useCases: [
+         'Below-grade foundation waterproofing',
+         'Flat and low-pitch roof membranes',
+         'Pond and water feature liners',
+         'Bathroom and kitchen wet-area isolation',
+         'Bridge expansion joints',
+       ],
+     } */
+
+  /* DEACTIVATED a002: Wellness & Yoga
+     {
+       id: 'a002',
+       name: 'Wellness & Yoga',
+       slug: 'wellness',
+       description:
+         'The moisture-resistant, non-toxic properties of XLPE foam make it ideal for yoga studios, physiotherapy clinics, and home wellness spaces.',
+       image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&q=80',
+       linkedProductSlugs: ['yoga-mat', 'yoga-block', 'yoga-roller'],
+       useCases: [
+         'Yoga studios and meditation centres',
+         'Physiotherapy and rehabilitation clinics',
+         'Home wellness and stretching routines',
+         'Pilates and barre studios',
+         'Corporate wellness programmes',
+       ],
+     } */
+
+  /* DEACTIVATED a003: Agriculture & Livestock
+     {
+       id: 'a003',
+       name: 'Agriculture & Livestock',
+       slug: 'agriculture',
+       description:
+         'In livestock management, foam matting significantly improves animal welfare, reduces veterinary costs, and boosts productivity by providing a hygienic, cushioned surface.',
+       image: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80',
+       linkedProductSlugs: ['cow-mat'],
+       useCases: [
+         'Dairy cow stall matting',
+         'Poultry house flooring',
+         'Equine stable mats',
+         'Livestock transport padding',
+         'Veterinary examination tables',
+       ],
+     } */
+
+  /* DEACTIVATED a004: Kids & Education
+     {
+       id: 'a004',
+       name: 'Kids & Education',
+       slug: 'kids-education',
+       description:
+         'Safe, non-toxic, and cushioning: XLPE foam products are widely used in early childhood education environments, playrooms, and paediatric care settings.',
+       image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
+       linkedProductSlugs: ['kids-puzzle-mat', 'puzzle-block', 'baby-playmat'],
+       useCases: [
+         'Nursery and kindergarten play areas',
+         'School gymnasium and PE rooms',
+         'Indoor play centres',
+         'Paediatric wards and play therapy',
+         'Home playroom flooring',
+       ],
+     } */
+
+  /* DEACTIVATED a009: Railway & Transit
+     {
+       id: 'a009',
+       name: 'Railway & Transit',
+       slug: 'railway',
+       description:
+         'Modern railway coaches and transit vehicles demand insulation and acoustic solutions that meet the most stringent fire, smoke, and toxicity standards. Our EN 45545-2 (HL3) rated and IMO-compliant products are engineered for rolling stock applications.',
+       image: 'https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80',
+       linkedProductSlugs: ['fr-xpe', 'nbr-elastomeric-foam', 'xpe-pipe-insulation', 'acco-isolate-acoustic', 'acoustic-noise-barrier', 'prothin-foam'],
+       useCases: [
+         'AC duct and pipe insulation in railway coaches',
+         'Heating, ventilation, and lavatory insulation',
+         'Floor, wall, and roof thermal insulation',
+         'Door seals and hatch seals',
+         'Power pack and undercarriage noise suppression',
+         'Interior acoustic treatment and road/rail noise reduction',
+       ],
+     } */
 ];
 
 export function getApplicationBySlug(slug: string): Application | undefined {

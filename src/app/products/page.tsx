@@ -6,7 +6,7 @@ import { ProductsCatalogue } from '@/components/products/ProductsCatalogue';
 
 export const metadata: Metadata = {
   title: 'Products',
-  description: 'Browse our complete range of XLPE foam products across sports, agricultural, kids, insulation, and construction categories.',
+  description: 'Browse our complete range of cross-linked PE foam products across construction, automotive, HVAC, packaging, and sports and leisure applications.',
 };
 
 export default function ProductsPage() {

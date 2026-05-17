@@ -90,7 +90,7 @@ export const products: Product[] = [
       'Maintains performance at temperatures as low as -50°C',
       'Easy to wipe clean after outdoor use',
     ],
-    applicationSlugs: ['sports', 'wellness'],
+    applicationSlugs: ['sports' /*, 'wellness' DEACTIVATED 2026-05-17: not in cygtefa taxonomy */],
     image: 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80',
   },
   {
@@ -119,7 +119,7 @@ export const products: Product[] = [
       'Does not absorb water, easy to clean after use',
       'Suitable for water parks, lakes, pools, beaches, and ocean settings',
     ],
-    applicationSlugs: ['sports', 'wellness'],
+    applicationSlugs: ['sports' /*, 'wellness' DEACTIVATED 2026-05-17: not in cygtefa taxonomy */],
     image: 'https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=800&q=80',
   },
   {
@@ -205,7 +205,7 @@ export const products: Product[] = [
       'Non-toxic, odourless, BPA and phthalate free',
       'Suitable for kitchens, living rooms, bedrooms, camping, and picnics',
     ],
-    applicationSlugs: ['kids-education'],
+    applicationSlugs: [/* 'kids-education' DEACTIVATED 2026-05-17: not in cygtefa taxonomy */],
     image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
   },
 

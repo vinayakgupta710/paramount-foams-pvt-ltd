@@ -7,7 +7,7 @@ import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Button } from '@/components/ui/Button';
 import { Container } from '@/components/layout/Container';
-import { categories } from '@/data/categories';
+import { applications } from '@/data/applications';
 
 export function FeaturedCategories() {
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -32,7 +32,7 @@ export function FeaturedCategories() {
                 Built for Every Industry
               </h2>
               <p className="text-slate-500 mt-2 text-base max-w-lg">
-                Seven product categories. One manufacturer you can count on.
+                Seven industries we power. One manufacturer you can count on.
               </p>
             </div>
             <div className="flex items-center gap-3 flex-shrink-0">
@@ -51,8 +51,8 @@ export function FeaturedCategories() {
               >
                 <ChevronRight className="w-5 h-5" />
               </button>
-              <Button href="/products" variant="outline" size="sm">
-                Explore all products
+              <Button href="/applications" variant="outline" size="sm">
+                Explore all applications
                 <ArrowRight className="w-4 h-4" />
               </Button>
             </div>
@@ -67,36 +67,29 @@ export function FeaturedCategories() {
             ref={scrollRef}
             className="flex gap-5 overflow-x-auto pb-3 scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
-            {categories.map((cat) => (
+            {applications.map((app) => (
               <Link
-                key={cat.slug}
-                href={`/products/${cat.slug}`}
+                key={app.slug}
+                href={`/applications/${app.slug}`}
                 className="group flex-shrink-0 w-72 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-200"
               >
                 <div className="relative h-48 overflow-hidden">
                   <Image
-                    src={cat.image}
-                    alt={cat.name}
+                    src={app.image}
+                    alt={app.name}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                     sizes="288px"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary-900/55 to-transparent" />
-                  {cat.isInsulogy && (
-                    <div className="absolute top-3 left-3">
-                      <span className="inline-flex items-center gap-1 bg-amber-400 text-amber-900 text-[10px] font-bold px-2.5 py-1 rounded-full">
-                        ✦ Insulogy
-                      </span>
-                    </div>
-                  )}
                 </div>
 
                 <div className="px-5 py-4">
                   <h3 className="font-heading font-semibold text-base text-primary-900 leading-snug group-hover:text-primary-600 transition-colors">
-                    {cat.name}
+                    {app.name}
                   </h3>
                   <p className="text-slate-400 text-xs mt-1 line-clamp-1">
-                    {cat.description}
+                    {app.description}
                   </p>
                 </div>
               </Link>

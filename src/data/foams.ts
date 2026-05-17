@@ -49,8 +49,9 @@ export const foams: Foam[] = [
       { label: 'HVAC duct insulation and air handling units', applicationSlug: 'insulation' },
       { label: 'Automotive NVH, headliners, and trim', applicationSlug: 'automotive' },
       { label: 'Construction underlays and expansion joint fillers', applicationSlug: 'construction' },
-      { label: 'Sports mats, yoga mats, and protective padding', applicationSlug: 'sports' },
-      { label: 'Protective and OEM packaging', applicationSlug: 'packaging-oem' },
+      { label: 'Sports and leisure mats and protective padding', applicationSlug: 'sports' },
+      { label: 'Industrial, electronic, and medical foam tapes', applicationSlug: 'foam-tape' },
+      { label: 'Protective packaging for fragile and high-value goods', applicationSlug: 'packaging-oem' },
     ],
   },
   {
@@ -101,7 +102,8 @@ export const foams: Foam[] = [
       { label: 'Flooring underlayment under wood and laminate', applicationSlug: 'construction' },
       { label: 'HVAC duct and pipe insulation', applicationSlug: 'insulation' },
       { label: 'Automotive interior trim and door inserts', applicationSlug: 'automotive' },
-      { label: 'Sports, leisure, and protective padding', applicationSlug: 'sports' },
+      { label: 'Sports and leisure protective padding', applicationSlug: 'sports' },
+      { label: 'Foam tape carriers for industrial and electronic tapes', applicationSlug: 'foam-tape' },
       { label: 'Sheet stock for die-cut converters', applicationSlug: 'packaging-oem' },
     ],
   },
@@ -150,10 +152,10 @@ export const foams: Foam[] = [
       'Antibacterial variants',
     ],
     applications: [
-      { label: 'Foam carriers for double-sided adhesive tapes', applicationSlug: 'packaging-oem' },
+      { label: 'Foam carriers for double-sided adhesive tapes', applicationSlug: 'foam-tape' },
+      { label: 'Electronic and medical foam tape converting', applicationSlug: 'foam-tape' },
       { label: 'Gaskets and cushions inside smartphones, tablets, and wearables', applicationSlug: 'packaging-oem' },
       { label: 'Display and battery cushioning' },
-      { label: 'Medical device pads and skin-contact components' },
       { label: 'Thin acoustic and dust seals', applicationSlug: 'insulation' },
     ],
   },
@@ -242,10 +244,11 @@ export const foams: Foam[] = [
       'Cleanroom compatible',
     ],
     applications: [
-      { label: 'ESD-safe packaging for semiconductors and ICs', applicationSlug: 'packaging-oem' },
-      { label: 'Trays and inserts for PCBs and electronic modules', applicationSlug: 'packaging-oem' },
-      { label: 'Returnable totes and ESD turnover boxes', applicationSlug: 'packaging-oem' },
-      { label: 'Cushioning for sensitive communication and military electronics', applicationSlug: 'packaging-oem' },
+      { label: 'ESD-safe packaging for semiconductors and ICs', applicationSlug: 'esd-solution' },
+      { label: 'Conductive trays and inserts for PCBs and electronic modules', applicationSlug: 'esd-solution' },
+      { label: 'Returnable totes and ESD turnover boxes', applicationSlug: 'esd-solution' },
+      { label: 'Glue-free heat-bonded ESD assemblies', applicationSlug: 'esd-solution' },
+      { label: 'Protective packaging for sensitive communication and military electronics', applicationSlug: 'packaging-oem' },
       { label: 'Anti-static work surface padding' },
     ],
   },
@@ -436,7 +439,8 @@ export const foams: Foam[] = [
     ],
     applications: [
       { label: 'HVAC plenums and air handling unit liners', applicationSlug: 'insulation' },
-      { label: 'Automotive and high-speed train NVH treatment', applicationSlug: 'railway' },
+      { label: 'Automotive NVH treatment', applicationSlug: 'automotive' },
+      // { label: 'High-speed train NVH treatment', applicationSlug: 'railway' }, // DEACTIVATED 2026-05-17: railway not in cygtefa taxonomy
       { label: 'Soundproof flooring underlayment', applicationSlug: 'construction' },
       { label: 'Wall and ceiling acoustic panels', applicationSlug: 'insulation' },
       { label: 'Electronic enclosure liners and packaging cushioning', applicationSlug: 'packaging-oem' },
@@ -446,4 +450,8 @@ export const foams: Foam[] = [
 
 export function getFoamBySlug(slug: string): Foam | undefined {
   return foams.find((f) => f.slug === slug);
+}
+
+export function getFoamsByApplicationSlug(slug: string): Foam[] {
+  return foams.filter((f) => f.applications.some((a) => a.applicationSlug === slug));
 }

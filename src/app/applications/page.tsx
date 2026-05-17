@@ -6,7 +6,7 @@ import { applications } from '@/data/applications';
 
 export const metadata: Metadata = {
   title: 'Applications',
-  description: 'Discover how Paramount Foams XLPE products are used across sports, agriculture, insulation, construction, automotive, and more.',
+  description: 'Discover how Paramount Foams cross-linked PE foam is used across construction, automotive, HVAC, foam tape, ESD, packaging, and sports and leisure.',
 };
 
 export default function ApplicationsPage() {
@@ -15,7 +15,7 @@ export default function ApplicationsPage() {
       <PageHero
         eyebrow="Use Cases"
         title="Where Our Foam Works"
-        subtitle="From professional sports arenas to cold-chain logistics, XLPE foam is engineered for demanding real-world applications."
+        subtitle="From construction and HVAC systems to automotive interiors, foam tape, ESD packaging, and sports and leisure, cross-linked PE foam is engineered for demanding real-world applications."
       />
       <section className="bg-surface py-16">
         <Container size="wide">
