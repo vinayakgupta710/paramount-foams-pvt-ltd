@@ -44,12 +44,14 @@ export const categories: Category[] = [
     description: 'Safe, colourful, non-toxic foam puzzle mats and blocks for learning environments and play areas.',
     image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
   },
+  /* No active products in this category (cow-mat deactivated 2026-05-17 during cygtefa alignment)
   {
     slug: 'agricultural',
     name: 'Agricultural',
     description: 'Durable foam mats designed to improve animal welfare and hygiene in livestock facilities.',
     image: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80',
   },
+  */
 ];
 
 export function getCategoryBySlug(slug: string): Category | undefined {

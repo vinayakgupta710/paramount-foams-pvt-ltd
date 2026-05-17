@@ -51,7 +51,7 @@ export default async function FoamDetailPage({ params }: Props) {
         <div className="absolute inset-0 bg-gradient-hero opacity-80" />
         <Container size="prose" className="relative text-center">
           <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">
-            Raw Material
+            Foam
           </p>
           <h1 className="font-heading text-4xl md:text-5xl font-bold text-white mb-6">
             {foam.name}
@@ -177,10 +177,10 @@ export default async function FoamDetailPage({ params }: Props) {
       <div className="bg-white py-8">
         <Container size="content">
           <Link
-            href="/raw-materials"
+            href="/foams"
             className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm"
           >
-            <ArrowLeft className="w-4 h-4" /> Back to Raw Materials
+            <ArrowLeft className="w-4 h-4" /> Back to Foams
           </Link>
         </Container>
       </div>

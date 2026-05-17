@@ -5,12 +5,12 @@ import { FoamGrid } from '@/components/foams/FoamGrid';
 import { foams } from '@/data/foams';
 
 export const metadata: Metadata = {
-  title: 'Raw Materials',
+  title: 'Foams',
   description:
     'The range of cross-linked polyolefin foams Paramount Foams manufactures: XPE, IXPE, IXPP, ESD, thermal and acoustic insulation grades.',
 };
 
-export default function RawMaterialsPage() {
+export default function FoamsPage() {
   return (
     <>
       <PageHero

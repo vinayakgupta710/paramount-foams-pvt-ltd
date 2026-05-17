@@ -10,7 +10,7 @@ interface FoamCardProps {
 export function FoamCard({ foam }: FoamCardProps) {
   return (
     <Link
-      href={`/raw-materials/${foam.slug}`}
+      href={`/foams/${foam.slug}`}
       className="group block bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
     >
       <div className="relative h-48 overflow-hidden">
