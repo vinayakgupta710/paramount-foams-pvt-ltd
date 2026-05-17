@@ -7,6 +7,7 @@ import { PageWrapper } from '@/components/layout/PageWrapper';
 import { Container } from '@/components/layout/Container';
 import { ProductGallery } from '@/components/products/ProductGallery';
 import { SpecTable } from '@/components/products/SpecTable';
+import { ParameterTable } from '@/components/products/ParameterTable';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
@@ -121,6 +122,11 @@ export default async function ProductDetailPage({ params }: Props) {
               Technical Specifications
             </h2>
             <SpecTable specs={product.specs} />
+            {product.parameterTable && (
+              <div className="mt-8">
+                <ParameterTable table={product.parameterTable} />
+              </div>
+            )}
           </ScrollReveal>
         </Container>
       </section>

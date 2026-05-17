@@ -12,6 +12,18 @@ export interface ProductSpec {
   value: string;
 }
 
+export interface ParameterTableRow {
+  label: string;
+  values: string[];
+}
+
+export interface ParameterTable {
+  title?: string;
+  caption?: string;
+  headers: string[];
+  rows: ParameterTableRow[];
+}
+
 export interface Product {
   id: string;
   name: string;
@@ -20,6 +32,7 @@ export interface Product {
   shortDescription: string;
   description: string;
   specs: ProductSpec[];
+  parameterTable?: ParameterTable;
   features: string[];
   applicationSlugs: string[];
   cataloguePdf?: string;
