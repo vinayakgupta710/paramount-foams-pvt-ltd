@@ -31,11 +31,13 @@ export const products: Product[] = [
       'Thermal insulation and cushioning underfoot',
     ],
     applicationSlugs: ['construction', 'insulation'],
-    image: 'https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80',
+    image: '/products/flooring-underlay/ixpe-underlayment.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
-      'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80',
+      '/products/flooring-underlay/ctf-floor-underlay-495x400.jpg',
+      '/products/flooring-underlay/ctf-ixpe-underlay-495x400.jpg',
+      '/products/flooring-underlay/floor-underlayment-495x400.jpg',
+      '/products/flooring-underlay/ixpe-underlay-ctf-495x400.jpg',
+      '/products/flooring-underlay/ixpe-floor-underlayment-495x400.jpg',
     ],
   },
   {
