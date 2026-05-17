@@ -6,7 +6,6 @@ export const categories: Category[] = [
     name: 'Insulation & Thermal',
     description: 'Advanced XLPE foam insulation solutions for thermal management, acoustic dampening, and fire-retardant applications.',
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
-    isInsulogy: true,
   },
   /* No active products in this category
   {

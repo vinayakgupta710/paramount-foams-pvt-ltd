@@ -32,7 +32,6 @@ export interface Category {
   name: string;
   description: string;
   image: string;
-  isInsulogy?: boolean;
 }
 
 export interface Application {

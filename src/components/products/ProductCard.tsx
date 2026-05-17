@@ -27,14 +27,11 @@ export function ProductCard({ product }: ProductCardProps) {
         />
       </div>
       <div className="p-5">
-        <div className="flex flex-wrap gap-2 mb-3">
-          {category?.isInsulogy && (
-            <Badge variant="insulogy">✦ Insulogy</Badge>
-          )}
-          {category && (
+        {category && (
+          <div className="mb-3">
             <Badge variant="primary">{category.name}</Badge>
-          )}
-        </div>
+          </div>
+        )}
         <h3 className="font-heading font-bold text-primary-900 text-lg mb-2 group-hover:text-primary-700 transition-colors">
           {product.name}
         </h3>
