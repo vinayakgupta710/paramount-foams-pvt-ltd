@@ -21,7 +21,6 @@ export function ApplicationCard({ application }: ApplicationCardProps) {
           className="object-cover transition-transform duration-500 group-hover:scale-105"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent" />
       </div>
       <div className="p-5">
         <h3 className="font-heading font-bold text-primary-900 text-lg mb-2 group-hover:text-primary-700 transition-colors">
