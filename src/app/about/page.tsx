@@ -86,7 +86,7 @@ export default function AboutPage() {
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-6">
               Pioneers of XPE foam in India.
             </h2>
-            <p className="text-slate-500 text-lg leading-relaxed">
+            <p className="text-slate-500 text-lg leading-relaxed text-justify">
               Paramount Foam Pvt Ltd is one of the first homegrown manufacturers of
               Polyethylene Insulation for both thermal and sound insulation. Founded in 2000 at our
               state-of-the-art facility in Sonepat, Haryana, we produce Paramount FR-XPE: a
