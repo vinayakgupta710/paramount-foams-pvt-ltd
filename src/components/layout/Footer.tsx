@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
+import { categories } from '@/data/categories';
+import { Container } from '@/components/layout/Container';
 
 const socialLinks = [
   {
@@ -24,8 +26,6 @@ const socialLinks = [
     ),
   },
 ];
-import { categories } from '@/data/categories';
-import { Container } from '@/components/layout/Container';
 
 const quickLinks = [
   { label: 'Home', href: '/' },
@@ -38,22 +38,22 @@ const quickLinks = [
 
 export function Footer() {
   return (
-    <footer className="bg-primary-900 text-white">
+    <footer className="bg-surface border-t border-slate-200 text-slate-600">
       <Container size="content" className="py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div>
             <Link href="/" className="inline-block mb-4" aria-label="Paramount Foams Pvt Ltd home">
               <Image
-                src="/paramount-foams-logo-white.png"
+                src="/paramount-foams-logo.png"
                 alt="Paramount Foams Pvt Ltd"
                 width={140}
                 height={51}
                 className="h-12 w-auto"
               />
             </Link>
-            <p className="text-primary-200 text-sm leading-relaxed mb-6">
-              Engineering Excellence in XLPE Foam. India's trusted manufacturer of cross-linked
+            <p className="text-slate-600 text-sm leading-relaxed mb-6">
+              Engineering Excellence in XLPE Foam. India&apos;s trusted manufacturer of cross-linked
               polyethylene foam products for sports, agriculture, insulation, and construction.
             </p>
             <a
@@ -69,13 +69,13 @@ export function Footer() {
 
           {/* Products */}
           <div>
-            <h3 className="font-heading font-semibold text-white mb-4">Product Categories</h3>
+            <h3 className="font-heading font-semibold text-primary-900 mb-4">Product Categories</h3>
             <ul className="space-y-2">
               {categories.map((cat) => (
                 <li key={cat.slug}>
                   <Link
                     href={`/products/${cat.slug}`}
-                    className="text-primary-200 hover:text-accent text-sm transition-colors"
+                    className="text-slate-600 hover:text-accent text-sm transition-colors"
                   >
                     {cat.name}
                   </Link>
@@ -86,13 +86,13 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="font-heading font-semibold text-white mb-4">Quick Links</h3>
+            <h3 className="font-heading font-semibold text-primary-900 mb-4">Quick Links</h3>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-primary-200 hover:text-accent text-sm transition-colors"
+                    className="text-slate-600 hover:text-accent text-sm transition-colors"
                   >
                     {link.label}
                   </Link>
@@ -103,33 +103,33 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="font-heading font-semibold text-white mb-4">Contact Us</h3>
+            <h3 className="font-heading font-semibold text-primary-900 mb-4">Contact Us</h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" />
-                <span className="text-primary-200 text-sm">
-                  <span className="font-semibold text-white">Delhi Office:</span><br />
+                <span className="text-slate-600 text-sm">
+                  <span className="font-semibold text-primary-900">Delhi Office:</span><br />
                   350, SF, Tarun Enclave,<br />
                   Pitampura, New Delhi-110034
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" />
-                <span className="text-primary-200 text-sm">
-                  <span className="font-semibold text-white">Factory:</span><br />
+                <span className="text-slate-600 text-sm">
+                  <span className="font-semibold text-primary-900">Factory:</span><br />
                   O1 and O1A, Industrial Area,<br />
                   Sonipat-131001, Haryana
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent shrink-0" />
-                <a href="tel:+919217002767" className="text-primary-200 hover:text-accent text-sm transition-colors">
+                <a href="tel:+919217002767" className="text-slate-600 hover:text-accent text-sm transition-colors">
                   +91 92170 02767
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-accent shrink-0" />
-                <a href="mailto:sales@foamparamount.com" className="text-primary-200 hover:text-accent text-sm transition-colors">
+                <a href="mailto:sales@foamparamount.com" className="text-slate-600 hover:text-accent text-sm transition-colors">
                   sales@foamparamount.com
                 </a>
               </li>
@@ -137,8 +137,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-primary-800 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-primary-300 text-sm">
+        <div className="border-t border-slate-200 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-slate-500 text-sm">
             © {new Date().getFullYear()} Paramount Foams Pvt Ltd. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
@@ -149,13 +149,13 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={label}
-                className="text-primary-400 hover:text-accent transition-colors"
+                className="text-slate-500 hover:text-accent transition-colors"
               >
                 {svg}
               </a>
             ))}
           </div>
-          <p className="text-primary-400 text-xs">
+          <p className="text-slate-400 text-xs">
             Made in India · Exporting Worldwide
           </p>
         </div>
