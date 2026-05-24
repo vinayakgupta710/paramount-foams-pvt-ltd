@@ -11,7 +11,6 @@ const schema = z.object({
   product: z.string().min(1),
   quantity: z.string().min(1),
   dimensions: z.string().optional(),
-  branding: z.enum(['yes', 'no']),
   notes: z.string().optional(),
 });
 
@@ -30,11 +29,10 @@ export async function POST(req: NextRequest) {
       <p><strong>Product:</strong> ${data.product}</p>
       <p><strong>Quantity:</strong> ${data.quantity}</p>
       ${data.dimensions ? `<p><strong>Dimensions:</strong> ${data.dimensions}</p>` : ''}
-      <p><strong>Custom Branding:</strong> ${data.branding === 'yes' ? 'Yes - laser imprint required' : 'No'}</p>
       ${data.notes ? `<p><strong>Notes:</strong> ${data.notes}</p>` : ''}
     `;
 
-    const whatsappMsg = `Quote request from ${data.name}${data.company ? ` (${data.company})` : ''}\nProduct: ${data.product}\nQty: ${data.quantity}\nBranding: ${data.branding}`;
+    const whatsappMsg = `Quote request from ${data.name}${data.company ? ` (${data.company})` : ''}\nProduct: ${data.product}\nQty: ${data.quantity}`;
 
     await Promise.all([
       sendEmail({ subject: `Quote Request from ${data.name} - ${data.product}`, html }),

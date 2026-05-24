@@ -156,7 +156,7 @@ export function Footer() {
             ))}
           </div>
           <p className="text-slate-400 text-xs">
-            Made in India · Exporting Worldwide
+            Made in India
           </p>
         </div>
       </Container>

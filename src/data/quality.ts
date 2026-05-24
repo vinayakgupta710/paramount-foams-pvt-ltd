@@ -10,19 +10,19 @@ export const qualityStandards: QualityStandard[] = [
   {
     code: 'ASTM D1621',
     name: 'Compressive Properties of Rigid Cellular Plastics',
-    description: 'ASTM standard for compressive properties widely referenced in North American and export market specifications.',
+    description: 'ASTM standard for compressive properties widely referenced in North American market specifications.',
     type: 'third-party',
   },
   {
     code: 'UL 94',
     name: 'Standard for Flammability of Plastic Materials',
-    description: 'Underwriters Laboratories flammability test used to classify materials for FR-XPE and automotive applications. Our FR-XPE achieves HF-1 classification.',
+    description: 'Underwriters Laboratories flammability test used to classify materials for Insulogy by Paramount XPE/XLPE and automotive applications. Our Insulogy by Paramount XPE/XLPE achieves HF-1 classification.',
     type: 'third-party',
   },
   {
     code: 'FMVSS 302',
     name: 'Federal Motor Vehicle Safety Standard 302',
-    description: 'US automotive flammability standard for interior materials. Required for automotive-grade FR-XPE foam supply.',
+    description: 'US automotive flammability standard for interior materials. Required for automotive-grade Insulogy by Paramount XPE/XLPE foam supply.',
     type: 'third-party',
   },
   {

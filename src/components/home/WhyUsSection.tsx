@@ -1,4 +1,4 @@
-import { Shield, Award, Truck, Paintbrush } from 'lucide-react';
+import { Shield, Award, Truck } from 'lucide-react';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Container } from '@/components/layout/Container';
@@ -9,12 +9,6 @@ const reasons = [
     title: 'Independently Tested',
     description:
       'Every product batch is tested by accredited laboratories against national and international standards including IS 12544, ASTM, BS 476, and UL, with density and thickness verified in-house before dispatch.',
-  },
-  {
-    icon: Paintbrush,
-    title: 'Custom Laser Branding',
-    description:
-      'We offer in-house laser-imprint technology for custom logos, patterns, and text on any foam product, ideal for branded sports equipment, yoga mats, and promotional items.',
   },
   {
     icon: Truck,
@@ -38,11 +32,11 @@ export function WhyUsSection() {
           <SectionHeading
             eyebrow="Why Paramount"
             title="Built on Quality, Trusted by Industry"
-            subtitle="Four pillars that set us apart as India's preferred XLPE foam manufacturer."
+            subtitle="What sets us apart as India's preferred XLPE foam manufacturer."
           />
         </ScrollReveal>
 
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
           {reasons.map((item, i) => (
             <ScrollReveal key={item.title} delay={i * 0.1}>
               <div className="flex gap-5 p-6 rounded-2xl border border-slate-100 hover:border-primary-100 hover:shadow-md transition-all duration-300">

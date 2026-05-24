@@ -5,7 +5,7 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Button } from '@/components/ui/Button';
 import { FileDown, BookOpen } from 'lucide-react';
 
-const COMPANY_CATALOGUE_PDF = '/Paramount%20Catalog.pdf';
+const COMPANY_CATALOGUE_PDF = '/ParamountCatalog.pdf';
 
 export const metadata: Metadata = {
   title: 'Downloads',

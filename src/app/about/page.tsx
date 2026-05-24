@@ -8,7 +8,7 @@ import { CheckCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about Paramount Foams Pvt Ltd: one of India\'s first homegrown manufacturers of XPE Polyethylene Insulation, incorporated in 2000. 25+ years of XLPE foam manufacturing expertise across HVAC, automotive, PEB, defence, sports, and waterproofing, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India and 8+ countries.',
+  description: 'Learn about Paramount Foams Pvt Ltd: one of India\'s first homegrown manufacturers of XPE Polyethylene Insulation, incorporated in 2000. 25+ years of XLPE foam manufacturing expertise across HVAC, automotive, PEB, defence, sports, and waterproofing, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India.',
 };
 
 const values = [
@@ -49,9 +49,8 @@ const milestones = [
   { year: '2000', event: 'Paramount Foam Pvt Ltd incorporated on 14th February 2000. Manufacturing operations commenced at Sonepat, Haryana, under Director Ajay Gupta (MSc and MEng in Polymer Science and Technology, University of Sheffield, UK), the first person to introduce and manufacture crosslinked polyethylene foam in India.' },
   { year: '2008', event: 'Expanded the foam product range with a dedicated sports and fitness line, introducing yoga mats, gym mats, and play mats for institutional and wholesale buyers.' },
   { year: '2012', event: 'Grew the sports range further with professional wrestling mats, kabaddi mats, and sports flooring systems for institutional buyers across India.' },
-  { year: '2015', event: 'Invested in in-house laser-imprint branding technology, enabling custom OEM logos and patterns on any foam product.' },
-  { year: '2018', event: 'Launched FR-XPE fire-retardant foam for automotive and construction markets.' },
-  { year: '2021', event: 'Expanded export operations to 8+ countries and introduced the Radiant Barrier Hybrid Reflective Insulation for PEB structures.' },
+  { year: '2018', event: 'Launched Insulogy by Paramount XPE/XLPE fire-retardant foam for automotive and construction markets.' },
+  { year: '2021', event: 'Introduced the Radiant Barrier Hybrid Reflective Insulation for PEB structures.' },
   { year: '2023', event: 'Launched the Insulogy sub-brand, a dedicated range of advanced thermal and acoustic insulation products including Thermo Isolate, Acco Isolate Acoustic, NBR Elastomeric Foam, and XPE Pipe Insulation.' },
   { year: '2024', event: 'Introduced the ADHINS product line: synthetic rubber adhesives, UV-protective coatings, intumescent fire paint, and food-grade duct sealant.' },
 ];
@@ -79,7 +78,7 @@ export default function AboutPage() {
               state-of-the-art facility in Sonepat, Haryana, under the direction of Ajay Gupta
               (MSc and MEng in Polymer Science and Technology, University of Sheffield, UK), the
               first person to introduce and manufacture crosslinked polyethylene foam in India, we
-              produce Paramount FR-XPE: a cross-linked closed-cell polyethylene foam where millions
+              produce Insulogy by Paramount XPE/XLPE: a cross-linked closed-cell polyethylene foam where millions
               of independent, non-intercommunicating cells trap nitrogen gas, giving the material
               its outstanding thermal resistance, moisture barrier, and vibration-dampening
               properties that remain stable for the lifetime of the installation. That same expertise
@@ -157,7 +156,7 @@ export default function AboutPage() {
                   Better materials. Lighter footprint.
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Paramount FR-XPE is CFC/HCFC-free, RoHS compliant, and built to outlast conventional
+                  Insulogy by Paramount XPE/XLPE is CFC/HCFC-free, RoHS compliant, and built to outlast conventional
                   insulation materials. The closed-cell structure means insulation properties are
                   retained for the life of the product, eliminating the thermal degradation that
                   affects open-cell and fibre-based alternatives.
@@ -213,7 +212,7 @@ export default function AboutPage() {
                 <p className="text-xs font-semibold uppercase tracking-widest text-primary-300 mb-3">Mission</p>
                 <p className="text-white/90 leading-relaxed">
                   It is our mission, the basis of our existence, to successfully develop, produce and sell
-                  high-quality Paramount FR-XPE contributing to a better quality of life and a healthy environment.
+                  high-quality Insulogy by Paramount XPE/XLPE contributing to a better quality of life and a healthy environment.
                 </p>
               </div>
             </ScrollReveal>
@@ -222,7 +221,7 @@ export default function AboutPage() {
                 <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-3">Vision</p>
                 <p className="text-slate-600 leading-relaxed">
                   Our customers acknowledge us as the leading producer and partner when it comes to
-                  Paramount FR-XPE both in terms of performance and the environment.
+                  Insulogy by Paramount XPE/XLPE both in terms of performance and the environment.
                 </p>
               </div>
             </ScrollReveal>

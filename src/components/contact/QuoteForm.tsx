@@ -16,7 +16,6 @@ const schema = z.object({
   product: z.string().min(1, 'Please select a product'),
   quantity: z.string().min(1, 'Please enter quantity'),
   dimensions: z.string().optional(),
-  branding: z.enum(['yes', 'no']),
   notes: z.string().optional(),
 });
 
@@ -31,7 +30,7 @@ export function QuoteForm() {
     handleSubmit,
     formState: { errors, isSubmitting },
     reset,
-  } = useForm<FormData>({ resolver: zodResolver(schema), defaultValues: { branding: 'no' } });
+  } = useForm<FormData>({ resolver: zodResolver(schema) });
 
   const onSubmit = async (data: FormData) => {
     setError('');
@@ -106,20 +105,6 @@ export function QuoteForm() {
         <div>
           <label className="block text-sm font-medium text-primary-900 mb-1.5">Custom Dimensions</label>
           <input {...register('dimensions')} className="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="e.g. 120cm × 60cm × 5mm" />
-        </div>
-      </div>
-
-      <div>
-        <label className="block text-sm font-medium text-primary-900 mb-2">Custom Branding Required?</label>
-        <div className="flex gap-4">
-          <label className="flex items-center gap-2 cursor-pointer">
-            <input type="radio" value="yes" {...register('branding')} className="accent-primary-700" />
-            <span className="text-sm text-slate-600">Yes - laser imprint branding</span>
-          </label>
-          <label className="flex items-center gap-2 cursor-pointer">
-            <input type="radio" value="no" {...register('branding')} className="accent-primary-700" />
-            <span className="text-sm text-slate-600">No</span>
-          </label>
         </div>
       </div>
 

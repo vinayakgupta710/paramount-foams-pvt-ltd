@@ -3,7 +3,7 @@ import { Category } from '@/types';
 export const categories: Category[] = [
   {
     slug: 'insulation-thermal',
-    name: 'Insulation & Thermal',
+    name: 'Thermal & Sound Insulation',
     description: 'Advanced XLPE foam insulation solutions for thermal management, acoustic dampening, and fire-retardant applications.',
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
   },

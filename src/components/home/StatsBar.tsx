@@ -6,7 +6,6 @@ const stats = [
   { value: 15, suffix: '+', label: 'Years of Experience' },
   { value: 17, suffix: '+', label: 'Product Variants' },
   { value: 500, suffix: '+', label: 'Satisfied Clients' },
-  { value: 8, suffix: '+', label: 'Export Countries' },
 ];
 
 export function StatsBar() {
