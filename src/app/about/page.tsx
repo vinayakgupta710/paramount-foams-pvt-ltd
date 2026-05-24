@@ -12,10 +12,10 @@ export const metadata: Metadata = {
 };
 
 const values = [
-  { title: 'Quality First', description: 'Every batch is tested against IS 12544, ASTM D1621, BS 476, and other international standards.' },
-  { title: 'Customer Partnership', description: 'We work with wholesalers, OEM manufacturers, and institutional buyers as long-term partners, with consistent lead times and dedicated account support.' },
+  { title: 'Quality First', description: 'We build consistency into every grade of foam we make, so performance stays dependable from the first roll to the thousandth. What you specify is what you receive.' },
+  { title: 'Customer Partnership', description: 'We treat wholesalers, OEM manufacturers, and institutional buyers as long-term partners, with spec guidance, consistent lead times, and dedicated account support.' },
   { title: 'Innovation', description: 'From our Insulogy thermal insulation sub-brand to fire protection coatings, we invest continuously in R&D and formulation technology.' },
-  { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality: every order, every time. What we quote is what you receive.' },
+  { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent performance: every order, every time. What we quote is what you receive.' },
 ];
 
 const facilityPhotos = [
@@ -45,23 +45,13 @@ const facilityPhotos = [
   },
 ];
 
-const milestones = [
-  { year: '2000', event: 'Paramount Foam Pvt Ltd incorporated on 14th February 2000. Manufacturing operations commenced at Sonepat, Haryana, under Director Ajay Gupta (MSc and MEng in Polymer Science and Technology, University of Sheffield, UK), the first person to introduce and manufacture crosslinked polyethylene foam in India.' },
-  { year: '2008', event: 'Expanded the foam product range with a dedicated sports and fitness line, introducing yoga mats, gym mats, and play mats for institutional and wholesale buyers.' },
-  { year: '2012', event: 'Grew the sports range further with professional wrestling mats, kabaddi mats, and sports flooring systems for institutional buyers across India.' },
-  { year: '2018', event: 'Launched Insulogy by Paramount XPE/XLPE fire-retardant foam for automotive and construction markets.' },
-  { year: '2021', event: 'Introduced the Radiant Barrier Hybrid Reflective Insulation for PEB structures.' },
-  { year: '2023', event: 'Launched the Insulogy sub-brand, a dedicated range of advanced thermal and acoustic insulation products including Thermo Isolate, Acco Isolate Acoustic, NBR Elastomeric Foam, and XPE Pipe Insulation.' },
-  { year: '2024', event: 'Introduced the ADHINS product line: synthetic rubber adhesives, UV-protective coatings, intumescent fire paint, and food-grade duct sealant.' },
-];
-
 export default function AboutPage() {
   return (
     <>
       <PageHero
         eyebrow="Our Story"
         title="India's Original XPE Pioneer"
-        subtitle="Incorporated on 14th February 2000, Paramount Foam Pvt Ltd became one of the first homegrown manufacturers of Polyethylene Insulation for thermal and sound insulation, operating from Sonepat, Haryana."
+        subtitle="Incorporated on 14th February 2000, Paramount Foam Pvt Ltd became one of the first homegrown manufacturers of polyethylene insulation for thermal and sound applications, engineering foam from our own plant in Sonepat, Haryana."
       />
 
       {/* Who we are */}
@@ -74,21 +64,21 @@ export default function AboutPage() {
             </h2>
             <p className="text-slate-500 text-lg leading-relaxed text-justify">
               Paramount Foam Pvt Ltd is one of the first homegrown manufacturers of
-              Polyethylene Insulation for both thermal and sound insulation. Founded in 2000 at our
-              state-of-the-art facility in Sonepat, Haryana, under the direction of Ajay Gupta
+              polyethylene insulation for thermal and sound applications. Founded in 2000 at our
+              plant in Sonepat, Haryana under the direction of Ajay Gupta
               (MSc and MEng in Polymer Science and Technology, University of Sheffield, UK), the
               first person to introduce and manufacture crosslinked polyethylene foam in India, we
-              produce Insulogy by Paramount XPE/XLPE: a cross-linked closed-cell polyethylene foam where millions
-              of independent, non-intercommunicating cells trap nitrogen gas, giving the material
+              produce Insulogy by Paramount XPE/XLPE: a cross-linked closed-cell polyethylene foam in
+              which millions of independent, sealed cells trap nitrogen gas, giving the material
               its outstanding thermal resistance, moisture barrier, and vibration-dampening
-              properties that remain stable for the lifetime of the installation. That same expertise
+              performance that stays stable for the full life of the installation. That same expertise
               now carries our Insulogy brand, short for Insulation and Technology, an advanced range
               of XPE/XLPE foam produced in both flame-retardant and open-cell grades for thermal and
               sound insulation. The result outperforms conventional materials including nitrile
-              rubber at significantly lower equivalent thickness, and is trusted across HVAC,
+              rubber at significantly lower equivalent thickness, and is specified across HVAC,
               automotive, PEB structures, defence, sports, and waterproofing. From sheets, rolls,
-              and pre-formed pipes to yoga mats, baby play mats, and sports flooring, every product
-              is engineered, tested, and certified before it leaves our facility.
+              and pre-formed pipes to camping mats, play mats, and sports flooring, every product
+              is engineered and made at our own plant in Sonepat.
             </p>
             </div>
           </ScrollReveal>
@@ -113,12 +103,11 @@ export default function AboutPage() {
                   Made in India. Made for India.
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Our factory at Sonepat, Haryana is entirely
-                  home-grown. We handle everything end-to-end: from compound formulation right
-                  through to finished product, with optional metalized foil, aluminium foil, UV
-                  barrier film, and adhesive-coated finishes. Shorter lead times, lower freight
-                  costs, and products engineered for Indian conditions including extreme heat, high
-                  humidity, and monsoon moisture.
+                  Our plant at Sonepat, Haryana is entirely home-grown, and we control the process
+                  end to end, from compound formulation right through to finished product, with
+                  optional metalized foil, aluminium foil, UV barrier film, and adhesive-coated
+                  finishes. The result is shorter lead times, lower freight cost, and foam engineered
+                  for Indian conditions, from extreme heat and high humidity to monsoon moisture.
                 </p>
               </div>
             </ScrollReveal>
@@ -133,12 +122,12 @@ export default function AboutPage() {
               <div>
                 <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Quality</p>
                 <h3 className="font-heading text-xl font-bold text-primary-900 mb-3">
-                  <span className="text-primary-600">Paramount</span> quality. Independently certified.
+                  <span className="text-primary-600">Paramount</span> quality, built in.
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Every product is tested by accredited independent laboratories against national and
-                  international standards. When a certificate appears on our product sheet, it has
-                  been earned.
+                  Quality is built into the formulation and the process, not bolted on at the end.
+                  We engineer every grade to perform dependably across the demanding conditions it is
+                  specified for, from HVAC and automotive to construction and sports.
                 </p>
               </div>
             </ScrollReveal>
@@ -156,10 +145,11 @@ export default function AboutPage() {
                   Better materials. Lighter footprint.
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Insulogy by Paramount XPE/XLPE is CFC/HCFC-free, RoHS compliant, and built to outlast conventional
-                  insulation materials. The closed-cell structure means insulation properties are
-                  retained for the life of the product, eliminating the thermal degradation that
-                  affects open-cell and fibre-based alternatives.
+                  Insulogy by Paramount XPE/XLPE is CFC and HCFC free, RoHS compliant, and engineered
+                  to outlast conventional insulation materials. Its closed-cell structure holds its
+                  insulating performance for the life of the product, avoiding the thermal degradation
+                  that affects open-cell and fibre-based alternatives, so systems keep running
+                  efficiently for longer.
                 </p>
               </div>
             </ScrollReveal>
@@ -247,33 +237,6 @@ export default function AboutPage() {
                 </div>
               </ScrollReveal>
             ))}
-          </div>
-        </Container>
-      </section>
-
-      {/* Timeline */}
-      <section className="bg-white py-16">
-        <Container size="prose">
-          <ScrollReveal>
-            <SectionHeading eyebrow="Our Journey" title="Company Milestones" align="left" />
-          </ScrollReveal>
-          <div className="mt-12 relative">
-            <div className="absolute left-6 top-0 bottom-0 w-px bg-primary-100" />
-            <div className="space-y-8">
-              {milestones.map((m, i) => (
-                <ScrollReveal key={m.year} delay={i * 0.08}>
-                  <div className="flex gap-6 items-start">
-                    <div className="w-12 h-12 rounded-full bg-primary-900 text-white flex items-center justify-center text-xs font-bold shrink-0 z-10">
-                      {m.year.slice(2)}
-                    </div>
-                    <div className="pt-2">
-                      <span className="text-accent font-bold text-sm">{m.year}</span>
-                      <p className="text-slate-600 mt-1">{m.event}</p>
-                    </div>
-                  </div>
-                </ScrollReveal>
-              ))}
-            </div>
           </div>
         </Container>
       </section>
