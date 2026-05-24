@@ -57,7 +57,7 @@ export default async function ProductDetailPage({ params }: Props) {
           <nav className="flex items-center gap-2 text-sm text-slate-500">
             <Link href="/" className="hover:text-primary-700">Home</Link>
             <span>/</span>
-            <Link href="/products" className="hover:text-primary-700">Products</Link>
+            <Link href="/products" className="hover:text-primary-700">Solutions</Link>
             <span>/</span>
             {cat && (
               <>
@@ -116,12 +116,14 @@ export default async function ProductDetailPage({ params }: Props) {
 
       {/* Specs */}
       <section className="bg-surface py-16">
-        <Container size="prose">
+        <Container size="content">
           <ScrollReveal>
             <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">
               Technical Specifications
             </h2>
-            <SpecTable specs={product.specs} />
+            <div className="max-w-3xl mx-auto">
+              <SpecTable specs={product.specs} />
+            </div>
             {product.parameterTable && (
               <div className="mt-8">
                 <ParameterTable table={product.parameterTable} />
@@ -198,7 +200,7 @@ export default async function ProductDetailPage({ params }: Props) {
       <div className="bg-white py-8">
         <Container size="content">
           <Link href="/products" className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm">
-            <ArrowLeft className="w-4 h-4" /> Back to all products
+            <ArrowLeft className="w-4 h-4" /> Back to all solutions
           </Link>
         </Container>
       </div>

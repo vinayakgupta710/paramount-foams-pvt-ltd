@@ -145,14 +145,14 @@ export default async function ApplicationDetailPage({ params }: Props) {
         </section>
       )}
 
-      {/* Recommended Products */}
+      {/* Recommended Solutions */}
       {linkedProducts.length > 0 && (
         <section className="bg-white py-16">
           <Container size="wide">
             <ScrollReveal>
               <SectionHeading
-                eyebrow="Recommended Products"
-                title="Products for This Application"
+                eyebrow="Recommended Solutions"
+                title="Solutions for This Application"
                 align="left"
               />
             </ScrollReveal>

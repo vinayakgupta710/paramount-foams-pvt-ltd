@@ -12,7 +12,7 @@ import { categories } from '@/data/categories';
 const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
-  { label: 'Products', href: '/products', hasDropdown: true },
+  { label: 'Solutions', href: '/products', hasDropdown: true },
   { label: 'Applications', href: '/applications' },
   { label: 'Quality & Testing', href: '/quality' },
   { label: 'Downloads', href: '/downloads' },
@@ -61,7 +61,7 @@ export function Navbar() {
                         href="/products"
                         className="block px-3 py-2 rounded-lg text-sm font-medium text-primary-900 hover:bg-primary-50 mb-1"
                       >
-                        All Products
+                        All Solutions
                       </Link>
                       <div className="border-t border-slate-100 mt-1 pt-1">
                         {categories.map((cat) => (
@@ -128,7 +128,7 @@ export function Navbar() {
                         onClick={() => setOpen(false)}
                         className="block py-2 text-sm text-primary-900 font-medium"
                       >
-                        All Products
+                        All Solutions
                       </Link>
                       {categories.map((cat) => (
                         <Link

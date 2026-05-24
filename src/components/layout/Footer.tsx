@@ -67,9 +67,9 @@ export function Footer() {
             </a>
           </div>
 
-          {/* Products */}
+          {/* Solutions */}
           <div>
-            <h3 className="font-heading font-semibold text-primary-900 mb-4">Product Categories</h3>
+            <h3 className="font-heading font-semibold text-primary-900 mb-4">Solution Categories</h3>
             <ul className="space-y-2">
               {categories.map((cat) => (
                 <li key={cat.slug}>

@@ -5,8 +5,8 @@ import { ProductsCatalogue } from '@/components/products/ProductsCatalogue';
 // import { ProductRecommender } from '@/components/products/ProductRecommender';
 
 export const metadata: Metadata = {
-  title: 'Products',
-  description: 'Browse our complete range of cross-linked PE foam products across construction, automotive, HVAC, packaging, and sports and leisure applications.',
+  title: 'Solutions',
+  description: 'Browse our complete range of cross-linked PE foam solutions across construction, automotive, HVAC, packaging, and sports and leisure applications.',
 };
 
 export default function ProductsPage() {

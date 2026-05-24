@@ -16,7 +16,7 @@ export default function NotFound() {
             <Home className="w-5 h-5" /> Go Home
           </Button>
           <Button href="/products" variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-primary-900">
-            <ArrowLeft className="w-5 h-5" /> Browse Products
+            <ArrowLeft className="w-5 h-5" /> Browse Solutions
           </Button>
         </div>
       </div>
