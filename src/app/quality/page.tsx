@@ -12,7 +12,7 @@ import { ShieldCheck, FlaskConical } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Quality & Testing',
-  description: 'Paramount Foams quality standards: IS 12544, ISO 844, ASTM D1621, UL 94, FMVSS 302. In-house and third-party testing for every product batch.',
+  description: 'Paramount Foams quality standards: IS 12544, ASTM D1621, UL 94, FMVSS 302. In-house and third-party testing for every product batch.',
 };
 
 export default function QualityPage() {

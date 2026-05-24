@@ -6,9 +6,9 @@ import { Container } from '@/components/layout/Container';
 const reasons = [
   {
     icon: Shield,
-    title: 'ISO 9001 Certified',
+    title: 'Independently Tested',
     description:
-      'Paramount Foam Pvt Ltd is certified under ISO 9001 Quality Management System. Every product is built to national and international standards.',
+      'Every product batch is tested by accredited laboratories against national and international standards including IS 12544, ASTM, BS 476, and UL, with density and thickness verified in-house before dispatch.',
   },
   {
     icon: Paintbrush,

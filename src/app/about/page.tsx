@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const values = [
-  { title: 'Quality First', description: 'Every batch is tested against IS 12544, ISO 844, ASTM D1621, BS 476, and other international standards.' },
+  { title: 'Quality First', description: 'Every batch is tested against IS 12544, ASTM D1621, BS 476, and other international standards.' },
   { title: 'Customer Partnership', description: 'We work with wholesalers, OEM manufacturers, and institutional buyers as long-term partners, with consistent lead times and dedicated account support.' },
   { title: 'Innovation', description: 'From our Insulogy thermal insulation sub-brand to fire protection coatings, we invest continuously in R&D and formulation technology.' },
   { title: 'Integrity', description: 'Transparent pricing, honest lead times, and consistent quality: every order, every time. What we quote is what you receive.' },
@@ -46,7 +46,7 @@ const facilityPhotos = [
 ];
 
 const milestones = [
-  { year: '2000', event: 'Paramount Foam Pvt Ltd incorporated on 14th February 2000. Manufacturing operations commenced at Sonepat, Haryana, under Director Ajay Gupta. Became one of the first homegrown manufacturers of XPE Polyethylene Insulation, certified to ISO 9001:2007.' },
+  { year: '2000', event: 'Paramount Foam Pvt Ltd incorporated on 14th February 2000. Manufacturing operations commenced at Sonepat, Haryana, under Director Ajay Gupta (MSc and MEng in Polymer Science and Technology, University of Sheffield, UK), the first person to introduce and manufacture crosslinked polyethylene foam in India.' },
   { year: '2008', event: 'Expanded the foam product range with a dedicated sports and fitness line, introducing yoga mats, gym mats, and play mats for institutional and wholesale buyers.' },
   { year: '2012', event: 'Grew the sports range further with professional wrestling mats, kabaddi mats, and sports flooring systems for institutional buyers across India.' },
   { year: '2015', event: 'Invested in in-house laser-imprint branding technology, enabling custom OEM logos and patterns on any foam product.' },
@@ -76,11 +76,16 @@ export default function AboutPage() {
             <p className="text-slate-500 text-lg leading-relaxed text-justify">
               Paramount Foam Pvt Ltd is one of the first homegrown manufacturers of
               Polyethylene Insulation for both thermal and sound insulation. Founded in 2000 at our
-              state-of-the-art facility in Sonepat, Haryana, we produce Paramount FR-XPE: a
-              cross-linked closed-cell polyethylene foam where millions of independent, non-intercommunicating
-              cells trap nitrogen gas, giving the material its outstanding thermal resistance,
-              moisture barrier, and vibration-dampening properties that remain stable for the lifetime
-              of the installation. The result outperforms conventional materials including nitrile
+              state-of-the-art facility in Sonepat, Haryana, under the direction of Ajay Gupta
+              (MSc and MEng in Polymer Science and Technology, University of Sheffield, UK), the
+              first person to introduce and manufacture crosslinked polyethylene foam in India, we
+              produce Paramount FR-XPE: a cross-linked closed-cell polyethylene foam where millions
+              of independent, non-intercommunicating cells trap nitrogen gas, giving the material
+              its outstanding thermal resistance, moisture barrier, and vibration-dampening
+              properties that remain stable for the lifetime of the installation. That same expertise
+              now carries our Insulogy brand, short for Insulation and Technology, an advanced range
+              of XPE/XLPE foam produced in both flame-retardant and open-cell grades for thermal and
+              sound insulation. The result outperforms conventional materials including nitrile
               rubber at significantly lower equivalent thickness, and is trusted across HVAC,
               automotive, PEB structures, defence, sports, and waterproofing. From sheets, rolls,
               and pre-formed pipes to yoga mats, baby play mats, and sports flooring, every product

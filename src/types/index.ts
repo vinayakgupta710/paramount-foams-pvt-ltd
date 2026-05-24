@@ -47,6 +47,14 @@ export interface Category {
   image: string;
 }
 
+export interface ApplicationComparison {
+  title: string;
+  alternativeLabel: string;
+  alternativePoints: string[];
+  ourLabel: string;
+  ourPoints: string[];
+}
+
 export interface Application {
   id: string;
   name: string;
@@ -56,6 +64,7 @@ export interface Application {
   gallery?: string[];
   linkedProductSlugs: string[];
   useCases: string[];
+  comparison?: ApplicationComparison;
 }
 
 export interface QualityStandard {

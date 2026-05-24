@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CheckCircle, ArrowLeft } from 'lucide-react';
+import { CheckCircle, XCircle, ArrowLeft } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
 import { Container } from '@/components/layout/Container';
 import { ProductGrid } from '@/components/products/ProductGrid';
@@ -95,6 +95,55 @@ export default async function ApplicationDetailPage({ params }: Props) {
           </ScrollReveal>
         </Container>
       </section>
+
+      {/* Comparison */}
+      {app.comparison && (
+        <section className="bg-white py-16">
+          <Container size="content">
+            <ScrollReveal>
+              <SectionHeading
+                eyebrow="Why XLPE Foam"
+                title={app.comparison.title}
+                align="left"
+              />
+            </ScrollReveal>
+            <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Alternative */}
+              <ScrollReveal>
+                <div className="h-full rounded-2xl border border-slate-200 bg-surface p-6">
+                  <h3 className="font-heading font-semibold text-slate-500 text-lg mb-5">
+                    {app.comparison.alternativeLabel}
+                  </h3>
+                  <ul className="space-y-4">
+                    {app.comparison.alternativePoints.map((point) => (
+                      <li key={point} className="flex items-start gap-3">
+                        <XCircle className="w-5 h-5 text-slate-400 mt-0.5 shrink-0" />
+                        <span className="text-slate-500 text-sm">{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </ScrollReveal>
+              {/* Ours */}
+              <ScrollReveal delay={0.1}>
+                <div className="h-full rounded-2xl border-2 border-primary-200 bg-primary-50/40 p-6">
+                  <h3 className="font-heading font-semibold text-primary-900 text-lg mb-5">
+                    {app.comparison.ourLabel}
+                  </h3>
+                  <ul className="space-y-4">
+                    {app.comparison.ourPoints.map((point) => (
+                      <li key={point} className="flex items-start gap-3">
+                        <CheckCircle className="w-5 h-5 text-primary-600 mt-0.5 shrink-0" />
+                        <span className="text-slate-700 text-sm font-medium">{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </ScrollReveal>
+            </div>
+          </Container>
+        </section>
+      )}
 
       {/* Recommended Products */}
       {linkedProducts.length > 0 && (
