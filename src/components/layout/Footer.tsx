@@ -53,8 +53,8 @@ export function Footer() {
               />
             </Link>
             <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              Engineering Excellence in XLPE Foam. India&apos;s trusted manufacturer of cross-linked
-              polyethylene foam products for sports, agriculture, insulation, and construction.
+              Precision-engineered XLPE foam, made in India. We manufacture cross-linked
+              polyethylene foam solutions for insulation, HVAC, construction, automotive, and sport.
             </p>
             <a
               href="https://wa.me/919217002767"

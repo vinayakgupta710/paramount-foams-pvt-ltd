@@ -6,7 +6,7 @@ export function ContactInfo() {
       <div>
         <h2 className="font-heading text-xl font-bold text-primary-900 mb-6">Get in Touch</h2>
         <p className="text-slate-500 text-sm leading-relaxed mb-6">
-          We respond to all enquiries within 24 hours. For urgent orders, WhatsApp is the fastest way to reach us.
+          Tell us about your application and our team responds within 24 hours. For urgent orders, WhatsApp is the fastest way to reach us.
         </p>
       </div>
 

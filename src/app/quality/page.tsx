@@ -23,8 +23,8 @@ export default function QualityPage() {
     <>
       <PageHero
         eyebrow="Quality Assurance"
-        title="Tested to International Standards"
-        subtitle="Every Paramount Foams product batch is verified against rigorous in-house and third-party standards before leaving the factory."
+        title="Performance you can verify"
+        subtitle="Every Paramount Foams batch is checked in-house and validated by accredited laboratories against international standards before it leaves the factory."
       />
 
       {/* Process */}

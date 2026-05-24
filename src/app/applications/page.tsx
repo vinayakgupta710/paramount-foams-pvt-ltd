@@ -14,8 +14,8 @@ export default function ApplicationsPage() {
     <>
       <PageHero
         eyebrow="Use Cases"
-        title="Where Our Foam Works"
-        subtitle="From construction and HVAC systems to automotive interiors, foam tape, ESD packaging, and sports and leisure, cross-linked PE foam is engineered for demanding real-world applications."
+        title="Engineered for the way each sector works"
+        subtitle="Across construction and HVAC, automotive interiors, foam tape, ESD packaging, and sport, our cross-linked PE foam is engineered to perform under real-world demands."
       />
       <section className="bg-surface py-16">
         <Container size="wide">

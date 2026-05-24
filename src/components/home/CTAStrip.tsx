@@ -9,10 +9,10 @@ export function CTAStrip() {
       <Container size="prose" className="text-center">
         <ScrollReveal>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-white mb-4">
-            Got a requirement? We've got the foam for it.
+            Tell us your specification. We'll engineer the right foam solution.
           </h2>
           <p className="text-primary-200 text-lg mb-8">
-            Share your specs and we'll get back with a competitive quote within 24 hours.
+            Send us your requirements and our team responds with a competitive quote within 24 hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/contact" size="lg">

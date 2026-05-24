@@ -1,26 +1,26 @@
-import { Shield, Award, Truck } from 'lucide-react';
+import { Award, Leaf, Handshake } from 'lucide-react';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Container } from '@/components/layout/Container';
 
 const reasons = [
   {
-    icon: Shield,
-    title: 'Independently Tested',
-    description:
-      'Every product batch is tested by accredited laboratories against national and international standards including IS 12544, ASTM, BS 476, and UL, with density and thickness verified in-house before dispatch.',
-  },
-  {
-    icon: Truck,
-    title: 'Bulk B2B Supply',
-    description:
-      'Serving wholesalers, distributors, and institutional buyers with bulk order capability across sheets, rolls, pipes, and finished products. Competitive pricing with consistent lead times.',
-  },
-  {
     icon: Award,
-    title: 'Among India\'s First XPE Manufacturers',
+    title: 'Performance Through Innovation',
     description:
-      'Incorporated in 2000, Paramount was one of the first homegrown manufacturers of Polyethylene Insulation for both thermal and sound insulation, with over 25 years of specialised XPE foam expertise across HVAC, automotive, PEB, defence, sports, and waterproofing.',
+      'Over 25 years of XPE foam development goes into every grade we make, engineered for consistent density, low thermal conductivity, and dependable performance across demanding applications.',
+  },
+  {
+    icon: Leaf,
+    title: 'Sustainable & Efficient Solutions',
+    description:
+      'Our closed-cell foam cuts energy loss across HVAC, building, and industrial systems, stays CFC and HCFC free, and holds its insulating performance for the full life of the installation.',
+  },
+  {
+    icon: Handshake,
+    title: 'Partnership Built on Trust',
+    description:
+      'We supply wholesalers, distributors, and institutional buyers at scale, from sheets and rolls to pipes and finished products, with spec guidance, competitive pricing, and lead times you can plan around.',
   },
 ];
 
@@ -31,8 +31,8 @@ export function WhyUsSection() {
         <ScrollReveal>
           <SectionHeading
             eyebrow="Why Paramount"
-            title="Built on Quality, Trusted by Industry"
-            subtitle="What sets us apart as India's preferred XLPE foam manufacturer."
+            title="Three pillars behind every roll we ship"
+            subtitle="What manufacturers and distributors across India rely on when they specify Insulogy by Paramount."
           />
         </ScrollReveal>
 

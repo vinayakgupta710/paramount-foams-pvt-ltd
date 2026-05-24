@@ -26,13 +26,13 @@ export function FeaturedCategories() {
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
             <div>
               <p className="text-sm font-semibold uppercase tracking-widest text-accent mb-2">
-                Our Range
+                Solutions by Sector
               </p>
               <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 leading-tight">
-                Built for Every Industry
+                Engineered for every sector
               </h2>
               <p className="text-slate-500 mt-2 text-base max-w-lg">
-                Seven industries we power. One manufacturer you can count on.
+                From construction and HVAC to automotive, packaging, and sport, one foam platform tuned to the demands of each application.
               </p>
             </div>
             <div className="flex items-center gap-3 flex-shrink-0">

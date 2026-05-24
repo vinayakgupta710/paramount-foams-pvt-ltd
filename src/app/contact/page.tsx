@@ -16,8 +16,8 @@ export default function ContactPage() {
     <>
       <PageHero
         eyebrow="Contact Us"
-        title="Let's Start a Conversation"
-        subtitle="Send us an enquiry or request a quote. We respond within 24 hours."
+        title="Let's engineer the right solution together"
+        subtitle="Send us an enquiry or request a quote. Our team responds within 24 hours."
       />
 
       <section className="bg-surface py-16">

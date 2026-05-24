@@ -8,9 +8,9 @@ export const products: Product[] = [
     slug: 'xpe-foam',
     category: 'insulation-thermal',
     shortDescription:
-      'Closed-cell chemical crosslinked polyethylene foam (XPE) for thermal insulation, waterproofing, and sound insulation across HVAC, automotive, building and construction, and sports and leisure.',
+      'Closed-cell chemically cross-linked polyethylene foam (XPE) engineered for thermal insulation, waterproofing, and sound control across HVAC, automotive, building and construction, and sports and leisure.',
     description:
-      'Closed-cell chemical crosslinked polyethylene foam (XPE) is produced from low density polyethylene resin with a crosslinking agent and a foaming agent through continuous foaming at high temperature. XPE foam is chemically stable, difficult to decompose, odourless and flexible. It provides thermal insulation, waterproofing, and sound insulation along with shock absorption and thermal forming capability, and is used across HVAC and air conditioning, automotive, building and construction, and sports and leisure applications.',
+      'Our flagship XPE foam is produced from low-density polyethylene resin with a cross-linking agent and a foaming agent, foamed continuously at high temperature for a uniform closed-cell structure. The result is chemically stable, odourless, and flexible, and resists decomposition over a long service life. In a single material it delivers thermal insulation, waterproofing, and sound control, along with shock absorption and thermal-forming capability, which is why it is specified across HVAC and air conditioning, automotive, building and construction, and sports and leisure.',
     specs: [
       { label: 'Product Name', value: 'Cross-linked polyethylene foam' },
       { label: 'Material', value: 'LDPE (low density polyethylene)' },
@@ -69,9 +69,9 @@ export const products: Product[] = [
     slug: 'closed-cell-crosslinked-pe-foam',
     category: 'insulation-thermal',
     shortDescription:
-      'Closed-cell chemical crosslinked polyethylene foam (XPE/XLPE) for thermal insulation, waterproofing, and sound insulation across HVAC, automotive, construction, and PEB.',
+      'Closed-cell chemically cross-linked polyethylene foam (XPE/XLPE) engineered for thermal insulation, waterproofing, and sound control across HVAC, automotive, construction, and PEB.',
     description:
-      'Closed-Cell Chemical Crosslinked Polyethylene Foam (XPE/XLPE) is manufactured by extruding LDPE resin, a crosslinking agent and foaming agent through a continuous oven at high temperature. The foam is chemically stable, difficult to decompose, odourless and flexible. Crosslinking the ethylene molecules tri-dimensionally provides very good mechanical strength and thermal insulation properties, and it is also made in flame-retardant grade and open-cell structure for sound insulation. It has very high moisture resistance, so it retains its insulation properties in a humid environment for a very long period without any additional moisture barrier, and it also provides excellent sound insulation and is capable of dampening vibrations.',
+      'This closed-cell XPE/XLPE foam is made by extruding LDPE resin with a cross-linking agent and a foaming agent through a continuous high-temperature oven. The foam is chemically stable, odourless, flexible, and slow to decompose. Cross-linking the ethylene molecules in three dimensions gives it strong mechanical performance and excellent thermal insulation, and it is also produced in flame-retardant and open-cell grades for sound control. Its high moisture resistance means it holds its insulating performance in humid conditions for years without an added moisture barrier, while damping vibration along the way.',
     specs: [
       { label: 'Product Name', value: 'Cross-linked polyethylene foam' },
       { label: 'Material', value: 'LDPE / EVA / TPE' },
@@ -105,9 +105,9 @@ export const products: Product[] = [
     slug: 'insulated-foam-tube',
     category: 'insulation-thermal',
     shortDescription:
-      'Flexible closed-cell PE foam pipe insulation with corrugated IXPE outer skin for AC, HVAC, and industrial water lines.',
+      'Flexible closed-cell PE foam pipe insulation with a corrugated IXPE outer skin, engineered for AC, HVAC, and industrial water lines.',
     description:
-      'Our insulated foam tubing is a closed-cell cross-linked polyethylene insulation sleeve engineered for air conditioning systems, water piping, HVAC ductwork, and automotive AC lines. The construction pairs an EPE and IXPE foam core with a corrugated IXPE outer skin for abrasion resistance and easy handling. Class B1 fire rated, anti-UV, and heat resistant, with optional custom printing for system identification. Supplied in continuous lengths to suit any project from a single coil through to bulk reels.',
+      'Our insulated foam tubing is a closed-cell cross-linked polyethylene sleeve engineered for air-conditioning systems, water piping, HVAC ductwork, and automotive AC lines. It pairs an EPE and IXPE foam core with a corrugated IXPE outer skin for abrasion resistance and easy handling, and is Class B1 fire rated, anti-UV, and heat resistant, with optional custom printing for system identification. We supply it in continuous lengths to suit any project, from a single coil through to bulk reels.',
     specs: [
       { label: 'Material', value: 'PE Foam (EPE + IXPE) with IXPE Corrugated Hard Skin' },
       { label: 'Insulation Thickness', value: '8mm – 10mm' },
@@ -175,9 +175,9 @@ export const products: Product[] = [
     slug: 'ixpe-foam',
     category: 'insulation-thermal',
     shortDescription:
-      'Electron-beam cross-linked polyethylene foam with a finer cell structure and smoother surface than chemically cross-linked grades.',
+      'Electron-beam cross-linked polyethylene foam engineered for a finer cell structure and smoother surface than chemically cross-linked grades.',
     description:
-      'IXPE foam is produced by irradiating an LDPE sheet with an electron beam before foaming. The physical crosslink network gives a finer, more uniform cell structure, a smoother surface finish, and improved tensile and tear strength compared with chemically cross-linked XPE. It is waterproof and moisture-proof, dimensionally stable, easy to laminate, and accepts adhesives cleanly, which makes it the preferred grade for thin sheets, flooring underlayment, and any application that needs a clean, consistent surface for downstream converting.',
+      'IXPE foam is produced by irradiating an LDPE sheet with an electron beam before foaming. This physical cross-link network produces a finer, more uniform cell structure, a smoother surface, and higher tensile and tear strength than chemically cross-linked XPE. It is waterproof and moisture-proof, dimensionally stable, easy to laminate, and accepts adhesives cleanly, which makes it the preferred grade for thin sheets, flooring underlayment, and any job that needs a clean, consistent surface for downstream converting.',
     specs: [
       { label: 'Base polymer', value: 'LDPE, electron-beam cross-linked' },
       { label: 'Cell structure', value: 'Fine closed cell' },
@@ -212,7 +212,7 @@ export const products: Product[] = [
     shortDescription:
       'IXPE film as thin as 0.15 mm, engineered for adhesive tapes, consumer electronics, and medical converting.',
     description:
-      'Ultra Thin IXPE is the same electron-beam cross-linked polyethylene chemistry as our standard IXPE, processed down to film gauges as thin as 0.15 mm. At these thicknesses the foam behaves as a soft, conformable membrane that is waterproof, moisture-proof, and shock absorbing while remaining die-cuttable into precise shapes. It is aging and chemical-corrosion resistant, takes adhesives cleanly, and is widely used as the carrier layer inside foam tapes and as a thin gasket between display, battery, and PCB assemblies.',
+      'Ultra Thin IXPE uses the same electron-beam cross-linked polyethylene chemistry as our standard IXPE, processed down to film gauges as thin as 0.15 mm. At these thicknesses the foam behaves as a soft, conformable membrane that stays waterproof, moisture-proof, and shock absorbing while die-cutting cleanly into precise shapes. It resists ageing and chemical corrosion, takes adhesives cleanly, and is widely used as the carrier layer inside foam tapes and as a thin gasket between display, battery, and PCB assemblies.',
     specs: [
       { label: 'Base polymer', value: 'LDPE, electron-beam cross-linked' },
       { label: 'Cell structure', value: 'Fine closed cell' },
@@ -271,9 +271,9 @@ export const products: Product[] = [
     slug: 'thermal-duct-insulation-foam',
     category: 'insulation-thermal',
     shortDescription:
-      'Foil-faced XPE or IXPE foam for building thermal insulation and HVAC duct wrapping, with self-adhesive variants for sheet metal ductwork.',
+      'Foil-faced XPE or IXPE foam engineered for building thermal insulation and HVAC duct wrapping, with self-adhesive variants for sheet-metal ductwork.',
     description:
-      'Our combined thermal and duct insulation foam pairs a closed-cell XPE or IXPE core with a reflective aluminium foil facing on one or both sides, available with a pressure-sensitive adhesive backing for direct application onto sheet metal HVAC ducts. The core blocks conductive and convective heat transfer while the foil reflects up to 97 percent of radiant heat, giving a thin, flexible insulation layer that also serves as a vapour barrier, controls surface condensation, and dampens duct-borne noise. The same construction works for over-deck and under-deck roof insulation, wall and partition insulation in industrial sheds and warehouses, pre-engineered building envelopes, and chilled or hot water pipe cladding. Class A and Class B fire ratings are available, the material is dust-free, fibre-free, and odourless, and self-adhesive variants cut single-step installation time on duct runs.',
+      'Our combined thermal and duct insulation foam is built around a closed-cell XPE or IXPE core with a reflective aluminium foil facing on one or both sides, available with a pressure-sensitive adhesive backing for direct application onto sheet-metal HVAC ducts. The core blocks conductive and convective heat transfer while the foil reflects up to 95 percent of radiant heat, giving a thin, flexible insulation layer that also serves as a vapour barrier, controls surface condensation, and dampens duct-borne noise. The same construction works for over-deck and under-deck roof insulation, wall and partition insulation in industrial sheds and warehouses, pre-engineered building envelopes, and chilled or hot water pipe cladding. Class A and Class B fire ratings are available, the material is dust-free, fibre-free, and odourless, and self-adhesive variants cut single-step installation time on duct runs.',
     specs: [
       { label: 'Construction', value: 'XPE or IXPE core with aluminium foil facing; optional PSA backing for ducts' },
       { label: 'Radiant reflectance', value: 'Up to 95 percent' },
@@ -315,7 +315,7 @@ export const products: Product[] = [
     slug: 'pipe-insulation-foam',
     category: 'insulation-thermal',
     shortDescription:
-      'Pre-formed XLPE foam tubes for refrigeration, air-conditioning, and hot and cold water piping.',
+      'Pre-formed XLPE foam tubes engineered for refrigeration, air-conditioning, and hot and cold water piping.',
     description:
       'Pipe insulation foam is a pre-formed cross-linked polyethylene tube sized to fit standard refrigerant, water, and air-conditioning lines. The closed-cell wall is waterproof and acts as its own vapour barrier, so chilled lines stay dry on the outside and hot lines stay hot down the run, with low thermal conductivity holding losses to a minimum. Tubes are light, soft, dust-free, easy to cut and install, and odourless. They are available with a longitudinal slit for retrofit and can be supplied with an aluminium foil jacket where radiant heat or UV exposure is a concern.',
     specs: [

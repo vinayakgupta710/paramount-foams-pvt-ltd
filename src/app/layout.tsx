@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     template: '%s | Paramount Foams Pvt Ltd',
   },
   description:
-    "India's trusted manufacturer of cross-linked polyethylene (XLPE) foam products, engineered for sports, agriculture, insulation, and construction.",
-  keywords: ['XLPE foam', 'cross-linked polyethylene', 'foam manufacturer India', 'yoga mat', 'insulation foam', 'cow mat'],
+    "Precision-engineered cross-linked polyethylene (XLPE) foam, made in India for thermal and acoustic insulation across HVAC, construction, automotive, packaging, and sport.",
+  keywords: ['XLPE foam', 'XPE foam', 'cross-linked polyethylene', 'foam manufacturer India', 'thermal insulation foam', 'HVAC insulation', 'IXPE foam'],
   openGraph: {
     siteName: 'Paramount Foams Pvt Ltd',
     locale: 'en_IN',

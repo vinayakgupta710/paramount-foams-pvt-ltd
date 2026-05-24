@@ -9,7 +9,7 @@ import { CTAStrip } from '@/components/home/CTAStrip';
 export const metadata: Metadata = {
   title: 'Paramount Foams Pvt Ltd - Engineering Excellence in XLPE Foam',
   description:
-    "One of India's first homegrown XPE insulation manufacturers, incorporated in 2000. 9 official product lines across sports, agriculture, insulation, construction, and more. Bulk B2B supply.",
+    "One of India's first homegrown XPE insulation manufacturers, incorporated in 2000. Precision-engineered cross-linked PE foam for HVAC, construction, automotive, packaging, and sport, with bulk B2B supply.",
 };
 
 export default function HomePage() {

@@ -14,8 +14,8 @@ export default function ProductsPage() {
     <>
       <PageHero
         eyebrow="Our Catalogue"
-        title="Our Products"
-        subtitle="Browse by category or filter to find the right foam solution for your application."
+        title="Foam solutions, engineered to spec"
+        subtitle="Browse by category or filter to match a precision-engineered foam to the demands of your application."
       />
       <section className="bg-surface py-16">
         <Container size="wide" className="space-y-10">
