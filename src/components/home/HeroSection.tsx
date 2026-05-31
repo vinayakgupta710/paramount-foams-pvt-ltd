@@ -30,7 +30,7 @@ export function HeroSection() {
 
         <p className="text-primary-200 text-l md:text-xl leading-relaxed max-w-3xl mx-auto mb-10">
           Insulogy by Paramount XPE/XLPE is a closed-cell cross-linked polyethylene foam engineered for
-          thermal and acoustic insulation, used in HVAC, construction, automotive, defence and sports systems industry.
+          thermal and acoustic insulation, used in HVAC, construction, automotive, defence and sports industry.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
