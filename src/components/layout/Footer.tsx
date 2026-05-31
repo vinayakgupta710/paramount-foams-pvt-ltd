@@ -54,7 +54,7 @@ export function Footer() {
             </Link>
             <p className="text-slate-600 text-sm leading-relaxed mb-6">
               Precision-engineered XLPE foam, made in India. We manufacture cross-linked
-              polyethylene foam solutions for insulation, HVAC, construction, automotive, and sport.
+              polyethylene foam solutions for thermal and acoustic insulation for HVAC, construction, automotive, defence etc.
             </p>
             <a
               href="https://wa.me/919217002767"
