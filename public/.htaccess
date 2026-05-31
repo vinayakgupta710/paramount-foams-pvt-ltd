@@ -2,5 +2,13 @@
 # Pages are emitted as `route/index.html` (trailingSlash: true), which Apache
 # serves natively, so no rewrite rules are needed for clean URLs.
 
+# Canonical host: redirect www -> non-www over https so search engines see a
+# single site (avoids duplicate content). foamparamount.com is the primary.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.foamparamount\.com [NC]
+  RewriteRule ^(.*)$ https://foamparamount.com/$1 [R=301,L]
+</IfModule>
+
 # Serve the exported 404 page for missing paths.
 ErrorDocument 404 /404.html
