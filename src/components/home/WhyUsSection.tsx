@@ -30,8 +30,8 @@ export function WhyUsSection() {
       <Container size="content">
         <ScrollReveal>
           <SectionHeading
-            eyebrow="Why Paramount"
-            title="Three pillars behind every roll we ship"
+            eyebrow="Why Insulogy by Paramount"
+            title="Three pillars behind every material we ship"
             subtitle="What manufacturers and distributors across India rely on when they specify Insulogy by Paramount."
           />
         </ScrollReveal>
