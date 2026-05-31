@@ -54,7 +54,7 @@ export function Footer() {
             </Link>
             <p className="text-slate-600 text-sm leading-relaxed mb-6">
               Precision-engineered XLPE foam, made in India. We manufacture cross-linked
-              polyethylene foam solutions for insulation, HVAC, construction, automotive, and sport.
+              polyethylene foam solutions for thermal and acoustic insulation for HVAC, construction, automotive, defence etc.
             </p>
             <a
               href="https://wa.me/919217002767"
@@ -74,7 +74,7 @@ export function Footer() {
               {categories.map((cat) => (
                 <li key={cat.slug}>
                   <Link
-                    href={`/products/${cat.slug}`}
+                    href={`/solutions/${cat.slug}`}
                     className="text-slate-600 hover:text-accent text-sm transition-colors"
                   >
                     {cat.name}
@@ -138,7 +138,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-slate-200 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-slate-500 text-sm">
+          <p className="text-slate-500 text-sm md:flex-1">
             © {new Date().getFullYear()} Paramount Foams Pvt Ltd. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
@@ -155,9 +155,15 @@ export function Footer() {
               </a>
             ))}
           </div>
-          <p className="text-slate-400 text-xs">
-            Made in India
-          </p>
+          <div className="md:flex-1 md:flex md:justify-end">
+            <Image
+              src="/makeinindia.png"
+              alt="make in india"
+              width={943}
+              height={439}
+              className="h-8 w-auto"
+            />
+          </div>
         </div>
       </Container>
     </footer>

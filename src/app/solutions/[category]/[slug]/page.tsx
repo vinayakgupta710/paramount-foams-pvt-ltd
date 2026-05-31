@@ -57,11 +57,11 @@ export default async function ProductDetailPage({ params }: Props) {
           <nav className="flex items-center gap-2 text-sm text-slate-500">
             <Link href="/" className="hover:text-primary-700">Home</Link>
             <span>/</span>
-            <Link href="/products" className="hover:text-primary-700">Solutions</Link>
+            <Link href="/solutions" className="hover:text-primary-700">Solutions</Link>
             <span>/</span>
             {cat && (
               <>
-                <Link href={`/products/${cat.slug}`} className="hover:text-primary-700">{cat.name}</Link>
+                <Link href={`/solutions/${cat.slug}`} className="hover:text-primary-700">{cat.name}</Link>
                 <span>/</span>
               </>
             )}
@@ -168,7 +168,7 @@ export default async function ProductDetailPage({ params }: Props) {
                   More in {cat?.name}
                 </h2>
                 <Link
-                  href={`/products/${category}`}
+                  href={`/solutions/${category}`}
                   className="text-primary-600 text-sm font-semibold hover:text-primary-800 flex items-center gap-1"
                 >
                   View all <ArrowRight className="w-4 h-4" />
@@ -178,7 +178,7 @@ export default async function ProductDetailPage({ params }: Props) {
                 {relatedProducts.map((p) => (
                   <Link
                     key={p.id}
-                    href={`/products/${p.category}/${p.slug}`}
+                    href={`/solutions/${p.category}/${p.slug}`}
                     className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
                   >
                     <div className="relative h-40 overflow-hidden bg-slate-100">
@@ -199,7 +199,7 @@ export default async function ProductDetailPage({ params }: Props) {
       {/* Back link */}
       <div className="bg-white py-8">
         <Container size="content">
-          <Link href="/products" className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm">
+          <Link href="/solutions" className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm">
             <ArrowLeft className="w-4 h-4" /> Back to all solutions
           </Link>
         </Container>

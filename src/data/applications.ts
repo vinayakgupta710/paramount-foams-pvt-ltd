@@ -25,7 +25,7 @@ export const applications: Application[] = [
       '/applications/construction/foam-underlayment.jpg',
       '/applications/construction/pe-underlayment.jpg',
     ],
-    linkedProductSlugs: ['insulated-foam-tube', 'xpe-foam', 'ixpe-foam', 'thermal-duct-insulation-foam'],
+    linkedProductSlugs: ['ixpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'thermal-duct-insulation-foam'],
     useCases: [
       'Roof and air reflective insulation',
       'Building wall insulation',
@@ -88,7 +88,7 @@ export const applications: Application[] = [
       '/applications/automotive/automotive-3-1.jpg',
       '/applications/automotive/automotive-4.jpg',
     ],
-    linkedProductSlugs: ['insulated-foam-tube', 'xpe-foam', 'ixpe-foam', 'open-cell-foam'],
+    linkedProductSlugs: ['ixpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'open-cell-foam'],
     useCases: [
       'Interior door and trim panels',
       'Air ducts and HVAC routing',
@@ -111,7 +111,7 @@ export const applications: Application[] = [
       '/applications/hvac/central-air-conditioning-pipe-cladding.jpg',
       '/applications/hvac/Hot-and-cold-water-pipe-cladding.jpg',
     ],
-    linkedProductSlugs: ['insulated-foam-tube', 'xpe-foam', 'ixpe-foam', 'thermal-duct-insulation-foam', 'pipe-insulation-foam', 'open-cell-foam'],
+    linkedProductSlugs: ['ixpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'thermal-duct-insulation-foam', 'pipe-insulation-foam', 'open-cell-foam'],
     useCases: [
       'AC pipe insulation for small and large-diameter copper lines',
       'Air conditioning panel insulation',

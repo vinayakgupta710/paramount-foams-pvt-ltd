@@ -24,18 +24,17 @@ export function HeroSection() {
           <span className="text-white/90 text-sm font-medium">Made in India</span>
         </div>
 
-        <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6">
+        <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
           Engineered foam, <span className="text-accent">built to perform.</span>
         </h1>
 
-        <p className="text-primary-200 text-xl md:text-2xl leading-relaxed max-w-3xl mx-auto mb-10">
+        <p className="text-primary-200 text-l md:text-xl leading-relaxed max-w-3xl mx-auto mb-10">
           Insulogy by Paramount XPE/XLPE is a closed-cell cross-linked polyethylene foam engineered for
-          thermal and acoustic performance, helping HVAC, construction, automotive, and sports systems run
-          cooler, quieter, and more efficiently.
+          thermal and acoustic insulation, used in HVAC, construction, automotive, defence and sports industry.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Button href="/products" size="lg" variant="primary">
+          <Button href="/solutions" size="lg" variant="primary">
             Explore Solutions
             <ArrowRight className="w-5 h-5" />
           </Button>

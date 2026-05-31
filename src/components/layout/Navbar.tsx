@@ -12,7 +12,7 @@ import { categories } from '@/data/categories';
 const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
-  { label: 'Solutions', href: '/products', hasDropdown: true },
+  { label: 'Solutions', href: '/solutions', hasDropdown: true },
   { label: 'Applications', href: '/applications' },
   { label: 'Quality & Testing', href: '/quality' },
   { label: 'Downloads', href: '/downloads' },
@@ -58,7 +58,7 @@ export function Navbar() {
                   <div className="absolute top-full left-0 mt-1 w-64 bg-white rounded-xl shadow-xl border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                     <div className="p-2">
                       <Link
-                        href="/products"
+                        href="/solutions"
                         className="block px-3 py-2 rounded-lg text-sm font-medium text-primary-900 hover:bg-primary-50 mb-1"
                       >
                         All Solutions
@@ -67,7 +67,7 @@ export function Navbar() {
                         {categories.map((cat) => (
                           <Link
                             key={cat.slug}
-                            href={`/products/${cat.slug}`}
+                            href={`/solutions/${cat.slug}`}
                             className="block px-3 py-2 rounded-lg text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-900"
                           >
                             {cat.name}
@@ -124,7 +124,7 @@ export function Navbar() {
                   {productsOpen && (
                     <div className="bg-slate-50 px-4 py-2">
                       <Link
-                        href="/products"
+                        href="/solutions"
                         onClick={() => setOpen(false)}
                         className="block py-2 text-sm text-primary-900 font-medium"
                       >
@@ -133,7 +133,7 @@ export function Navbar() {
                       {categories.map((cat) => (
                         <Link
                           key={cat.slug}
-                          href={`/products/${cat.slug}`}
+                          href={`/solutions/${cat.slug}`}
                           onClick={() => setOpen(false)}
                           className="block py-2 text-sm text-slate-600"
                         >

@@ -45,7 +45,7 @@ export default async function CategoryPage({ params }: Props) {
       <section className="bg-surface py-16">
         <Container size="wide">
           <Link
-            href="/products"
+            href="/solutions"
             className="inline-flex items-center gap-2 text-slate-500 hover:text-primary-900 text-sm font-medium mb-10 transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-0.5" />
