@@ -64,42 +64,6 @@ export const products: Product[] = [
     ],
   },
   {
-    id: 'p208',
-    name: 'Closed-Cell Chemical Crosslinked Polyethylene Foam',
-    slug: 'closed-cell-crosslinked-pe-foam',
-    category: 'insulation-thermal',
-    shortDescription:
-      'Closed-cell chemically cross-linked polyethylene foam (XPE/XLPE) engineered for thermal insulation, waterproofing, and sound control across HVAC, automotive, construction, and PEB.',
-    description:
-      'This closed-cell XPE/XLPE foam is made by extruding LDPE resin with a cross-linking agent and a foaming agent through a continuous high-temperature oven. The foam is chemically stable, odourless, flexible, and slow to decompose. Cross-linking the ethylene molecules in three dimensions gives it strong mechanical performance and excellent thermal insulation, and it is also produced in flame-retardant and open-cell grades for sound control. Its high moisture resistance means it holds its insulating performance in humid conditions for years without an added moisture barrier, while damping vibration along the way.',
-    specs: [
-      { label: 'Product Name', value: 'Cross-linked polyethylene foam' },
-      { label: 'Material', value: 'LDPE / EVA / TPE' },
-      { label: 'Density Range', value: '25 to 120 kg/m³' },
-      { label: 'Expansion Ratio', value: '8 to 35' },
-      { label: 'Thickness', value: '2 to 12 mm (single layer) to 100 mm (multilayer)' },
-      { label: 'Width', value: '1600 mm maximum' },
-      { label: 'Colour', value: 'Black, white, grey or customised' },
-      { label: 'Shore Hardness', value: '13 to 70° A' },
-      { label: 'Thermal conductivity', value: '0.034 W/m·K' },
-      { label: 'Working temperature', value: '-40 °C to +120 °C' },
-      { label: 'Function', value: 'Thermal insulation, waterproof and sound insulation' },
-      { label: 'Application', value: 'HVAC & air conditioner, automotive, building and construction, sports & leisure, PEB, shoes, mats, defence etc.' },
-    ],
-    features: [
-      'Crosslinked closed-cell structure with very good mechanical strength and thermal insulation properties',
-      'Also made in flame-retardant grade and open-cell structure for sound insulation',
-      'Very high moisture resistance, retains insulation properties in a humid environment without any additional moisture barrier',
-      'Provides excellent sound insulation and is capable of dampening vibrations',
-      'Chemically stable, difficult to decompose, odourless and flexible',
-    ],
-    applicationSlugs: ['insulation', 'construction', 'peb', 'automotive', 'sports', 'foam-tape', 'packaging-oem'],
-    image: '/foams/cross-linked/cross-linked-polyethylene-xlpe-foam.jpg',
-    gallery: [
-      '/foams/cross-linked/cross-linked-polyethylene-foam-xlpe.jpg.webp',
-    ],
-  },
-  {
     id: 'p102',
     name: 'Insulated Foam Tube',
     slug: 'insulated-foam-tube',
