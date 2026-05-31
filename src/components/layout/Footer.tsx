@@ -74,7 +74,7 @@ export function Footer() {
               {categories.map((cat) => (
                 <li key={cat.slug}>
                   <Link
-                    href={`/products/${cat.slug}`}
+                    href={`/solutions/${cat.slug}`}
                     className="text-slate-600 hover:text-accent text-sm transition-colors"
                   >
                     {cat.name}
