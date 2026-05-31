@@ -51,7 +51,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="Our Story"
         title="India's Original XPE Pioneer"
-        subtitle="Incorporated on 14th February 2000, Paramount Foam Pvt Ltd became one of the first homegrown manufacturers of polyethylene insulation for thermal and sound applications, engineering foam from our own plant in Sonepat, Haryana."
+        subtitle="Paramount Foam Pvt Ltd became one of the first homegrown manufacturers of polyethylene insulation for thermal and acoustic insulation, engineering foam from our own plant in Sonepat, Haryana."
       />
 
       {/* Who we are */}
@@ -63,21 +63,21 @@ export default function AboutPage() {
               Pioneers of XPE foam in India.
             </h2>
             <p className="text-slate-500 text-lg leading-relaxed text-justify">
-              Paramount Foam Pvt Ltd is one of the first homegrown manufacturers of
-              polyethylene insulation for thermal and sound applications. Founded in 2000 at our
-              plant in Sonepat, Haryana under the direction of Ajay Gupta
-              (MSc and MEng in Polymer Science and Technology, University of Sheffield, UK), the
-              first person to introduce and manufacture crosslinked polyethylene foam in India, we
-              produce Insulogy by Paramount XPE/XLPE: a cross-linked closed-cell polyethylene foam in
-              which millions of independent, sealed cells trap nitrogen gas, giving the material
-              its outstanding thermal resistance, moisture barrier, and vibration-dampening
-              performance that stays stable for the full life of the installation. That same expertise
-              now carries our Insulogy brand, short for Insulation and Technology, an advanced range
-              of XPE/XLPE foam produced in both flame-retardant and open-cell grades for thermal and
-              sound insulation. The result outperforms conventional materials including nitrile
-              rubber at significantly lower equivalent thickness, and is specified across HVAC,
-              automotive, PEB structures, defence, sports, and waterproofing. From sheets, rolls,
-              and pre-formed pipes to camping mats, play mats, and sports flooring, every product
+              Mr. Ajay Gupta (MSC. MEngg. in Polymer science & Technology from University of Sheffield, UK), is the 
+              first person to introduce and manufacture Crosslinked Polyethylene Foams in India. Paramount Foams Pvt. Ltd. 
+              has now started Insulogy Brand XPE/XLPE foam for Thermal & Sound Insulation.
+              
+              Insulogy (Insulation + Technology) by Paramount is Crosslinked Closed cell Polyethylene foam produced by 
+              crosslinking the Ethylene molecules TRI-Dimensionally thus providing very good mechanical strength and 
+              thermal Insulation properties. It is also made in Flame Retardant Grade and open cell structure for sound 
+              Insulation.
+              
+              Insulogy XPE/XLPE by Paramount has very high moisture resistance so it retains its Insulation properties 
+              in humid environment for a very long period without any additional moisture barrier. Insulogy XPE/XLPE 
+              by Paramount also provides excellent sound Insulation and capable of dampening vibrations.    
+
+              It is specified across HVAC, automotive, PEB structures, defence, sports, and waterproofing. 
+              From sheets, rolls, and pre-formed pipes to camping mats, play mats, and sports flooring, every product
               is engineered and made at our own plant in Sonepat.
             </p>
             </div>
