@@ -14,7 +14,7 @@ const reasons = [
     icon: Leaf,
     title: 'Sustainable & Efficient Solutions',
     description:
-      'Our closed-cell foam cuts energy loss across HVAC, building, and industrial systems, stays CFC and HCFC free, and holds its insulating performance for the full life of the installation.',
+      'Insulogy by Paramount is manufactured with sustainable production process by recycling 100% of the waste generated during production and is HCFC and CFC free. Our closed-cell foam cuts energy losses across HVAC, building and industrial systems.',
   },
   {
     icon: Handshake,
