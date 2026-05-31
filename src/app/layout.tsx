@@ -19,6 +19,9 @@ const sora = Sora({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  verification: {
+    google: 'QzPmQ7RY-aSTV__QajotQJVn5inpsENuXfobfWY39U8',
+  },
   title: {
     default: 'Paramount Foams Pvt Ltd - Engineering Excellence in XLPE Foam',
     template: '%s | Paramount Foams Pvt Ltd',

@@ -6,7 +6,7 @@
 export const WHATSAPP_NUMBER = '919217002767';
 
 /** Inbox that contact and quote enquiries are addressed to. */
-export const CONTACT_EMAIL = 'sales@foamparamount.com';
+export const CONTACT_EMAIL = 'cmoasaf@foamparamount.com';
 
 /** Human-readable phone number for display. */
 export const PHONE_DISPLAY = '+91 92170 02767';
