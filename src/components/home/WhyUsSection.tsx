@@ -20,7 +20,7 @@ const reasons = [
     icon: Handshake,
     title: 'Partnership Built on Trust',
     description:
-      'We supply wholesalers, distributors, and institutional buyers at scale, from sheets and rolls to pipes and finished products, with spec guidance, competitive pricing, and lead times you can plan around.',
+      'We supply to wholesalers, distributors, and institutional buyers in form of sheets, rolls, pipes and finished products. We manufacture with specifications given by our customers at competitive prices and lower lead times.',
   },
 ];
 
