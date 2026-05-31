@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 import { categories } from '@/data/categories';
 import { Container } from '@/components/layout/Container';
+import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF, EMAIL_HREF } from '@/lib/contact';
 
 const socialLinks = [
   {
@@ -57,7 +58,7 @@ export function Footer() {
               polyethylene foam solutions for thermal and acoustic insulation for HVAC, construction, automotive, defence etc.
             </p>
             <a
-              href="https://wa.me/919217002767"
+              href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
@@ -123,14 +124,14 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent shrink-0" />
-                <a href="tel:+919217002767" className="text-slate-600 hover:text-accent text-sm transition-colors">
-                  +91 92170 02767
+                <a href={TEL_HREF} className="text-slate-600 hover:text-accent text-sm transition-colors">
+                  {PHONE_DISPLAY}
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-accent shrink-0" />
-                <a href="mailto:sales@foamparamount.com" className="text-slate-600 hover:text-accent text-sm transition-colors">
-                  sales@foamparamount.com
+                <a href={EMAIL_HREF} className="text-slate-600 hover:text-accent text-sm transition-colors">
+                  {CONTACT_EMAIL}
                 </a>
               </li>
             </ul>

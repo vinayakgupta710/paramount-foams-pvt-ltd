@@ -2,6 +2,7 @@ import { Button } from '@/components/ui/Button';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Container } from '@/components/layout/Container';
 import { ArrowRight, MessageCircle } from 'lucide-react';
+import { WHATSAPP_URL } from '@/lib/contact';
 
 export function CTAStrip() {
   return (
@@ -20,7 +21,7 @@ export function CTAStrip() {
               <ArrowRight className="w-5 h-5" />
             </Button>
             <a
-              href="https://wa.me/919217002767"
+              href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors"

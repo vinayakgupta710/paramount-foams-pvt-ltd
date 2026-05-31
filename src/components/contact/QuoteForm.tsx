@@ -5,8 +5,9 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useState } from 'react';
 import { Button } from '@/components/ui/Button';
-import { Send, CheckCircle } from 'lucide-react';
+import { Send, MessageCircle, Mail } from 'lucide-react';
 import { products } from '@/data/products';
+import { whatsappLink, mailtoLink } from '@/lib/contact';
 
 const schema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters'),
@@ -22,39 +23,58 @@ const schema = z.object({
 type FormData = z.infer<typeof schema>;
 
 export function QuoteForm() {
-  const [submitted, setSubmitted] = useState(false);
-  const [error, setError] = useState('');
+  // Once set, the form has been handed off to WhatsApp/email and we show the
+  // confirmation screen with the ready-to-send links.
+  const [links, setLinks] = useState<{ wa: string; mail: string } | null>(null);
 
   const {
     register,
     handleSubmit,
-    formState: { errors, isSubmitting },
+    formState: { errors },
     reset,
   } = useForm<FormData>({ resolver: zodResolver(schema) });
 
-  const onSubmit = async (data: FormData) => {
-    setError('');
-    try {
-      const res = await fetch('/api/quote', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
-      });
-      if (!res.ok) throw new Error();
-      setSubmitted(true);
-      reset();
-    } catch {
-      setError('Something went wrong. Please try again or contact us directly.');
-    }
+  const onSubmit = (data: FormData) => {
+    const productName = products.find((p) => p.slug === data.product)?.name ?? data.product;
+    const subject = `Quote Request from ${data.name} - ${productName}`;
+    const body = [
+      `Quote request from ${data.name}${data.company ? ` (${data.company})` : ''}`,
+      `Email: ${data.email}`,
+      data.phone ? `Phone: ${data.phone}` : null,
+      '',
+      `Product: ${productName}`,
+      `Quantity: ${data.quantity}`,
+      data.dimensions ? `Dimensions: ${data.dimensions}` : null,
+      data.notes ? `Notes: ${data.notes}` : null,
+    ]
+      .filter((line) => line !== null)
+      .join('\n');
+
+    const wa = whatsappLink(body);
+    setLinks({ wa, mail: mailtoLink(subject, body) });
+    // Primary path: hand off to WhatsApp (new tab) with the request pre-filled.
+    // The current tab keeps the confirmation screen with the email fallback.
+    window.open(wa, '_blank', 'noopener');
+    reset();
   };
 
-  if (submitted) {
+  if (links) {
     return (
-      <div className="flex flex-col items-center justify-center text-center py-12 gap-4">
-        <CheckCircle className="w-12 h-12 text-green-500" />
-        <h3 className="font-heading font-bold text-xl text-primary-900">Quote Request Sent!</h3>
-        <p className="text-slate-500">We will prepare your quote and respond within 24 hours.</p>
-        <Button variant="outline" onClick={() => setSubmitted(false)}>Submit Another</Button>
+      <div className="flex flex-col items-center justify-center text-center py-12 gap-5">
+        <MessageCircle className="w-12 h-12 text-green-500" />
+        <h3 className="font-heading font-bold text-xl text-primary-900">Almost there!</h3>
+        <p className="text-slate-500 max-w-sm">
+          We have opened WhatsApp with your quote request ready to send. If it did not open, use a button below.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+          <Button href={links.wa} target="_blank" rel="noopener noreferrer">
+            <MessageCircle className="w-4 h-4" /> Send on WhatsApp
+          </Button>
+          <Button href={links.mail} variant="outline">
+            <Mail className="w-4 h-4" /> Send by email
+          </Button>
+        </div>
+        <Button variant="ghost" onClick={() => setLinks(null)}>Edit request</Button>
       </div>
     );
   }
@@ -113,14 +133,8 @@ export function QuoteForm() {
         <textarea {...register('notes')} rows={4} className="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent resize-none" placeholder="Colour preferences, delivery location, special requirements…" />
       </div>
 
-      {error && <p className="text-red-500 text-sm">{error}</p>}
-
-      <Button type="submit" size="lg" className="w-full" disabled={isSubmitting}>
-        {isSubmitting ? 'Submitting…' : (
-          <>
-            <Send className="w-4 h-4" /> Submit Quote Request
-          </>
-        )}
+      <Button type="submit" size="lg" className="w-full">
+        <Send className="w-4 h-4" /> Submit Quote Request
       </Button>
     </form>
   );

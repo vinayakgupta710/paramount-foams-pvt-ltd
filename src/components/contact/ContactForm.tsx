@@ -5,7 +5,8 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useState } from 'react';
 import { Button } from '@/components/ui/Button';
-import { Send, CheckCircle } from 'lucide-react';
+import { Send, MessageCircle, Mail } from 'lucide-react';
+import { whatsappLink, mailtoLink } from '@/lib/contact';
 
 const schema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters'),
@@ -18,39 +19,54 @@ const schema = z.object({
 type FormData = z.infer<typeof schema>;
 
 export function ContactForm() {
-  const [submitted, setSubmitted] = useState(false);
-  const [error, setError] = useState('');
+  // Once set, the form has been handed off to WhatsApp/email and we show the
+  // confirmation screen with the ready-to-send links.
+  const [links, setLinks] = useState<{ wa: string; mail: string } | null>(null);
 
   const {
     register,
     handleSubmit,
-    formState: { errors, isSubmitting },
+    formState: { errors },
     reset,
   } = useForm<FormData>({ resolver: zodResolver(schema) });
 
-  const onSubmit = async (data: FormData) => {
-    setError('');
-    try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
-      });
-      if (!res.ok) throw new Error('Failed to send message');
-      setSubmitted(true);
-      reset();
-    } catch {
-      setError('Something went wrong. Please try again or contact us directly.');
-    }
+  const onSubmit = (data: FormData) => {
+    const subject = `Contact Enquiry from ${data.name}`;
+    const body = [
+      `New enquiry from ${data.name}${data.company ? ` (${data.company})` : ''}`,
+      `Email: ${data.email}`,
+      data.phone ? `Phone: ${data.phone}` : null,
+      '',
+      data.message,
+    ]
+      .filter((line) => line !== null)
+      .join('\n');
+
+    const wa = whatsappLink(body);
+    setLinks({ wa, mail: mailtoLink(subject, body) });
+    // Primary path: hand off to WhatsApp (new tab) with the message pre-filled.
+    // The current tab keeps the confirmation screen with the email fallback.
+    window.open(wa, '_blank', 'noopener');
+    reset();
   };
 
-  if (submitted) {
+  if (links) {
     return (
-      <div className="flex flex-col items-center justify-center text-center py-12 gap-4">
-        <CheckCircle className="w-12 h-12 text-green-500" />
-        <h3 className="font-heading font-bold text-xl text-primary-900">Message Sent!</h3>
-        <p className="text-slate-500">We will get back to you within 24 hours.</p>
-        <Button variant="outline" onClick={() => setSubmitted(false)}>Send Another</Button>
+      <div className="flex flex-col items-center justify-center text-center py-12 gap-5">
+        <MessageCircle className="w-12 h-12 text-green-500" />
+        <h3 className="font-heading font-bold text-xl text-primary-900">Almost there!</h3>
+        <p className="text-slate-500 max-w-sm">
+          We have opened WhatsApp with your message ready to send. If it did not open, use a button below.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+          <Button href={links.wa} target="_blank" rel="noopener noreferrer">
+            <MessageCircle className="w-4 h-4" /> Send on WhatsApp
+          </Button>
+          <Button href={links.mail} variant="outline">
+            <Mail className="w-4 h-4" /> Send by email
+          </Button>
+        </div>
+        <Button variant="ghost" onClick={() => setLinks(null)}>Edit message</Button>
       </div>
     );
   }
@@ -110,14 +126,8 @@ export function ContactForm() {
         {errors.message && <p className="text-red-500 text-xs mt-1">{errors.message.message}</p>}
       </div>
 
-      {error && <p className="text-red-500 text-sm">{error}</p>}
-
-      <Button type="submit" size="lg" className="w-full" disabled={isSubmitting}>
-        {isSubmitting ? 'Sending…' : (
-          <>
-            <Send className="w-4 h-4" /> Send Message
-          </>
-        )}
+      <Button type="submit" size="lg" className="w-full">
+        <Send className="w-4 h-4" /> Send Message
       </Button>
     </form>
   );

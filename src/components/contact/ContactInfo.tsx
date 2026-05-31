@@ -1,4 +1,5 @@
 import { MapPin, Phone, Mail, MessageCircle, Clock } from 'lucide-react';
+import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF, EMAIL_HREF } from '@/lib/contact';
 
 export function ContactInfo() {
   return (
@@ -31,7 +32,7 @@ export function ContactInfo() {
           <Phone className="w-5 h-5 text-accent shrink-0" />
           <div>
             <p className="font-semibold text-primary-900 text-sm mb-1">Phone</p>
-            <a href="tel:+919217002767" className="text-primary-600 hover:text-primary-800 text-sm">+91 92170 02767</a>
+            <a href={TEL_HREF} className="text-primary-600 hover:text-primary-800 text-sm">{PHONE_DISPLAY}</a>
           </div>
         </div>
 
@@ -39,7 +40,7 @@ export function ContactInfo() {
           <Mail className="w-5 h-5 text-accent shrink-0" />
           <div>
             <p className="font-semibold text-primary-900 text-sm mb-1">Email</p>
-            <a href="mailto:sales@foamparamount.com" className="text-primary-600 hover:text-primary-800 text-sm">sales@foamparamount.com</a>
+            <a href={EMAIL_HREF} className="text-primary-600 hover:text-primary-800 text-sm">{CONTACT_EMAIL}</a>
           </div>
         </div>
 
@@ -53,7 +54,7 @@ export function ContactInfo() {
       </div>
 
       <a
-        href="https://wa.me/919217002767"
+        href={WHATSAPP_URL}
         target="_blank"
         rel="noopener noreferrer"
         className="flex items-center justify-center gap-3 bg-green-600 hover:bg-green-700 text-white px-6 py-4 rounded-xl font-semibold transition-colors w-full"

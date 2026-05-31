@@ -1,6 +1,14 @@
-# Paramount Foams Pvt Ltd — Website
+# Paramount Foams Pvt Ltd, Website
 
 Next.js 16 website for Paramount Foams Pvt Ltd.
+
+This is a **fully static site**. `next build` exports plain HTML/CSS/JS to an `out/` folder
+(`output: 'export'` in `next.config.ts`), so there is **no Node.js server, no database, and nothing
+to patch** at runtime. It can be hosted for free on any static host (Cloudflare Pages, Netlify,
+GitHub Pages, S3, etc.).
+
+The previous Node.js/server version is preserved on the branch
+`nodejs-approved-version-costly-be` for reference or rollback.
 
 ---
 
@@ -8,105 +16,53 @@ Next.js 16 website for Paramount Foams Pvt Ltd.
 
 ```bash
 npm install
-npm run dev
+npm run dev      # dev server at http://localhost:3000
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
 
----
-
-## Deploying to Vercel (preview / customer review)
-
-### First-time setup
-
-**Step 1 — Push the code to GitHub**
-
-If the project is not already on GitHub, create a repository and push:
+To build and preview the production static site locally:
 
 ```bash
-git init                          # skip if already a git repo
-git add .
-git commit -m "initial commit"
-git remote add origin https://github.com/YOUR_USERNAME/paramount-foams.git
-git push -u origin master
+npm run build    # generates the static site into out/
+npm run serve    # serves out/ locally (npx serve out)
 ```
-
-**Step 2 — Create a Vercel account**
-
-Go to [vercel.com](https://vercel.com) and sign up (free). Sign in with GitHub so Vercel can access your repositories.
-
-**Step 3 — Import the project**
-
-1. In the Vercel dashboard click **Add New → Project**
-2. Find and select the `paramount-foams` repository
-3. Leave all build settings as-is — Vercel detects Next.js automatically
-4. Click **Deploy**
-
-Vercel will build the site and give you a public URL like:
-```
-https://paramount-foams-xyz.vercel.app
-```
-
-Share this link with the customer for feedback. Every new deployment will update the same URL.
 
 ---
 
-## Pushing updates (after feedback)
+## Deploying
 
-Every `git push` to the `master` branch automatically triggers a new deployment on Vercel. No manual steps needed.
+Any static host works. Two free options:
 
-```bash
-# Make your changes, then:
-git add .
-git commit -m "describe what changed"
-git push
-```
+### Cloudflare Pages or Netlify (recommended)
 
-Vercel builds and publishes within ~1 minute. The same preview URL updates automatically.
+Connect the GitHub repo and set:
 
----
+- **Build command:** `next build`
+- **Output directory:** `out`
 
-## Going live on a custom domain (final version)
+Every push auto-builds and deploys. There are **no environment variables to set** (the site has no
+server-side secrets anymore).
 
-Once the customer approves the preview site:
+### GitHub Pages
 
-**Step 1 — Add the domain in Vercel**
-
-1. Open the project in the Vercel dashboard
-2. Go to **Settings → Domains**
-3. Enter the domain (e.g. `paramountfoams.com`) and click **Add**
-4. Vercel will show you DNS records to configure
-
-**Step 2 — Update DNS at your domain registrar**
-
-Log in to wherever the domain was purchased (GoDaddy, Namecheap, etc.) and add the records Vercel shows:
-
-| Type | Name | Value |
-|------|------|-------|
-| A | @ | 76.76.21.21 |
-| CNAME | www | cname.vercel-dns.com |
-
-DNS changes can take up to 24 hours to propagate, but usually go live within an hour.
-
-**Step 3 — SSL is automatic**
-
-Vercel provisions a free SSL certificate automatically once the DNS resolves. No extra steps needed.
+Build locally (or in a GitHub Action) and publish the `out/` folder. If the site is served from a
+subpath (e.g. `username.github.io/repo`), set `basePath` in `next.config.ts`. For a root domain this
+is not needed.
 
 ---
 
-## Making content updates after go-live
+## Forms (contact & quote)
 
-The workflow is the same as during development — edit, commit, push:
+There is no backend. Submitting the contact or quote form validates the input and then opens a
+**WhatsApp** chat (primary) pre-filled with the enquiry, with a **"Send by email"** (`mailto:`)
+fallback button. Nothing is sent server-side.
 
-```bash
-git add .
-git commit -m "update product descriptions"
-git push
-```
+The destination WhatsApp number and email live in one place: **`src/lib/contact.ts`**.
 
-The live site updates within ~1 minute. Zero downtime.
+---
 
-### Key files for common updates
+## Key files for common content updates
 
 | What to update | File |
 |---|---|
@@ -114,6 +70,6 @@ The live site updates within ~1 minute. Zero downtime.
 | Product categories | `src/data/categories.ts` |
 | Applications | `src/data/applications.ts` |
 | Office / factory addresses & map links | `src/components/contact/LocationsMap.tsx` |
-| Phone, email, WhatsApp number | `src/components/layout/Footer.tsx` and `src/components/contact/ContactInfo.tsx` |
+| Phone, email, WhatsApp number | `src/lib/contact.ts` |
 | Social media links | `src/components/layout/Footer.tsx` |
 | Homepage hero text | `src/components/home/HeroSection.tsx` |
