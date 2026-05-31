@@ -1,0 +1,6 @@
+# Static site (Next.js export) served on Apache, e.g. DreamHost shared hosting.
+# Pages are emitted as `route/index.html` (trailingSlash: true), which Apache
+# serves natively, so no rewrite rules are needed for clean URLs.
+
+# Serve the exported 404 page for missing paths.
+ErrorDocument 404 /404.html

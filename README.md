@@ -50,6 +50,27 @@ Build locally (or in a GitHub Action) and publish the `out/` folder. If the site
 subpath (e.g. `username.github.io/repo`), set `basePath` in `next.config.ts`. For a root domain this
 is not needed.
 
+### DreamHost (or any Apache shared host)
+
+No VPS, Passenger, Node, or database is needed anymore. The site runs on DreamHost's cheapest
+**Shared Hosting** plan. Build locally and upload the `out/` folder:
+
+```bash
+npm run build
+rsync -avz --delete out/ youruser@yourserver.dreamhost.com:~/yourdomain.com/
+```
+
+(Replace `yourdomain.com` with the domain folder DreamHost created under your home directory. The
+`--delete` flag keeps the server in sync with your latest build.)
+
+Notes:
+
+- `trailingSlash: true` (in `next.config.ts`) makes pages export as `route/index.html`, which Apache
+  serves natively, so clean URLs and page refreshes work without any rewrite rules.
+- `public/.htaccess` sets the custom 404 page; it is copied into `out/` on build.
+- Enable the free Let's Encrypt SSL certificate from the DreamHost panel
+  (**Domains > SSL/TLS Certificates**).
+
 ---
 
 ## Forms (contact & quote)
