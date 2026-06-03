@@ -17,6 +17,10 @@
 /.next/
 /out/
 
+# deploy artifacts (static export packaged for DreamHost upload)
+/deploy/
+/paramount-foams-deploy.zip
+
 # production
 /build
 

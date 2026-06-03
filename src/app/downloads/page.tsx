@@ -4,12 +4,17 @@ import { Container } from '@/components/layout/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Button } from '@/components/ui/Button';
 import { FileDown, BookOpen } from 'lucide-react';
+import { BRAND_KEYWORDS, buildKeywords } from '@/lib/site';
 
 const COMPANY_CATALOGUE_PDF = '/ParamountCatalog.pdf';
 
 export const metadata: Metadata = {
   title: 'Downloads',
   description: 'Download the Paramount Foams company catalogue.',
+  keywords: buildKeywords(
+    ['Paramount Foams catalogue', 'XPE foam catalogue', 'XLPE foam catalogue PDF', 'foam product brochure'],
+    BRAND_KEYWORDS,
+  ),
 };
 
 export default function DownloadsPage() {

@@ -38,6 +38,8 @@ export interface Product {
   cataloguePdf?: string;
   image: string;
   gallery?: string[];
+  /** Page-specific SEO keywords, merged with BRAND_KEYWORDS at render time. */
+  keywords?: string[];
 }
 
 export interface Category {
@@ -45,6 +47,8 @@ export interface Category {
   name: string;
   description: string;
   image: string;
+  /** Page-specific SEO keywords, merged with BRAND_KEYWORDS at render time. */
+  keywords?: string[];
 }
 
 export interface ApplicationComparison {
@@ -65,6 +69,8 @@ export interface Application {
   linkedProductSlugs: string[];
   useCases: string[];
   comparison?: ApplicationComparison;
+  /** Page-specific SEO keywords, merged with BRAND_KEYWORDS at render time. */
+  keywords?: string[];
 }
 
 export interface QualityStandard {
@@ -72,6 +78,10 @@ export interface QualityStandard {
   name: string;
   description: string;
   type: 'in-house' | 'third-party';
+  /** Verified outcome from an accredited test report, e.g. "PASS" or "Class 0". */
+  result?: string;
+  /** True when the result comes from a NABL-accredited laboratory report. */
+  accredited?: boolean;
 }
 
 export interface ProcessStep {

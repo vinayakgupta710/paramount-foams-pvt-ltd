@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Inter, Sora } from 'next/font/google';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
-import { SITE_URL } from '@/lib/site';
+import { SITE_URL, BRAND_KEYWORDS, ORGANIZATION_JSON_LD, OG_IMAGE } from '@/lib/site';
 import './globals.css';
 
 const inter = Inter({
@@ -28,19 +28,29 @@ export const metadata: Metadata = {
   },
   description:
     "Precision-engineered cross-linked polyethylene (XLPE) foam, made in India for thermal and acoustic insulation across HVAC, construction, automotive, packaging, and sport.",
-  keywords: ['XLPE foam', 'XPE foam', 'cross-linked polyethylene', 'foam manufacturer India', 'thermal insulation foam', 'HVAC insulation', 'IXPE foam'],
+  keywords: [
+    ...BRAND_KEYWORDS,
+    'XLPE foam',
+    'XPE foam',
+    'IXPE foam',
+    'thermal insulation foam',
+    'acoustic insulation foam',
+    'HVAC insulation',
+    'oxide acetate foam',
+    'oxide-acetate foam',
+  ],
   openGraph: {
     siteName: 'Paramount Foams Pvt Ltd',
     locale: 'en_IN',
     type: 'website',
-    images: [
-      {
-        url: '/paramount-foams-logo.png',
-        width: 1024,
-        height: 374,
-        alt: 'Paramount Foams Pvt Ltd',
-      },
-    ],
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Paramount Foams Pvt Ltd - Engineering Excellence in XLPE Foam',
+    description:
+      'Precision-engineered cross-linked polyethylene (XLPE) foam, made in India for thermal and acoustic insulation across HVAC, construction, automotive, packaging, and sport.',
+    images: [OG_IMAGE.url],
   },
 };
 
@@ -52,6 +62,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       data-scroll-behavior="smooth"
     >
       <body className="min-h-full flex flex-col antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_JSON_LD) }}
+        />
         <Navbar />
         <div className="flex-1">{children}</div>
         <Footer />

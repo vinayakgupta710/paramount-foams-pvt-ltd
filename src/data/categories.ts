@@ -6,6 +6,15 @@ export const categories: Category[] = [
     name: 'Thermal & Sound Insulation',
     description: 'Engineered XLPE foam solutions that manage heat, control noise, and meet fire-retardant requirements across HVAC, building, and industrial systems.',
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+    keywords: [
+      'thermal insulation foam',
+      'sound insulation foam',
+      'acoustic foam',
+      'XLPE insulation foam',
+      'fire-retardant foam',
+      'HVAC insulation',
+      'cross-linked PE insulation',
+    ],
   },
   /* No active products in this category
   {
@@ -36,12 +45,26 @@ export const categories: Category[] = [
     name: 'Sports & Fitness',
     description: 'XLPE foam mats and accessories engineered for consistent cushioning and performance across professional sport, water leisure, and fitness.',
     image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
+    keywords: [
+      'sports foam',
+      'fitness foam mats',
+      'XLPE sports mats',
+      'foam mats',
+      'leisure foam',
+    ],
   },
   {
     slug: 'kids-education',
     name: 'Kids & Education',
     description: 'Safe, non-toxic foam mats engineered for cushioning and easy handling in learning environments, play areas, and the home.',
     image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
+    keywords: [
+      'kids foam mats',
+      'play mat',
+      'educational foam',
+      'non-toxic foam mats',
+      'baby play mat',
+    ],
   },
   /* No active products in this category (cow-mat deactivated 2026-05-17 during cygtefa alignment)
   {

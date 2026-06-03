@@ -3,30 +3,33 @@ import Image from 'next/image';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 import { categories } from '@/data/categories';
 import { Container } from '@/components/layout/Container';
-import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF, EMAIL_HREF } from '@/lib/contact';
+import { CONTACT_EMAILS, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF } from '@/lib/contact';
 
-const socialLinks = [
-  {
-    label: 'Facebook',
-    href: 'https://www.facebook.com/paramountfoamspvtltd/',
-    svg: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
-        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-      </svg>
-    ),
-  },
-  {
-    label: 'Instagram',
-    href: 'https://www.instagram.com/paramountfoams',
-    svg: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
-        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-      </svg>
-    ),
-  },
-];
+// Social links are hidden until the Facebook/Instagram pages are ready.
+// Re-enable by uncommenting this array and the render block below, then update
+// the hrefs to the live profile URLs.
+// const socialLinks = [
+//   {
+//     label: 'Facebook',
+//     href: 'https://www.facebook.com/paramountfoamspvtltd/',
+//     svg: (
+//       <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
+//         <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+//       </svg>
+//     ),
+//   },
+//   {
+//     label: 'Instagram',
+//     href: 'https://www.instagram.com/paramountfoams',
+//     svg: (
+//       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
+//         <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+//         <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+//         <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+//       </svg>
+//     ),
+//   },
+// ];
 
 const quickLinks = [
   { label: 'Home', href: '/' },
@@ -128,11 +131,15 @@ export function Footer() {
                   {PHONE_DISPLAY}
                 </a>
               </li>
-              <li className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-accent shrink-0" />
-                <a href={EMAIL_HREF} className="text-slate-600 hover:text-accent text-sm transition-colors">
-                  {CONTACT_EMAIL}
-                </a>
+              <li className="flex items-start gap-3">
+                <Mail className="w-4 h-4 text-accent mt-0.5 shrink-0" />
+                <span className="flex flex-col gap-0.5">
+                  {CONTACT_EMAILS.map((email) => (
+                    <a key={email} href={`mailto:${email}`} className="text-slate-600 hover:text-accent text-sm transition-colors">
+                      {email}
+                    </a>
+                  ))}
+                </span>
               </li>
             </ul>
           </div>
@@ -142,7 +149,9 @@ export function Footer() {
           <p className="text-slate-500 text-sm md:flex-1">
             © {new Date().getFullYear()} Paramount Foams Pvt Ltd. All rights reserved.
           </p>
-          <div className="flex items-center gap-4">
+          {/* Social links hidden until the Facebook/Instagram pages are ready.
+              Re-enable together with the socialLinks array above. */}
+          {/* <div className="flex items-center gap-4">
             {socialLinks.map(({ label, href, svg }) => (
               <a
                 key={label}
@@ -155,7 +164,7 @@ export function Footer() {
                 {svg}
               </a>
             ))}
-          </div>
+          </div> */}
           <div className="md:flex-1 md:flex md:justify-end">
             <Image
               src="/makeinindia.png"

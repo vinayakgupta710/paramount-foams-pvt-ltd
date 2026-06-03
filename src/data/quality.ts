@@ -2,40 +2,28 @@ import { QualityStandard, ProcessStep } from '@/types';
 
 export const qualityStandards: QualityStandard[] = [
   {
-    code: 'IS 12544',
-    name: 'Indian Standard for Cellular Plastics',
-    description: 'Bureau of Indian Standards specification for polyethylene foam products covering density, tensile strength, and elongation at break.',
+    code: 'RoHS 2015/863',
+    name: 'Restriction of Hazardous Substances',
+    description: 'European Directive (EU) 2015/863 Annex II, recasting 2011/65/EU. Tested for lead, cadmium, mercury, hexavalent chromium, PBB, PBDE, and the phthalates DBP, DEHP, DIBP, and BBP.',
     type: 'third-party',
+    result: 'PASS',
+    accredited: true,
   },
   {
-    code: 'ASTM D1621',
-    name: 'Compressive Properties of Rigid Cellular Plastics',
-    description: 'ASTM standard for compressive properties widely referenced in North American market specifications.',
+    code: 'BS 476 Part 6',
+    name: 'Fire Propagation (1989+A1 2009)',
+    description: 'Measures how much a material contributes to fire growth as a fire propagation index. Our XLPE foam recorded an index of 3.48 against the I < 12 limit, with every sub-index below 6, achieving Class 0.',
     type: 'third-party',
+    result: 'Class 0 (Index 3.48)',
+    accredited: true,
   },
   {
-    code: 'UL 94',
-    name: 'Standard for Flammability of Plastic Materials',
-    description: 'Underwriters Laboratories flammability test used to classify materials for Insulogy by Paramount XPE/XLPE and automotive applications. Our Insulogy by Paramount XPE/XLPE achieves HF-1 classification.',
+    code: 'BS 476 Part 7',
+    name: 'Surface Spread of Flame (1997)',
+    description: 'Classifies the surface spread of flame across a material. Our XLPE foam recorded no flame spread, achieving Class 1.',
     type: 'third-party',
-  },
-  {
-    code: 'FMVSS 302',
-    name: 'Federal Motor Vehicle Safety Standard 302',
-    description: 'US automotive flammability standard for interior materials. Required for automotive-grade Insulogy by Paramount XPE/XLPE foam supply.',
-    type: 'third-party',
-  },
-  {
-    code: 'In-House Density Test',
-    name: 'Density Measurement (kg/m³)',
-    description: 'Every production batch is weighed and dimensioned to verify density is within ±2 kg/m³ of specification before shipment.',
-    type: 'in-house',
-  },
-  {
-    code: 'In-House Thickness QC',
-    name: 'Thickness Gauge Verification',
-    description: 'Automated thickness gauging at multiple points across each sheet/roll ensures dimensional consistency to ±0.2mm tolerance.',
-    type: 'in-house',
+    result: 'Class 1 (No flame spread)',
+    accredited: true,
   },
 ];
 

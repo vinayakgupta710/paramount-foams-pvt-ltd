@@ -9,6 +9,7 @@ import { getCategoryBySlug } from '@/data/categories';
 import { getProductsByCategory } from '@/data/products';
 import { categories } from '@/data/categories';
 import { CategorySlug } from '@/types';
+import { BRAND_KEYWORDS, buildKeywords } from '@/lib/site';
 
 interface Props {
   params: Promise<{ category: string }>;
@@ -25,6 +26,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: cat.name,
     description: cat.description,
+    keywords: buildKeywords(cat.keywords, BRAND_KEYWORDS),
+    alternates: { canonical: `/solutions/${cat.slug}` },
   };
 }
 

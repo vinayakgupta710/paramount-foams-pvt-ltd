@@ -11,6 +11,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
 import { getApplicationBySlug, applications } from '@/data/applications';
 import { getProductsBySlugs } from '@/data/products';
+import { SITE_URL, SITE_NAME, BRAND_KEYWORDS, buildKeywords } from '@/lib/site';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -27,6 +28,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: app.name,
     description: app.description,
+    keywords: buildKeywords(app.keywords, BRAND_KEYWORDS),
+    alternates: { canonical: `/applications/${app.slug}` },
+    openGraph: {
+      title: `${app.name} | ${SITE_NAME}`,
+      description: app.description,
+      images: [{ url: app.image, alt: app.name }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${app.name} | ${SITE_NAME}`,
+      description: app.description,
+      images: [app.image],
+    },
   };
 }
 
@@ -37,8 +51,22 @@ export default async function ApplicationDetailPage({ params }: Props) {
 
   const linkedProducts = getProductsBySlugs(app.linkedProductSlugs);
 
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Applications', item: `${SITE_URL}/applications/` },
+      { '@type': 'ListItem', position: 3, name: app.name, item: `${SITE_URL}/applications/${app.slug}/` },
+    ],
+  };
+
   return (
     <PageWrapper>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       {/* Breadcrumb */}
       <div className="bg-white border-b border-slate-100 pt-24">
         <Container size="content" className="py-4">
