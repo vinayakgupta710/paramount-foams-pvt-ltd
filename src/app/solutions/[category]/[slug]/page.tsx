@@ -167,23 +167,27 @@ export default async function ProductDetailPage({ params }: Props) {
       </section>
 
       {/* Specs */}
-      <section className="bg-surface py-16">
-        <Container size="content">
-          <ScrollReveal>
-            <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">
-              Technical Specifications
-            </h2>
-            <div className="max-w-3xl mx-auto">
-              <SpecTable specs={product.specs} />
-            </div>
-            {product.parameterTable && (
-              <div className="mt-8">
-                <ParameterTable table={product.parameterTable} />
-              </div>
-            )}
-          </ScrollReveal>
-        </Container>
-      </section>
+      {(product.specs.length > 0 || product.parameterTable) && (
+        <section className="bg-surface py-16">
+          <Container size="content">
+            <ScrollReveal>
+              <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">
+                Technical Specifications
+              </h2>
+              {product.specs.length > 0 && (
+                <div className="max-w-3xl mx-auto">
+                  <SpecTable specs={product.specs} />
+                </div>
+              )}
+              {product.parameterTable && (
+                <div className="mt-8">
+                  <ParameterTable table={product.parameterTable} />
+                </div>
+              )}
+            </ScrollReveal>
+          </Container>
+        </section>
+      )}
 
       {/* Applications */}
       {relatedApps.length > 0 && (

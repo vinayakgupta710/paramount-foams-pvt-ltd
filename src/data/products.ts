@@ -344,9 +344,9 @@ export const products: Product[] = [
     shortDescription:
       'Lightweight open-cell acoustic foam engineered for sound absorption and NVH control in HVAC, transit, and electronics.',
     description:
-      'Open cell acoustic foam is a oxide-acetate with an interconnected cell structure that traps and dissipates sound energy. Unlike closed-cell foams that reflect sound, the porous network absorbs it across a broad frequency range, which makes this grade the preferred acoustic liner in HVAC plenums, high-speed train interiors, and electronic enclosures. It is lightweight, eco-friendly, chemical-corrosion resistant, low in thermal conductivity, laminatable, and die-cuttable.',
+      'Open cell acoustic foam is a oxide-acetete with an interconnected cell structure that traps and dissipates sound energy. Unlike closed-cell foams that reflect sound, the porous network absorbs it across a broad frequency range, which makes this grade the preferred acoustic liner in HVAC plenums, high-speed train interiors, and electronic enclosures. It is lightweight, eco-friendly, chemical-corrosion resistant, low in thermal conductivity, laminatable, and die-cuttable.',
     specs: [
-      { label: 'Material', value: 'Open Cell Oxide-Acetate Foam' },
+      { label: 'Material', value: 'Open Cell Oxide-Acetete Foam' },
       { label: 'Density', value: '30 ~ 40 kg/m³' },
       { label: 'Thickness', value: '2 to 10 mm single layer, to 100 mm multilayer' },
       { label: 'Width', value: 'Maximum 1500mm' },
@@ -511,14 +511,15 @@ export const products: Product[] = [
       'Three-layer ECO XPE foam water flotation pad with rolling pillow, anchor rope, and tear-proof construction.',
     description:
       'Our floating mat is a three-layer cross-linked polyethylene (ECO XPE) flotation pad engineered for water parks, lakes, pools, beaches, and open water. The tear-proof closed-cell foam does not absorb water and resists deformation, while the integrated rolling pillow provides head and neck support. Each mat ships with storage straps and a 3-metre tie-down rope for anchoring. Sizes range from single-person 1.8m mats up to 5.5m group mats for shared use.',
+    // DEACTIVATED 2026-06-05: technical specs table removed from floating mat per request.
     specs: [
-      { label: 'Material', value: 'ECO XPE Foam (3-layer tear-proof construction)' },
-      { label: 'Thickness', value: '3.3cm' },
-      { label: 'Single/Small Sizes', value: '1.8×0.6m, 1.8×0.9m, 2.2×0.9m, 2.6×0.9m' },
-      { label: 'Multi-person Sizes', value: '2.2×1.8m, 2.4×1.8m, 2.7×1.8m, 3.5×1.8m, 5.5×1.8m' },
-      { label: 'Colours', value: 'Customisable' },
-      { label: 'Certifications', value: 'SGS, CE, REACH' },
-      { label: 'Included Accessories', value: 'Storage straps + 3m anchor rope' },
+      // { label: 'Material', value: 'ECO XPE Foam (3-layer tear-proof construction)' },
+      // { label: 'Thickness', value: '3.3cm' },
+      // { label: 'Single/Small Sizes', value: '1.8×0.6m, 1.8×0.9m, 2.2×0.9m, 2.6×0.9m' },
+      // { label: 'Multi-person Sizes', value: '2.2×1.8m, 2.4×1.8m, 2.7×1.8m, 3.5×1.8m, 5.5×1.8m' },
+      // { label: 'Colours', value: 'Customisable' },
+      // { label: 'Certifications', value: 'SGS, CE, REACH' },
+      // { label: 'Included Accessories', value: 'Storage straps + 3m anchor rope' },
     ],
     features: [
       'Three-layer XPE foam, tear-proof and dimensionally stable',

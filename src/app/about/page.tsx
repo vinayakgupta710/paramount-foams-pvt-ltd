@@ -25,28 +25,40 @@ const values = [
 
 const facilityPhotos = [
   {
-    src: '/paramount-factory/paramount-foam-machine.jpg',
+    src: '/paramount-factory/2Z9A6422.webp',
     alt: 'Paramount Foams manufacturing plant',
     caption: 'Manufacturing Plant',
     gridClass: 'col-start-1 col-span-2 row-start-1 row-span-2',
   },
   {
-    src: '/paramount-factory/paramount-foam-machine2.jpg',
+    src: '/paramount-factory/2Z9A6427.webp',
     alt: 'XPE foam extrusion line',
     caption: 'Extrusion Line',
     gridClass: 'col-start-3 row-start-1',
   },
   {
-    src: '/paramount-factory/paramount-foam-machine3.jpg',
+    src: '/paramount-factory/030_2Z9A6436.webp',
     alt: 'Foam processing on the production floor',
     caption: 'Foam Processing',
     gridClass: 'col-start-3 row-start-2',
   },
   {
-    src: '/paramount-factory/ScreenShot_2026-04-13_132442_062.png',
+    src: '/paramount-factory/032_2Z9A6437.webp',
     alt: 'Paramount Foams production floor',
     caption: 'Production Floor',
-    gridClass: 'col-start-1 col-span-3 row-start-3',
+    gridClass: 'col-start-1 row-start-3',
+  },
+  {
+    src: '/paramount-factory/033_2Z9A6439.webp',
+    alt: 'Finished XPE foam rolls in the warehouse',
+    caption: 'Finished Rolls',
+    gridClass: 'col-start-2 row-start-3',
+  },
+  {
+    src: '/paramount-factory/2Z9A6446.webp',
+    alt: 'Quality inspection on the factory floor',
+    caption: 'Quality Inspection',
+    gridClass: 'col-start-3 row-start-3',
   },
 ];
 
