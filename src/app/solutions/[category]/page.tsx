@@ -5,7 +5,7 @@ import { ArrowLeft } from 'lucide-react';
 import { PageHero } from '@/components/layout/PageHero';
 import { Container } from '@/components/layout/Container';
 import { ProductGrid } from '@/components/products/ProductGrid';
-import { ProseIntro } from '@/components/layout/ProseIntro';
+import { SectionIntro } from '@/components/layout/SectionIntro';
 import { getCategoryBySlug } from '@/data/categories';
 import { getProductsByCategory } from '@/data/products';
 import { categories } from '@/data/categories';
@@ -58,7 +58,15 @@ export default async function CategoryPage({ params }: Props) {
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-0.5" />
             All Solutions
           </Link>
-          {cat.intro && <ProseIntro paragraphs={cat.intro} className="mb-12" />}
+          {cat.intro && cat.intro.length > 0 && (
+            <SectionIntro
+              eyebrow={`About ${cat.name}`}
+              heading={`Specifying ${cat.name.toLowerCase()} foam`}
+              lead={cat.intro[0]}
+              body={cat.intro.slice(1)}
+              className="mb-16"
+            />
+          )}
 
           <ProductGrid products={categoryProducts} />
         </Container>

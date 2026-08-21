@@ -5,7 +5,7 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
 import { qualityStandards, processSteps } from '@/data/quality';
-import { ProseIntro } from '@/components/layout/ProseIntro';
+import { SectionIntro } from '@/components/layout/SectionIntro';
 import { ShieldCheck, FlaskConical, CheckCircle2 } from 'lucide-react';
 import { pageMetadata, SITE_NAME } from '@/lib/site';
 
@@ -47,7 +47,12 @@ export default function QualityPage() {
       {/* Standards */}
       <section className="bg-white py-16">
         <Container size="content" className="space-y-12">
-          <ProseIntro heading="How we test, and what the numbers mean" paragraphs={INTRO} />
+          <SectionIntro
+            eyebrow="Testing"
+            heading="How we test, and what the numbers mean"
+            lead={INTRO[0]}
+            body={INTRO.slice(1)}
+          />
           <ScrollReveal>
             <SectionHeading
               eyebrow="Standards"
