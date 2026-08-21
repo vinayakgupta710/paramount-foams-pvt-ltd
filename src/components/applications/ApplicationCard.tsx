@@ -11,7 +11,7 @@ export function ApplicationCard({ application }: ApplicationCardProps) {
   return (
     <Link
       href={`/applications/${application.slug}`}
-      className="group block bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+      className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary-200 hover:shadow-xl"
     >
       <div className="relative h-48 overflow-hidden bg-slate-100">
         <Image
@@ -22,19 +22,33 @@ export function ApplicationCard({ application }: ApplicationCardProps) {
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
       </div>
-      <div className="p-5">
-        <h3 className="font-heading font-bold text-primary-900 text-lg mb-2 group-hover:text-primary-700 transition-colors">
+
+      <div className="flex flex-1 flex-col p-5">
+        <h3 className="font-heading text-lg font-bold text-primary-900 transition-colors group-hover:text-primary-700">
           {application.name}
         </h3>
-        <p className="text-slate-500 text-sm leading-relaxed mb-4 line-clamp-2">
+
+        {/* The differentiator between one sector and the next. Same foam, but a
+            different property is doing the work, which is what a buyer is
+            actually scanning this grid for. */}
+        {application.dominantConstraint && (
+          <p className="mt-2 flex items-start gap-2 text-sm font-medium text-accent-dark">
+            <span aria-hidden="true" className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent" />
+            {application.dominantConstraint}
+          </p>
+        )}
+
+        <p className="mt-3 line-clamp-3 flex-1 text-sm leading-relaxed text-slate-500">
           {application.description}
         </p>
-        <div className="flex items-center justify-between">
+
+        <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
           <span className="text-xs text-slate-400">
-            {application.linkedProductSlugs.length} product{application.linkedProductSlugs.length !== 1 ? 's' : ''}
+            {application.linkedProductSlugs.length} product
+            {application.linkedProductSlugs.length !== 1 ? 's' : ''}
           </span>
-          <span className="inline-flex items-center gap-1 text-primary-600 text-sm font-semibold group-hover:gap-2 transition-all">
-            Explore <ArrowRight className="w-4 h-4" />
+          <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2">
+            Explore <ArrowRight className="h-4 w-4" />
           </span>
         </div>
       </div>

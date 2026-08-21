@@ -60,16 +60,6 @@ export function GradeGuide() {
             </ScrollReveal>
           ))}
         </div>
-
-        <ScrollReveal delay={0.2}>
-          <p className="mx-auto mt-10 max-w-3xl text-center text-slate-500 leading-relaxed">
-            Density follows from those three answers rather than leading them. Foaming ratio sets
-            density, and density moves hardness, tensile strength, and thermal conductivity together,
-            from a soft 28 kg/m³ duct wrap to a 125 kg/m³ gasketing grade. Tell us the application,
-            the operating temperature, and the standard, and we will name the grade rather than
-            asking you to work back from a spec sheet.
-          </p>
-        </ScrollReveal>
       </Container>
     </section>
   );

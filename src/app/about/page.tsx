@@ -102,32 +102,6 @@ export default function AboutPage() {
               From sheets, rolls, and pre-formed pipes to camping mats, play mats, and sports flooring, every product
               is engineered and made at our own plant in Sonipat.
             </p>
-
-            <h3 className="font-heading text-xl font-semibold text-primary-900 mt-10 mb-3">
-              Where we manufacture, and who we supply
-            </h3>
-            <p className="text-slate-500 leading-relaxed">
-              Paramount Foams Pvt Ltd is a foam manufacturing company registered in Pitampura, New
-              Delhi, with its production facility in the industrial belt of Sonipat, Haryana. That
-              makes us a foam manufacturer in Delhi for commercial and specification purposes, and a
-              foam manufacturer in Sonipat for everything to do with production, and we supply as an
-              XPE foam manufacturer and XLPE foam manufacturer to buyers across India.
-            </p>
-            <p className="text-slate-500 leading-relaxed mt-4">
-              Insulogy is our insulation brand. Insulogy foam, sold as Insulogy XPE and Insulogy
-              XLPE, is the same cross-linked polyethylene we have produced since 2000, and buyers
-              who know us as Paramount Insulation or Paramount XLPE are asking about the same
-              material. Every grade is made in India at our own plant rather than imported and
-              relabelled, which is the reason we can hold a specification consistently and quote
-              against a datasheet rather than a catalogue.
-            </p>
-            <p className="text-slate-500 leading-relaxed mt-4">
-              We sell business to business: wholesalers, distributors, OEM manufacturers, HVAC
-              contractors, and institutional buyers. Typical enquiries are for bulk sheets, rolls,
-              pre-formed pipe sections, and finished products in customised widths, densities,
-              colours, and facings. If you are replacing an imported product or matching an existing
-              specification, send the datasheet and we will tell you which grade is the equivalent.
-            </p>
             </div>
           </ScrollReveal>
         </Container>
@@ -286,6 +260,33 @@ export default function AboutPage() {
               </ScrollReveal>
             ))}
           </div>
+        </Container>
+      </section>
+
+      {/* Where we are */}
+      <section className="bg-white py-20">
+        <Container size="content" className="text-center">
+          <ScrollReveal>
+            <div className="max-w-4xl mx-auto">
+              <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-6">
+                Made in Sonipat. Supplied across India.
+              </h2>
+              <p className="text-slate-500 text-lg leading-relaxed text-justify">
+                Our plant sits in the industrial belt of Sonipat, Haryana, and the company is
+                registered out of Pitampura in New Delhi. Everything we sell is made there, on our
+                own lines, rather than imported and relabelled. That is the whole reason we can hold
+                a specification: when a customer comes back two years later for the same grade, we
+                are still the ones making it.
+
+                Most of our work is with wholesalers, distributors, OEM manufacturers, and HVAC
+                contractors, in bulk sheets, rolls, pre-formed pipe sections, and finished products.
+                Widths, densities, colours, and facings are made to order. If you are replacing an
+                imported product or matching a spec someone else wrote, send us the datasheet. We
+                will tell you which of our grades is the equivalent, or tell you honestly if we do
+                not have one.
+              </p>
+            </div>
+          </ScrollReveal>
         </Container>
       </section>
     </>

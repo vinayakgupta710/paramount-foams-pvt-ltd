@@ -244,13 +244,13 @@ export default async function ProductDetailPage({ params }: Props) {
           HTML and readable with JavaScript disabled, which matters both for
           crawlers and for buyers on poor connections. */}
       {product.faqs && product.faqs.length > 0 && (
-        <section className="bg-white py-16">
+        <section className="bg-white pb-16 pt-4">
           <Container size="content">
             <ScrollReveal>
               <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">
                 Common questions about {product.name}
               </h2>
-              <div className="max-w-3xl divide-y divide-slate-200 border-y border-slate-200">
+              <div className="divide-y divide-slate-200 border-y border-slate-200">
                 {product.faqs.map((faq) => (
                   <details key={faq.question} className="group py-5">
                     <summary className="flex cursor-pointer items-start justify-between gap-4 list-none font-medium text-primary-900 marker:content-none">

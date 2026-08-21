@@ -25,8 +25,8 @@ export default function HomePage() {
       {/* <TrustedBySection /> */}
       {/* <StatsBar /> */}
       <FeaturedCategories />
-      <MaterialExplainer />
       <WhyUsSection />
+      <MaterialExplainer />
       <CTAStrip />
     </>
   );

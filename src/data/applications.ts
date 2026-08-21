@@ -11,6 +11,7 @@ export const applications: Application[] = [
     id: 'a006',
     name: 'Construction',
     slug: 'construction',
+    dominantConstraint: 'Heat, water and sound in one layer',
     description:
       'A single closed-cell sheet of cross-linked PE foam delivers thermal insulation, waterproofing, and sound control at once, which makes it a dependable material across modern construction and home-appliance assemblies. The same foam works from roof and wall systems through to floating floors and artificial-turf shock pads, keeping buildings quieter, drier, and more energy efficient.',
     image: '/applications/construction/construction-1-1.jpg',
@@ -50,6 +51,7 @@ export const applications: Application[] = [
     id: 'a013',
     name: 'PEB & Metal Buildings',
     slug: 'peb',
+    dominantConstraint: 'Radiant heat through the roof deck',
     description:
       'Pre-engineered building insulation has one dominant job: stopping solar heat coming through the roof sheet. PEB structures, factories, warehouses, and logistics sheds gain and lose heat fast through their metal roof and wall panels, so metal building insulation belongs on the envelope rather than inside it. Our XLPE foam for PEB roofs is used as warehouse roof insulation and factory shed insulation across the industrial belt. This metal roof insulation foam is a closed-cell cross-linked polyethylene sheet laminated with a reflective aluminium foil facing, fixed under or over the metal deck to cut solar heat ingress, lower the cooling load, and stop condensation forming on the underside of the roof. The same foam works behind wall cladding to reduce thermal transmission through the building envelope, while the closed-cell structure dampens rain drumming and ambient noise. The result is a cooler, quieter, more energy-efficient working space that installs fast in long, low-waste rolls.',
     image: '/applications/peb/solutions-peb-roof.jpg',
@@ -99,6 +101,7 @@ export const applications: Application[] = [
     id: 'a007',
     name: 'Automotive',
     slug: 'automotive',
+    dominantConstraint: 'Thin gauge and weight',
     description:
       'Across the automotive industry, foam earns its place by delivering NVH (noise, vibration, harshness) control and weight reduction in a single component. Our cross-linked polyolefin foams go into door panels, air ducts, headliners, sunvisors, sealing tape, and floor mats, helping manufacturers hit lightweighting targets while improving acoustic and thermal comfort inside the cabin.',
     image: '/applications/automotive/automotive-2.jpg',
@@ -132,6 +135,7 @@ export const applications: Application[] = [
     id: 'a005',
     name: 'HVAC System',
     slug: 'insulation',
+    dominantConstraint: 'Condensation on cold surfaces',
     description:
       'With its low thermal conductivity, cross-linked polyolefin foam is a natural fit for HVAC systems. It insulates air ducts and large-diameter air-conditioning pipes against both heat loss and noise, wraps hot and cold water lines around the building, and uses its closed-cell wall to stop surface condensation while holding energy losses down across the whole run.',
     image: '/applications/hvac/Air-Conditioning-thermal-insulation-foam-3.jpg',
@@ -164,6 +168,7 @@ export const applications: Application[] = [
     id: 'a011',
     name: 'Foam Tape',
     slug: 'foam-tape',
+    dominantConstraint: 'A consistent web, every run',
     description:
       'Closed-cell polyethylene foam makes a stable, heat-insulating carrier for adhesive tapes used across building, automotive, and industrial sectors. One foam chemistry carries through industrial, electronic, and medical-grade tapes, and can be supplied in a flame-retardant grade when codes or specifications call for it.',
     image: '/applications/foam-tape/foam-tape-2.jpg',
@@ -197,6 +202,7 @@ export const applications: Application[] = [
     id: 'a012',
     name: 'ESD Solution',
     slug: 'esd-solution',
+    dominantConstraint: 'Static charge, not just cushioning',
     description:
       'Static-sensitive electronics need a cushion that guards against impact and electrostatic discharge at the same time. Our conductive IXPE grade is permanently anti-static, environmentally friendly, and odourless, and it supports glue-free heat-bonded processing, which makes it a dependable choice for protecting components, boards, and devices in storage and transit.',
     image: '/applications/esd-solution/esd-1.jpg',
@@ -229,6 +235,7 @@ export const applications: Application[] = [
     id: 'a010',
     name: 'Packaging',
     slug: 'packaging-oem',
+    dominantConstraint: 'Cushioning that survives the journey',
     description:
       'The shock absorption of closed-cell PE foam makes it a reliable packing material for delicate, fragile, electronic, medical, heavyweight, and high-value goods. The same foam can be die-cut or moulded into cap gaskets where a seal is needed, so one material serves as both protective cushioning and a functional seal in a single assembly.',
     image: '/applications/packaging/packing-main.jpg',
@@ -262,6 +269,7 @@ export const applications: Application[] = [
     id: 'a001',
     name: 'Sports & Leisure',
     slug: 'sports',
+    dominantConstraint: 'Durability in water',
     description:
       'The uniform cell structure of soft XPE and IXPE foam, set in a cross-linked network, delivers consistent shock absorption while keeping the firmness a finished product needs to perform. That balance carries across camping and water sports through to play and sleep mats.',
     image: '/applications/sport-liesure/floating-mat-3.jpg',

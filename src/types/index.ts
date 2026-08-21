@@ -98,6 +98,13 @@ export interface Application {
   name: string;
   slug: string;
   description: string;
+  /**
+   * The one property that dominates in this sector, shown on the application
+   * card. Every sector uses the same base foam, so what actually differs is
+   * which of its properties the job leans on, and that is the useful thing to
+   * tell a buyer scanning the grid.
+   */
+  dominantConstraint?: string;
   image: string;
   gallery?: string[];
   linkedProductSlugs: string[];
