@@ -9,11 +9,12 @@
 // gives real responsive images on a host with no image server.
 //
 // The mapping has to be pure and synchronous, so it cannot check the
-// filesystem. That is safe because the optimizer generates every width in
-// ALL_WIDTHS for every raster source, and next.config.ts only advertises those
-// same widths.
+// filesystem. imageManifest.json is the substitute: the optimizer records the
+// largest width it actually produced for each source, and this clamps to that,
+// so a narrow image never gets asked for a variant that was never written.
 
 import { ALL_WIDTHS, OPT_DIR, RASTER_RE } from '../../image-config.mjs';
+import manifest from './imageManifest.json';
 
 const LARGEST = ALL_WIDTHS[ALL_WIDTHS.length - 1];
 
@@ -33,6 +34,10 @@ export default function paramountImageLoader({ src, width }) {
   if (src.startsWith(`/${OPT_DIR}/`)) return src;
   if (!RASTER_RE.test(src)) return src;
 
+  // An unknown source should not 404, so fall back to the full ladder.
+  const available = manifest[src] ?? LARGEST;
+  const chosen = Math.min(coveringWidth(width), available);
+
   const base = src.replace(RASTER_RE, '');
-  return `/${OPT_DIR}${base}-${coveringWidth(width)}.webp`;
+  return `/${OPT_DIR}${base}-${chosen}.webp`;
 }
