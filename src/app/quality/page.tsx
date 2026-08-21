@@ -5,6 +5,7 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
 import { qualityStandards, processSteps } from '@/data/quality';
+import { ProseIntro } from '@/components/layout/ProseIntro';
 import { ShieldCheck, FlaskConical, CheckCircle2 } from 'lucide-react';
 import { pageMetadata, SITE_NAME } from '@/lib/site';
 
@@ -14,6 +15,12 @@ import { pageMetadata, SITE_NAME } from '@/lib/site';
 const TITLE = 'Quality & Testing';
 const DESCRIPTION =
   'Paramount Foams quality standards: RoHS 2015/863 PASS, BS 476 Part 6 Class 0, BS 476 Part 7 Class 1. NABL-accredited third-party test reports.';
+
+const INTRO = [
+  'Our foam quality standards exist because insulation is specified against a number, not a description. A buyer writing a tender needs to know the fire rating, the thermal conductivity, and the density will still be true of the roll that arrives six months from now. So every batch goes through in-house foam testing before it ships, and the results that matter to a specification are validated independently.',
+  'NABL accredited foam testing is what turns those in-house numbers into something a consultant will accept. Third-party laboratories test against the international standards below, and we issue the reports with the material. Fire-retardant foam testing covers BS 476 Part 7 for surface spread of flame and BS 476 Part 6 for fire propagation, which is the pair most Indian building specifications call for. Our RoHS compliant foam grades are certified against Directive 2015/863, and the material is CFC and HCFC free.',
+  'If your project is being certified against a standard not listed here, ask. We would rather tell you honestly that a grade has not been tested to it than let you find out at inspection.',
+];
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -39,7 +46,8 @@ export default function QualityPage() {
       {/* Process */}
       {/* Standards */}
       <section className="bg-white py-16">
-        <Container size="content">
+        <Container size="content" className="space-y-12">
+          <ProseIntro heading="How we test, and what the numbers mean" paragraphs={INTRO} />
           <ScrollReveal>
             <SectionHeading
               eyebrow="Standards"

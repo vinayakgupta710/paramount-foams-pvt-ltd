@@ -17,7 +17,7 @@ export function ContactPageClient() {
       <PageHero
         eyebrow="Contact Us"
         title="Let's engineer the right solution together"
-        subtitle="Send us an enquiry or request a quote. Our team responds within 24 hours."
+        subtitle="Your XPE and XLPE foam supplier contact in India. Send a foam quote request or a technical enquiry and our team responds within 24 hours, from our Delhi office or the XLPE foam plant at Sonipat."
       />
 
       <section className="bg-surface py-16">
