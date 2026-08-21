@@ -1,0 +1,1528 @@
+==============================================================================
+PARAMOUNT FOAMS: SEO KEYWORD INVENTORY
+==============================================================================
+
+Captured 21 August 2026, immediately before the meta keywords tag was
+removed from the site. This file is the permanent record of every term that
+tag used to carry, so none of the targeting research is lost.
+
+WHY THE TAG WAS REMOVED
+------------------------------------------------------------------------------
+Google has ignored <meta name="keywords"> since 2009 and says so publicly.
+Bing treats heavy use of it as a spam signal. A term sitting in that tag has
+no effect on rankings whatsoever. What actually connects a search query to a
+page is the term appearing in:
+
+  1. the page title
+  2. the H1
+  3. the body copy, ideally in the first 100 words
+  4. the anchor text of internal links pointing at that page
+  5. links from other websites
+
+So the job is not to list these terms. It is to make each one genuinely true
+of a page that says it, in prose a buyer would want to read.
+
+THE SIZE OF THE GAP
+------------------------------------------------------------------------------
+  Unique terms previously declared      : 225
+  Terms that appear in visible copy     : 53
+  Terms that appear NOWHERE on the site : 172
+
+That last number is the whole problem in one figure. Roughly three quarters
+of the terms the site claimed to target were not written anywhere a search
+engine could read them.
+
+HOW TO USE THIS FILE
+------------------------------------------------------------------------------
+Work down SECTION 1. For each term, decide one of three things:
+
+  KEEP  -> assign it to exactly one page, then write it into that page's
+           title, H1, and opening paragraph. Two pages targeting one term
+           means neither wins.
+  MERGE -> it is a near-duplicate of a term already covered. Fold it in.
+  DROP  -> nobody searches it, or it is not a product we sell.
+
+Do not paste terms into pages mechanically. A page that reads like a keyword
+list ranks worse than one that reads like it was written by someone who
+knows the product.
+
+
+==============================================================================
+SECTION 1: TERMS WITH NO ON-PAGE PRESENCE (172)
+==============================================================================
+
+These are the priority. Each one is a term the site wanted to rank for and
+never mentions. Ordered as they appeared in the source data.
+
+  [ ] XPE foam company India
+        was declared on: /about/
+  [ ] foam manufacturing company
+        was declared on: /about/
+  [ ] Insulogy foam
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] Insulogy insulation
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] Insulogy XLPE
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] Paramount Insulation
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] Paramount XLPE
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] Paramount foam manufacturer
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] XLPE foam manufacturer India
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] XPE foam manufacturer India
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] foam manufacturer India
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] foam manufacturer Delhi
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] foam manufacturer Sonipat
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] made in India foam
+        was declared on: /about/, /applications/automotive/, /applications/construction/ (+29 more)
+  [ ] automotive foam
+        was declared on: /applications/automotive/, /applications/
+  [ ] automotive NVH foam
+        was declared on: /applications/automotive/, /
+  [ ] car interior foam
+        was declared on: /applications/automotive/
+  [ ] headliner foam
+        was declared on: /applications/automotive/
+  [ ] automotive insulation foam
+        was declared on: /applications/automotive/
+  [ ] cross-linked polyolefin automotive foam
+        was declared on: /applications/automotive/
+  [ ] door panel foam
+        was declared on: /applications/automotive/
+  [ ] automotive acoustic foam
+        was declared on: /applications/automotive/
+  [ ] foam for construction
+        was declared on: /applications/construction/
+  [ ] construction insulation foam
+        was declared on: /applications/construction/, /applications/
+  [ ] building insulation foam
+        was declared on: /applications/construction/
+  [ ] floor underlayment foam
+        was declared on: /applications/construction/
+  [ ] roof insulation foam
+        was declared on: /applications/construction/, /solutions/insulation-thermal/thermal-duct-insulation-foam/
+  [ ] XLPE foam for construction
+        was declared on: /applications/construction/
+  [ ] acoustic floor insulation
+        was declared on: /applications/construction/
+  [ ] floating floor insulation
+        was declared on: /applications/construction/
+  [ ] anti-static foam
+        was declared on: /applications/esd-solution/
+  [ ] ESD packaging foam
+        was declared on: /applications/esd-solution/
+  [ ] static dissipative foam
+        was declared on: /applications/esd-solution/
+  [ ] electronics ESD foam
+        was declared on: /applications/esd-solution/
+  [ ] anti-static IXPE foam
+        was declared on: /applications/esd-solution/
+  [ ] PE foam tape
+        was declared on: /applications/foam-tape/
+  [ ] double-sided foam tape
+        was declared on: /applications/foam-tape/
+  [ ] adhesive foam tape
+        was declared on: /applications/foam-tape/
+  [ ] foam tape carrier
+        was declared on: /applications/foam-tape/, /solutions/insulation-thermal/ultra-thin-ixpe-foam/
+  [ ] industrial foam tape
+        was declared on: /applications/foam-tape/
+  [ ] automotive foam tape
+        was declared on: /applications/foam-tape/
+  [ ] foam applications
+        was declared on: /applications/
+  [ ] HVAC insulation foam
+        was declared on: /applications/, /applications/insulation/, / (+1 more)
+  [ ] packaging foam
+        was declared on: /applications/, /applications/packaging-oem/, /
+  [ ] PEB insulation
+        was declared on: /applications/, /applications/peb/
+  [ ] sports foam
+        was declared on: /applications/, /applications/sports/, /solutions/sports-fitness/
+  [ ] AC duct insulation
+        was declared on: /applications/insulation/
+  [ ] air conditioning insulation foam
+        was declared on: /applications/insulation/
+  [ ] HVAC pipe insulation
+        was declared on: /applications/insulation/, /solutions/insulation-thermal/ixpe-foam-tube-for-insulation/
+  [ ] thermal insulation foam for HVAC
+        was declared on: /applications/insulation/
+  [ ] protective packaging foam
+        was declared on: /applications/packaging-oem/
+  [ ] PE foam packaging
+        was declared on: /applications/packaging-oem/
+  [ ] cushioning foam
+        was declared on: /applications/packaging-oem/
+  [ ] die-cut foam packaging
+        was declared on: /applications/packaging-oem/
+  [ ] electronics packaging foam
+        was declared on: /applications/packaging-oem/
+  [ ] pre-engineered building insulation
+        was declared on: /applications/peb/
+  [ ] metal building insulation
+        was declared on: /applications/peb/
+  [ ] metal roof insulation foam
+        was declared on: /applications/peb/
+  [ ] warehouse roof insulation
+        was declared on: /applications/peb/
+  [ ] factory shed insulation
+        was declared on: /applications/peb/
+  [ ] XLPE foam for PEB
+        was declared on: /applications/peb/
+  [ ] sports and leisure foam
+        was declared on: /applications/sports/
+  [ ] XPE sports foam
+        was declared on: /applications/sports/
+  [ ] leisure foam products
+        was declared on: /applications/sports/
+  [ ] shock absorbing sports foam
+        was declared on: /applications/sports/
+  [ ] kids play mat catalogue
+        was declared on: /catalogue/
+  [ ] XPE foam play mat brochure PDF
+        was declared on: /catalogue/
+  [ ] XPE foam supplier contact
+        was declared on: /contact/
+  [ ] foam manufacturer contact India
+        was declared on: /contact/
+  [ ] foam quote request
+        was declared on: /contact/
+  [ ] XLPE foam Sonipat
+        was declared on: /contact/
+  [ ] Paramount Foams catalogue
+        was declared on: /downloads/
+  [ ] XPE foam catalogue
+        was declared on: /downloads/
+  [ ] XLPE foam catalogue PDF
+        was declared on: /downloads/
+  [ ] foam product brochure
+        was declared on: /downloads/
+  [ ] open cell polyolefin foam
+        was declared on: /, /solutions/insulation-thermal/open-cell-foam/
+  [ ] oxide acetate foam
+        was declared on: /, /solutions/, /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] oxide-acetate foam
+        was declared on: /, /solutions/, /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] foam quality standards
+        was declared on: /quality/
+  [ ] foam testing
+        was declared on: /quality/
+  [ ] NABL accredited foam testing
+        was declared on: /quality/
+  [ ] RoHS compliant foam
+        was declared on: /quality/
+  [ ] fire-retardant foam testing
+        was declared on: /quality/
+  [ ] XPE foam products
+        was declared on: /solutions/
+  [ ] XLPE foam products
+        was declared on: /solutions/
+  [ ] foam catalogue India
+        was declared on: /solutions/
+  [ ] thermal insulation foam
+        was declared on: /solutions/insulation-thermal/, /solutions/insulation-thermal/thermal-duct-insulation-foam/, /solutions/insulation-thermal/xpe-foam/
+  [ ] sound insulation foam
+        was declared on: /solutions/insulation-thermal/
+  [ ] XLPE insulation foam
+        was declared on: /solutions/insulation-thermal/
+  [ ] fire-retardant foam
+        was declared on: /solutions/insulation-thermal/
+  [ ] HVAC insulation
+        was declared on: /solutions/insulation-thermal/
+  [ ] cross-linked PE insulation
+        was declared on: /solutions/insulation-thermal/
+  [ ] IXPE foam tube
+        was declared on: /solutions/insulation-thermal/ixpe-foam-tube-for-insulation/
+  [ ] air conditioner pipe insulation foam
+        was declared on: /solutions/insulation-thermal/ixpe-foam-tube-for-insulation/
+  [ ] copper tube insulation
+        was declared on: /solutions/insulation-thermal/ixpe-foam-tube-for-insulation/
+  [ ] corrugated IXPE tube
+        was declared on: /solutions/insulation-thermal/ixpe-foam-tube-for-insulation/
+  [ ] refrigerant pipe insulation
+        was declared on: /solutions/insulation-thermal/ixpe-foam-tube-for-insulation/
+  [ ] AC copper pipe insulation sleeve
+        was declared on: /solutions/insulation-thermal/ixpe-foam-tube-for-insulation/
+  [ ] irradiation cross-linked polyethylene foam
+        was declared on: /solutions/insulation-thermal/ixpe-foam/
+  [ ] electron-beam cross-linked foam
+        was declared on: /solutions/insulation-thermal/ixpe-foam/
+  [ ] IXPE foam sheet
+        was declared on: /solutions/insulation-thermal/ixpe-foam/
+  [ ] IXPE foam roll
+        was declared on: /solutions/insulation-thermal/ixpe-foam/
+  [ ] fine-cell PE foam
+        was declared on: /solutions/insulation-thermal/ixpe-foam/
+  [ ] flooring underlayment foam
+        was declared on: /solutions/insulation-thermal/ixpe-foam/
+  [ ] laminating foam
+        was declared on: /solutions/insulation-thermal/ixpe-foam/
+  [ ] open cell PE foam
+        was declared on: /solutions/insulation-thermal/open-cell-foam/
+  [ ] open-cell polyethylene foam
+        was declared on: /solutions/insulation-thermal/open-cell-foam/
+  [ ] sound absorption foam
+        was declared on: /solutions/insulation-thermal/open-cell-foam/
+  [ ] sound absorbing foam
+        was declared on: /solutions/insulation-thermal/open-cell-foam/
+  [ ] NVH foam
+        was declared on: /solutions/insulation-thermal/open-cell-foam/
+  [ ] open-cell acoustic liner
+        was declared on: /solutions/insulation-thermal/open-cell-foam/
+  [ ] oxide acetate
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] oxide-acetate
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] oxide acetate insulation
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] oxide-acetate insulation
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] oxide acetate insulation foam
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] oxide-acetate insulation foam
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] oxide acetete foam
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] XLPE nitrile rubber foam
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] soft flame-retardant insulation foam
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] Class O insulation foam
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] under-deck roof insulation foam
+        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
+  [ ] pre-formed foam tube
+        was declared on: /solutions/insulation-thermal/pipe-insulation-foam/
+  [ ] chilled water pipe insulation
+        was declared on: /solutions/insulation-thermal/pipe-insulation-foam/
+  [ ] refrigeration pipe insulation
+        was declared on: /solutions/insulation-thermal/pipe-insulation-foam/
+  [ ] hot and cold water pipe insulation
+        was declared on: /solutions/insulation-thermal/pipe-insulation-foam/
+  [ ] closed-cell pipe insulation
+        was declared on: /solutions/insulation-thermal/pipe-insulation-foam/
+  [ ] foil-faced XPE foam
+        was declared on: /solutions/insulation-thermal/thermal-duct-insulation-foam/
+  [ ] aluminium foil foam insulation
+        was declared on: /solutions/insulation-thermal/thermal-duct-insulation-foam/
+  [ ] reflective insulation foam
+        was declared on: /solutions/insulation-thermal/thermal-duct-insulation-foam/
+  [ ] self-adhesive duct insulation
+        was declared on: /solutions/insulation-thermal/thermal-duct-insulation-foam/
+  [ ] thin IXPE film
+        was declared on: /solutions/insulation-thermal/ultra-thin-ixpe-foam/
+  [ ] 0.15mm IXPE foam
+        was declared on: /solutions/insulation-thermal/ultra-thin-ixpe-foam/
+  [ ] thin PE foam sheet
+        was declared on: /solutions/insulation-thermal/ultra-thin-ixpe-foam/
+  [ ] die-cut foam gasket
+        was declared on: /solutions/insulation-thermal/ultra-thin-ixpe-foam/
+  [ ] electronics foam gasket
+        was declared on: /solutions/insulation-thermal/ultra-thin-ixpe-foam/
+  [ ] display and battery foam gasket
+        was declared on: /solutions/insulation-thermal/ultra-thin-ixpe-foam/
+  [ ] XPE foam roll
+        was declared on: /solutions/insulation-thermal/xpe-foam/
+  [ ] acoustic insulation foam
+        was declared on: /solutions/insulation-thermal/xpe-foam/
+  [ ] waterproofing foam
+        was declared on: /solutions/insulation-thermal/xpe-foam/
+  [ ] kids foam mats
+        was declared on: /solutions/kids-education/
+  [ ] educational foam
+        was declared on: /solutions/kids-education/
+  [ ] baby play mat
+        was declared on: /solutions/kids-education/, /solutions/kids-education/play-mat/
+  [ ] kids foam play mat
+        was declared on: /solutions/kids-education/play-mat/
+  [ ] foldable play mat
+        was declared on: /solutions/kids-education/play-mat/
+  [ ] non-toxic play mat
+        was declared on: /solutions/kids-education/play-mat/
+  [ ] BPA-free play mat
+        was declared on: /solutions/kids-education/play-mat/
+  [ ] reversible play mat
+        was declared on: /solutions/kids-education/play-mat/
+  [ ] foam camping mat
+        was declared on: /solutions/sports-fitness/camping-mat/
+  [ ] foldable camping mat
+        was declared on: /solutions/sports-fitness/camping-mat/
+  [ ] IXPE camping mat
+        was declared on: /solutions/sports-fitness/camping-mat/
+  [ ] waterproof camping mat
+        was declared on: /solutions/sports-fitness/camping-mat/
+  [ ] insulated sleeping mat
+        was declared on: /solutions/sports-fitness/camping-mat/
+  [ ] aluminium film camping mat
+        was declared on: /solutions/sports-fitness/camping-mat/
+  [ ] foam floating mat
+        was declared on: /solutions/sports-fitness/floating-mat/
+  [ ] water floating pad
+        was declared on: /solutions/sports-fitness/floating-mat/
+  [ ] XPE floating mat
+        was declared on: /solutions/sports-fitness/floating-mat/
+  [ ] lake floating mat
+        was declared on: /solutions/sports-fitness/floating-mat/
+  [ ] pool floating mat
+        was declared on: /solutions/sports-fitness/floating-mat/
+  [ ] three-layer floating mat
+        was declared on: /solutions/sports-fitness/floating-mat/
+  [ ] fitness foam mats
+        was declared on: /solutions/sports-fitness/
+  [ ] XLPE sports mats
+        was declared on: /solutions/sports-fitness/
+  [ ] thermal pool blanket
+        was declared on: /solutions/sports-fitness/pool-cover/
+  [ ] XPE pool cover
+        was declared on: /solutions/sports-fitness/pool-cover/
+  [ ] swimming pool cover foam
+        was declared on: /solutions/sports-fitness/pool-cover/
+  [ ] solar pool cover
+        was declared on: /solutions/sports-fitness/pool-cover/
+  [ ] insulated pool cover
+        was declared on: /solutions/sports-fitness/pool-cover/
+  [ ] artificial grass shock pad
+        was declared on: /solutions/sports-fitness/shock-pad/
+  [ ] XPE shock pad
+        was declared on: /solutions/sports-fitness/shock-pad/
+  [ ] foam shock pad
+        was declared on: /solutions/sports-fitness/shock-pad/
+  [ ] turf underlay foam
+        was declared on: /solutions/sports-fitness/shock-pad/
+  [ ] sports field shock pad
+        was declared on: /solutions/sports-fitness/shock-pad/
+
+
+==============================================================================
+SECTION 2: TERMS ALREADY PRESENT IN VISIBLE COPY (53)
+==============================================================================
+
+These already appear somewhere readable. Check the term is on the RIGHT
+page: 'declared on' lists where it was targeted, 'found on' lists where the
+words actually appear. Where those disagree, the targeting is misplaced.
+
+  [x] about Paramount Foams
+        found on its own target page(s): /about/
+  [x] AC pipe insulation
+        found on its own target page(s): /applications/insulation/
+  [x] acoustic foam
+        found on its own target page(s): /solutions/insulation-thermal/, /solutions/insulation-thermal/open-cell-foam/
+  [x] ADHINS coatings
+        found on its own target page(s): /about/
+  [x] artificial turf shock pad
+        WARNING: appears on the site, but not on the page that targeted it
+        declared on: /solutions/sports-fitness/shock-pad/
+  [x] BS 476 Part 6 Class 0
+        found on its own target page(s): /quality/
+  [x] BS 476 Part 7 Class 1
+        found on its own target page(s): /quality/
+  [x] camping mat
+        found on its own target page(s): /solutions/sports-fitness/camping-mat/
+  [x] chemically cross-linked polyethylene foam
+        found on its own target page(s): /solutions/insulation-thermal/xpe-foam/
+  [x] closed-cell PE foam
+        found on its own target page(s): /solutions/insulation-thermal/xpe-foam/
+  [x] conductive IXPE foam
+        found on its own target page(s): /applications/esd-solution/
+  [x] contact Paramount Foams
+        found on its own target page(s): /contact/
+  [x] cross-linked polyethylene foam
+        found on its own target page(s): /about/, /applications/automotive/, /applications/construction/, /applications/esd-solution/
+  [x] duct insulation foam
+        found on its own target page(s): /solutions/insulation-thermal/thermal-duct-insulation-foam/
+  [x] ESD foam
+        found on its own target page(s): /applications/esd-solution/
+  [x] fire propagation index
+        found on its own target page(s): /quality/
+  [x] floating mat
+        found on its own target page(s): /solutions/sports-fitness/floating-mat/
+  [x] foam inserts
+        found on its own target page(s): /applications/packaging-oem/
+  [x] foam mats
+        found on its own target page(s): /solutions/sports-fitness/
+  [x] foam pool cover
+        found on its own target page(s): /solutions/sports-fitness/pool-cover/
+  [x] foam tape
+        found on its own target page(s): /applications/foam-tape/, /applications/, /
+  [x] folding play mat brochure
+        found on its own target page(s): /catalogue/
+  [x] glass spandrel insulation
+        found on its own target page(s): /solutions/insulation-thermal/oxide-acetete-foam/
+  [x] HVAC duct wrap
+        found on its own target page(s): /solutions/insulation-thermal/thermal-duct-insulation-foam/
+  [x] Insulogy
+        found on its own target page(s): /about/, /applications/automotive/, /applications/construction/, /applications/foam-tape/
+  [x] Insulogy by Paramount
+        found on its own target page(s): /about/, /applications/automotive/, /applications/construction/, /applications/foam-tape/
+  [x] Insulogy by Paramount XPE/XLPE
+        found on its own target page(s): /solutions/insulation-thermal/xpe-foam/
+  [x] Insulogy thermal insulation
+        found on its own target page(s): /about/
+  [x] Insulogy XPE
+        found on its own target page(s): /about/
+  [x] IXPE foam
+        found on its own target page(s): /, /solutions/, /solutions/insulation-thermal/ixpe-foam/
+  [x] leisure foam
+        WARNING: appears on the site, but not on the page that targeted it
+        declared on: /solutions/sports-fitness/
+  [x] non-toxic foam mats
+        found on its own target page(s): /solutions/kids-education/
+  [x] open cell foam
+        WARNING: appears on the site, but not on the page that targeted it
+        declared on: /solutions/
+  [x] oxide-acetete foam
+        found on its own target page(s): /solutions/insulation-thermal/oxide-acetete-foam/
+  [x] Paramount Foams
+        found on its own target page(s): /about/, /applications/automotive/, /applications/construction/, /applications/esd-solution/
+  [x] Paramount Foams Pvt Ltd
+        found on its own target page(s): /about/, /applications/automotive/, /applications/construction/, /applications/esd-solution/
+  [x] Paramount XPE
+        found on its own target page(s): /about/, /applications/automotive/, /applications/construction/, /applications/foam-tape/
+  [x] PE foam pipe insulation
+        found on its own target page(s): /solutions/insulation-thermal/ixpe-foam-tube-for-insulation/
+  [x] PEB roof insulation
+        found on its own target page(s): /
+  [x] pipe insulation foam
+        found on its own target page(s): /, /solutions/, /solutions/insulation-thermal/pipe-insulation-foam/
+  [x] play mat
+        found on its own target page(s): /solutions/kids-education/, /solutions/kids-education/play-mat/
+  [x] pool cover
+        found on its own target page(s): /solutions/sports-fitness/pool-cover/
+  [x] roof underdeck insulation
+        found on its own target page(s): /applications/peb/
+  [x] shock pad
+        found on its own target page(s): /, /solutions/sports-fitness/shock-pad/
+  [x] surface spread of flame
+        found on its own target page(s): /quality/
+  [x] thermal and duct insulation foam
+        WARNING: appears on the site, but not on the page that targeted it
+        declared on: /
+  [x] ultra thin IXPE foam
+        found on its own target page(s): /, /solutions/insulation-thermal/ultra-thin-ixpe-foam/
+  [x] XLPE foam
+        found on its own target page(s): /, /solutions/insulation-thermal/xpe-foam/
+  [x] XLPE foam sheet
+        WARNING: appears on the site, but not on the page that targeted it
+        declared on: /solutions/insulation-thermal/xpe-foam/
+  [x] XLPE pipe insulation
+        WARNING: appears on the site, but not on the page that targeted it
+        declared on: /solutions/insulation-thermal/pipe-insulation-foam/
+  [x] XPE camping mat
+        found on its own target page(s): /solutions/sports-fitness/camping-mat/
+  [x] XPE foam
+        found on its own target page(s): /, /solutions/insulation-thermal/xpe-foam/
+  [x] XPE play mat
+        found on its own target page(s): /solutions/kids-education/play-mat/
+
+
+==============================================================================
+SECTION 3: WHAT EACH PAGE USED TO DECLARE
+==============================================================================
+
+Use this to rebuild per-page targeting. One primary term per page, plus a
+small number of genuine variants.
+
+------------------------------------------------------------------------------
+/about/   (24 terms)
+------------------------------------------------------------------------------
+  [x] about Paramount Foams
+  [ ] XPE foam company India
+  [ ] foam manufacturing company
+  [x] Insulogy thermal insulation
+  [x] ADHINS coatings
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/automotive/   (27 terms)
+------------------------------------------------------------------------------
+  [ ] automotive foam
+  [ ] automotive NVH foam
+  [ ] car interior foam
+  [ ] headliner foam
+  [ ] automotive insulation foam
+  [ ] cross-linked polyolefin automotive foam
+  [ ] door panel foam
+  [ ] automotive acoustic foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/construction/   (27 terms)
+------------------------------------------------------------------------------
+  [ ] foam for construction
+  [ ] construction insulation foam
+  [ ] building insulation foam
+  [ ] floor underlayment foam
+  [ ] roof insulation foam
+  [ ] XLPE foam for construction
+  [ ] acoustic floor insulation
+  [ ] floating floor insulation
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/esd-solution/   (26 terms)
+------------------------------------------------------------------------------
+  [x] ESD foam
+  [ ] anti-static foam
+  [x] conductive IXPE foam
+  [ ] ESD packaging foam
+  [ ] static dissipative foam
+  [ ] electronics ESD foam
+  [ ] anti-static IXPE foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/foam-tape/   (26 terms)
+------------------------------------------------------------------------------
+  [x] foam tape
+  [ ] PE foam tape
+  [ ] double-sided foam tape
+  [ ] adhesive foam tape
+  [ ] foam tape carrier
+  [ ] industrial foam tape
+  [ ] automotive foam tape
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/   (28 terms)
+------------------------------------------------------------------------------
+  [ ] foam applications
+  [ ] construction insulation foam
+  [ ] automotive foam
+  [ ] HVAC insulation foam
+  [x] foam tape
+  [x] ESD foam
+  [ ] packaging foam
+  [ ] PEB insulation
+  [ ] sports foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/insulation/   (26 terms)
+------------------------------------------------------------------------------
+  [ ] HVAC insulation foam
+  [ ] AC duct insulation
+  [ ] air conditioning insulation foam
+  [ ] HVAC pipe insulation
+  [x] duct insulation foam
+  [ ] thermal insulation foam for HVAC
+  [x] AC pipe insulation
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/packaging-oem/   (26 terms)
+------------------------------------------------------------------------------
+  [ ] packaging foam
+  [ ] protective packaging foam
+  [x] foam inserts
+  [ ] PE foam packaging
+  [ ] cushioning foam
+  [ ] die-cut foam packaging
+  [ ] electronics packaging foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/peb/   (27 terms)
+------------------------------------------------------------------------------
+  [ ] PEB insulation
+  [ ] pre-engineered building insulation
+  [ ] metal building insulation
+  [ ] metal roof insulation foam
+  [x] roof underdeck insulation
+  [ ] warehouse roof insulation
+  [ ] factory shed insulation
+  [ ] XLPE foam for PEB
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/applications/sports/   (25 terms)
+------------------------------------------------------------------------------
+  [ ] sports foam
+  [ ] sports and leisure foam
+  [ ] XPE sports foam
+  [x] foam mats
+  [ ] leisure foam products
+  [ ] shock absorbing sports foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/catalogue/   (22 terms)
+------------------------------------------------------------------------------
+  [x] folding play mat brochure
+  [ ] kids play mat catalogue
+  [ ] XPE foam play mat brochure PDF
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/contact/   (24 terms)
+------------------------------------------------------------------------------
+  [x] contact Paramount Foams
+  [ ] XPE foam supplier contact
+  [ ] foam manufacturer contact India
+  [ ] foam quote request
+  [ ] XLPE foam Sonipat
+  [ ] foam manufacturer Delhi
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/downloads/   (23 terms)
+------------------------------------------------------------------------------
+  [ ] Paramount Foams catalogue
+  [ ] XPE foam catalogue
+  [ ] XLPE foam catalogue PDF
+  [ ] foam product brochure
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/   (39 terms)
+------------------------------------------------------------------------------
+  [x] XPE foam
+  [x] XLPE foam
+  [x] IXPE foam
+  [x] ultra thin IXPE foam
+  [x] thermal and duct insulation foam
+  [x] pipe insulation foam
+  [ ] open cell polyolefin foam
+  [ ] oxide acetate foam
+  [ ] oxide-acetate foam
+  [x] camping mat
+  [x] floating mat
+  [x] shock pad
+  [x] pool cover
+  [x] play mat
+  [x] foam tape
+  [x] ESD foam
+  [ ] packaging foam
+  [ ] HVAC insulation foam
+  [x] PEB roof insulation
+  [ ] automotive NVH foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/quality/   (28 terms)
+------------------------------------------------------------------------------
+  [ ] foam quality standards
+  [ ] foam testing
+  [ ] NABL accredited foam testing
+  [ ] RoHS compliant foam
+  [x] BS 476 Part 6 Class 0
+  [x] BS 476 Part 7 Class 1
+  [x] fire propagation index
+  [x] surface spread of flame
+  [ ] fire-retardant foam testing
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/   (28 terms)
+------------------------------------------------------------------------------
+  [ ] XPE foam products
+  [ ] XLPE foam products
+  [x] IXPE foam
+  [x] pipe insulation foam
+  [x] duct insulation foam
+  [ ] oxide acetate foam
+  [ ] oxide-acetate foam
+  [x] open cell foam
+  [ ] foam catalogue India
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/   (26 terms)
+------------------------------------------------------------------------------
+  [ ] thermal insulation foam
+  [ ] sound insulation foam
+  [x] acoustic foam
+  [ ] XLPE insulation foam
+  [ ] fire-retardant foam
+  [ ] HVAC insulation
+  [ ] cross-linked PE insulation
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/ixpe-foam-tube-for-insulation/   (28 terms)
+------------------------------------------------------------------------------
+  [ ] IXPE foam tube
+  [x] AC pipe insulation
+  [ ] air conditioner pipe insulation foam
+  [ ] HVAC pipe insulation
+  [ ] copper tube insulation
+  [x] PE foam pipe insulation
+  [ ] corrugated IXPE tube
+  [ ] refrigerant pipe insulation
+  [ ] AC copper pipe insulation sleeve
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/ixpe-foam/   (27 terms)
+------------------------------------------------------------------------------
+  [x] IXPE foam
+  [ ] irradiation cross-linked polyethylene foam
+  [ ] electron-beam cross-linked foam
+  [ ] IXPE foam sheet
+  [ ] IXPE foam roll
+  [ ] fine-cell PE foam
+  [ ] flooring underlayment foam
+  [ ] laminating foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/open-cell-foam/   (27 terms)
+------------------------------------------------------------------------------
+  [ ] open cell polyolefin foam
+  [ ] open cell PE foam
+  [ ] open-cell polyethylene foam
+  [x] acoustic foam
+  [ ] sound absorption foam
+  [ ] sound absorbing foam
+  [ ] NVH foam
+  [ ] open-cell acoustic liner
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/oxide-acetete-foam/   (34 terms)
+------------------------------------------------------------------------------
+  [ ] oxide acetate foam
+  [ ] oxide-acetate foam
+  [ ] oxide acetate
+  [ ] oxide-acetate
+  [ ] oxide acetate insulation
+  [ ] oxide-acetate insulation
+  [ ] oxide acetate insulation foam
+  [ ] oxide-acetate insulation foam
+  [ ] oxide acetete foam
+  [x] oxide-acetete foam
+  [ ] XLPE nitrile rubber foam
+  [ ] soft flame-retardant insulation foam
+  [ ] Class O insulation foam
+  [x] glass spandrel insulation
+  [ ] under-deck roof insulation foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/pipe-insulation-foam/   (26 terms)
+------------------------------------------------------------------------------
+  [x] pipe insulation foam
+  [x] XLPE pipe insulation
+  [ ] pre-formed foam tube
+  [ ] chilled water pipe insulation
+  [ ] refrigeration pipe insulation
+  [ ] hot and cold water pipe insulation
+  [ ] closed-cell pipe insulation
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/thermal-duct-insulation-foam/   (27 terms)
+------------------------------------------------------------------------------
+  [ ] thermal insulation foam
+  [x] duct insulation foam
+  [ ] foil-faced XPE foam
+  [ ] aluminium foil foam insulation
+  [x] HVAC duct wrap
+  [ ] reflective insulation foam
+  [ ] roof insulation foam
+  [ ] self-adhesive duct insulation
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/ultra-thin-ixpe-foam/   (27 terms)
+------------------------------------------------------------------------------
+  [x] ultra thin IXPE foam
+  [ ] thin IXPE film
+  [ ] 0.15mm IXPE foam
+  [ ] thin PE foam sheet
+  [ ] foam tape carrier
+  [ ] die-cut foam gasket
+  [ ] electronics foam gasket
+  [ ] display and battery foam gasket
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/insulation-thermal/xpe-foam/   (30 terms)
+------------------------------------------------------------------------------
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Insulogy by Paramount XPE/XLPE
+  [x] XPE foam
+  [x] XLPE foam
+  [x] closed-cell PE foam
+  [x] chemically cross-linked polyethylene foam
+  [ ] XPE foam roll
+  [x] XLPE foam sheet
+  [ ] thermal insulation foam
+  [ ] acoustic insulation foam
+  [ ] waterproofing foam
+  [ ] HVAC insulation foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/kids-education/   (24 terms)
+------------------------------------------------------------------------------
+  [ ] kids foam mats
+  [x] play mat
+  [ ] educational foam
+  [x] non-toxic foam mats
+  [ ] baby play mat
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/kids-education/play-mat/   (27 terms)
+------------------------------------------------------------------------------
+  [x] play mat
+  [ ] baby play mat
+  [ ] kids foam play mat
+  [x] XPE play mat
+  [ ] foldable play mat
+  [ ] non-toxic play mat
+  [ ] BPA-free play mat
+  [ ] reversible play mat
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/sports-fitness/camping-mat/   (27 terms)
+------------------------------------------------------------------------------
+  [x] camping mat
+  [ ] foam camping mat
+  [ ] foldable camping mat
+  [ ] IXPE camping mat
+  [x] XPE camping mat
+  [ ] waterproof camping mat
+  [ ] insulated sleeping mat
+  [ ] aluminium film camping mat
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/sports-fitness/floating-mat/   (26 terms)
+------------------------------------------------------------------------------
+  [x] floating mat
+  [ ] foam floating mat
+  [ ] water floating pad
+  [ ] XPE floating mat
+  [ ] lake floating mat
+  [ ] pool floating mat
+  [ ] three-layer floating mat
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/sports-fitness/   (24 terms)
+------------------------------------------------------------------------------
+  [ ] sports foam
+  [ ] fitness foam mats
+  [ ] XLPE sports mats
+  [x] foam mats
+  [x] leisure foam
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/sports-fitness/pool-cover/   (26 terms)
+------------------------------------------------------------------------------
+  [x] pool cover
+  [x] foam pool cover
+  [ ] thermal pool blanket
+  [ ] XPE pool cover
+  [ ] swimming pool cover foam
+  [ ] solar pool cover
+  [ ] insulated pool cover
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+------------------------------------------------------------------------------
+/solutions/sports-fitness/shock-pad/   (26 terms)
+------------------------------------------------------------------------------
+  [x] shock pad
+  [x] artificial turf shock pad
+  [ ] artificial grass shock pad
+  [ ] XPE shock pad
+  [ ] foam shock pad
+  [ ] turf underlay foam
+  [ ] sports field shock pad
+  [x] Insulogy
+  [ ] Insulogy foam
+  [ ] Insulogy insulation
+  [x] Insulogy by Paramount
+  [x] Insulogy XPE
+  [ ] Insulogy XLPE
+  [x] Paramount Foams
+  [x] Paramount Foams Pvt Ltd
+  [ ] Paramount Insulation
+  [x] Paramount XPE
+  [ ] Paramount XLPE
+  [ ] Paramount foam manufacturer
+  [ ] XLPE foam manufacturer India
+  [ ] XPE foam manufacturer India
+  [x] cross-linked polyethylene foam
+  [ ] foam manufacturer India
+  [ ] foam manufacturer Delhi
+  [ ] foam manufacturer Sonipat
+  [ ] made in India foam
+
+
+==============================================================================
+NOTE ON THE OXIDE FOAM PRODUCT
+==============================================================================
+
+Terms containing 'oxide acetate' or 'oxide-acetate' appear in the lists
+above because they were in the tag. They are recorded here for completeness
+only. That spelling is a copyrighted name the company cannot use, which is
+why the product is written throughout as 'Oxide-Acetete'. Do NOT move those
+terms into visible page copy. See the comment in src/data/products.ts.
+

@@ -6,18 +6,23 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
 import { qualityStandards, processSteps } from '@/data/quality';
 import { ShieldCheck, FlaskConical, CheckCircle2 } from 'lucide-react';
-import { BRAND_KEYWORDS, buildKeywords } from '@/lib/site';
+import { pageMetadata, SITE_NAME } from '@/lib/site';
 
 // Certificates section is currently hidden; restore the `certificates` array,
 // the `Award` import, and the commented JSX in QualityPage when real images are ready.
 
+const TITLE = 'Quality & Testing';
+const DESCRIPTION =
+  'Paramount Foams quality standards: RoHS 2015/863 PASS, BS 476 Part 6 Class 0, BS 476 Part 7 Class 1. NABL-accredited third-party test reports.';
+
 export const metadata: Metadata = {
-  title: 'Quality & Testing',
-  description: 'Paramount Foams quality standards: RoHS 2015/863 PASS, BS 476 Part 6 Class 0, BS 476 Part 7 Class 1. NABL-accredited third-party test reports.',
-  keywords: buildKeywords(
-    ['foam quality standards', 'foam testing', 'NABL accredited foam testing', 'RoHS compliant foam', 'BS 476 Part 6 Class 0', 'BS 476 Part 7 Class 1', 'fire propagation index', 'surface spread of flame', 'fire-retardant foam testing'],
-    BRAND_KEYWORDS,
-  ),
+  title: TITLE,
+  description: DESCRIPTION,
+  ...pageMetadata({
+    path: '/quality',
+    title: `${TITLE} | ${SITE_NAME}`,
+    description: DESCRIPTION,
+  }),
 };
 
 export default function QualityPage() {

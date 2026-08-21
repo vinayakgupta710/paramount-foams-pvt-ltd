@@ -6,6 +6,28 @@ export const products: Product[] = [
     id: 'p201',
     name: 'Insulogy by Paramount XPE/XLPE',
     slug: 'xpe-foam',
+    faqs: [
+      {
+        question: 'What is the difference between XPE and XLPE foam?',
+        answer:
+          'They are the same material described two ways. XLPE is the general name for cross-linked polyethylene foam, and XPE is the chemically cross-linked route to it, where a cross-linking agent and a foaming agent are extruded and foamed continuously at high temperature. IXPE is the alternative route, cross-linked by electron beam instead of chemistry, which gives a finer cell and lets us go much thinner.',
+      },
+      {
+        question: 'What density should I specify for my application?',
+        answer:
+          'Our XPE runs from 25 to 120 kg/m3, set by the foaming ratio. Lower densities around 28 to 33 kg/m3 give the softest hand and the best thermal numbers, down to 0.034 W/m.K, which suits duct wrap and under-deck insulation. Higher densities from 100 to 125 kg/m3 give tensile strength above 0.9 MPa and Shore hardness in the 50 to 60 range, which is what gasketing and structural cushioning need. Send us the duty and we will recommend the ratio.',
+      },
+      {
+        question: 'What thickness and width can you supply?',
+        answer:
+          'Single layer runs 2 to 12 mm, and laminating takes that up to 100 mm. Maximum width is 1600 mm. Anything wider than a single web is produced as a laminated build-up.',
+      },
+      {
+        question: 'Do you supply flame-retardant, ESD, or antibacterial grades?',
+        answer:
+          'Yes. Conductive, ESD, antibacterial, flame-retardant, and UV-resistant variants are all available on the same base foam. Tell us which standard you are being held to and we will quote the matching grade.',
+      },
+    ],
     category: 'insulation-thermal',
     shortDescription:
       'Closed-cell chemically cross-linked polyethylene foam (XPE) engineered for thermal insulation, waterproofing, and sound control across HVAC, automotive, building and construction, and sports and leisure.',
@@ -81,6 +103,28 @@ export const products: Product[] = [
     id: 'p102',
     name: 'XPE/XLPE Foam Tube for Insulation',
     slug: 'ixpe-foam-tube-for-insulation',
+    faqs: [
+      {
+        question: 'What insulation thickness is available on the foam tube?',
+        answer:
+          '3 mm to 35 mm, in lengths from 2 m and cut to whatever the job requires.',
+      },
+      {
+        question: 'What facings can the tube be supplied with?',
+        answer:
+          'XPE/XLPE foam laminated with a UV barrier film, metallised film, aluminium foil, or Alupet. The facing is chosen by where the run sits: foil for radiant heat and vapour, UV barrier film for exposed outdoor runs.',
+      },
+      {
+        question: 'Does it meet fire safety requirements for building services?',
+        answer:
+          'Yes. Class 1 surface spread of flame to BS 476 Part 7 and Class O fire propagation to BS 476 Part 6, with an oxygen index of 27.7 percent to ASTM D 2863. It is RoHS compliant and contains zero CFCs and HCFCs.',
+      },
+      {
+        question: 'How well does it resist condensation?',
+        answer:
+          'Water vapour resistance factor is 12805, which is high enough for chilled water and refrigerant lines where stopping vapour drive is the whole point. Thermal conductivity is 0.0314 W/m.K at 23 degrees C.',
+      },
+    ],
     category: 'insulation-thermal',
     shortDescription:
       'Flexible closed-cell PE foam pipe insulation with a corrugated XPE/XLPE outer skin, engineered for AC, HVAC, and industrial water lines.',
@@ -134,6 +178,28 @@ export const products: Product[] = [
     id: 'p202',
     name: 'IXPE Foam',
     slug: 'ixpe-foam',
+    faqs: [
+      {
+        question: 'How thin can IXPE foam be made?',
+        answer:
+          'Down to 0.15 mm single layer. Electron-beam cross-linking produces a much finer, more uniform cell than the chemical route, which is what makes that thickness possible while keeping the sheet die-cuttable and dimensionally stable.',
+      },
+      {
+        question: 'What is the widest roll you produce?',
+        answer:
+          '600 to 2400 mm. The wide end matters for automotive headliners and large-format laminating, where a seam in the middle of the part is not acceptable.',
+      },
+      {
+        question: 'What service temperature does IXPE tolerate?',
+        answer:
+          'Standard grades run -40 to 80 degrees C. Special grades extend to 120 degrees C. Confirm the peak temperature with us before specifying, since the top of that window depends on the grade and on how long the exposure lasts.',
+      },
+      {
+        question: 'Why choose IXPE over chemically cross-linked XPE?',
+        answer:
+          'Choose IXPE when you need thin gauge, a fine surface finish, tight thickness tolerance, or a wide roll. Choose XPE when you need thick sections, the widest density range, or the lowest cost per square metre. For most thermal insulation work XPE is the right answer; for automotive interiors and precision die-cut parts, IXPE usually is.',
+      },
+    ],
     category: 'insulation-thermal',
     shortDescription:
       'Electron-beam cross-linked polyethylene foam engineered for a finer cell structure and smoother surface than chemically cross-linked grades.',
@@ -179,6 +245,23 @@ export const products: Product[] = [
     id: 'p203',
     name: 'Ultra Thin IXPE Foam',
     slug: 'ultra-thin-ixpe-foam',
+    faqs: [
+      {
+        question: 'How thin is ultra thin IXPE foam?',
+        answer:
+          '0.8 to 3 mm, at densities from 25 to 200 kg/m3 and foaming ratios of 5 to 35. Maximum width is 1500 mm.',
+      },
+      {
+        question: 'What is it typically used for?',
+        answer:
+          'Applications where a conventional foam is simply too thick to fit: adhesive tape carriers, thin gaskets, display and electronics cushioning, automotive trim, and laminating onto fabric or film where the foam must add cushioning without adding bulk.',
+      },
+      {
+        question: 'Can it be laminated or die-cut?',
+        answer:
+          'Yes. The fine, uniform closed-cell structure from electron-beam cross-linking is what makes clean die-cutting possible at this gauge, and the sheet laminates to films, foils, and fabrics.',
+      },
+    ],
     category: 'insulation-thermal',
     shortDescription:
       'IXPE film is engineered for adhesive tapes, consumer electronics, and medical converting.',
@@ -244,6 +327,28 @@ export const products: Product[] = [
     id: 'p204',
     name: 'Roof Thermal Insulation/PEB Roof Insulation',
     slug: 'thermal-duct-insulation-foam',
+    faqs: [
+      {
+        question: 'How much heat does foil-faced roof insulation actually reflect?',
+        answer:
+          'The aluminium foil facing reflects up to 95 percent of radiant heat. On a PEB or metal roof, radiant gain through the deck is the dominant load, which is why a reflective facing does more here than added thickness alone.',
+      },
+      {
+        question: 'What thickness should I specify for a PEB roof?',
+        answer:
+          'Single layer runs 3 to 12 mm and laminated build-ups go to 100 mm. For most industrial sheds a 6 to 10 mm foil-faced sheet under the deck handles both the radiant load and the condensation risk. Send us the roof build-up and climate zone and we will size it.',
+      },
+      {
+        question: 'Does it stop condensation on the underside of the roof?',
+        answer:
+          'That is one of its main jobs. The closed-cell core plus the foil facing forms a vapour barrier, so warm moist air inside the building does not reach the cold metal deck and drip back down.',
+      },
+      {
+        question: 'What facings are available?',
+        answer:
+          'Aluminium foil, Alupet, and Metpet, over an XPE/XLPE core at 25 +/- 3 kg/m3. Colours are grey, black, white, or customised, in widths to 1500 mm.',
+      },
+    ],
     category: 'insulation-thermal',
     shortDescription:
       'Foil-faced XPE or IXPE foam engineered for building thermal insulation and HVAC duct wrapping, with self-adhesive variants for sheet-metal ductwork.',
@@ -295,6 +400,28 @@ export const products: Product[] = [
     id: 'p205',
     name: 'Pipe Insulation Foam',
     slug: 'pipe-insulation-foam',
+    faqs: [
+      {
+        question: 'What pipe sizes do you cover?',
+        answer:
+          'Internal diameters from 6.3 to 88.9 mm, with wall thicknesses of 10, 15, 20, 25, 30, 35, 40, and 50 mm. Lengths are cut to requirement.',
+      },
+      {
+        question: 'Do I need the aluminium foil jacket?',
+        answer:
+          'Specify it for exposed runs, outdoor runs, and anywhere the insulation needs mechanical or UV protection. Concealed indoor runs generally do not need it. The jacket also adds a radiant barrier and improves the vapour seal.',
+      },
+      {
+        question: 'Is it suitable for chilled water lines?',
+        answer:
+          'Yes. The closed-cell structure resists moisture ingress, which is the failure mode that destroys open-cell insulation on cold lines. Working range is -40 to 80 degrees C.',
+      },
+      {
+        question: 'What fire ratings are available?',
+        answer:
+          'Class A and Class B grades are both produced. Tell us which standard the project is being certified against and we will supply the matching grade with test documentation.',
+      },
+    ],
     category: 'insulation-thermal',
     shortDescription:
       'Pre-formed XLPE foam tubes engineered for refrigeration, air-conditioning, and hot and cold water piping.',
@@ -340,11 +467,28 @@ export const products: Product[] = [
     id: 'p206',
     name: 'Open Cell Acoustic Foam',
     slug: 'open-cell-foam',
+    faqs: [
+      {
+        question: 'How does open cell acoustic foam differ from your closed-cell grades?',
+        answer:
+          'Closed-cell foam reflects sound and blocks heat and water. Open cell foam does the opposite with sound: the interconnected pores let sound energy in and dissipate it. Use closed cell to keep noise out of a space, and open cell to stop a space from reverberating.',
+      },
+      {
+        question: 'What sound absorption can I expect?',
+        answer:
+          'NRC 0.5 at 10 mm thickness, across a broad frequency range. Thicker sections absorb more, particularly at lower frequencies.',
+      },
+      {
+        question: 'Where is it normally installed?',
+        answer:
+          'HVAC plenums, high-speed train interiors, and electronic enclosures are the common ones, anywhere an acoustic liner has to be lightweight, laminatable, and die-cuttable. It is flame retardant to UL HF-1 and passes aging tests.',
+      },
+    ],
     category: 'insulation-thermal',
     shortDescription:
       'Lightweight open-cell acoustic foam engineered for sound absorption and NVH control in HVAC, transit, and electronics.',
     description:
-      'Open cell acoustic foam is a oxide-acetete with an interconnected cell structure that traps and dissipates sound energy. Unlike closed-cell foams that reflect sound, the porous network absorbs it across a broad frequency range, which makes this grade the preferred acoustic liner in HVAC plenums, high-speed train interiors, and electronic enclosures. It is lightweight, eco-friendly, chemical-corrosion resistant, low in thermal conductivity, laminatable, and die-cuttable.',
+      'Open cell acoustic foam is an oxide-acetete foam with an interconnected cell structure that traps and dissipates sound energy. Unlike closed-cell foams that reflect sound, the porous network absorbs it across a broad frequency range, which makes this grade the preferred acoustic liner in HVAC plenums, high-speed train interiors, and electronic enclosures. It is lightweight, eco-friendly, chemical-corrosion resistant, low in thermal conductivity, laminatable, and die-cuttable.',
     specs: [
       { label: 'Material', value: 'Open Cell Oxide-Acetete Foam' },
       { label: 'Density', value: '30 ~ 40 kg/m³' },
@@ -386,6 +530,28 @@ export const products: Product[] = [
     id: 'p207',
     name: 'Oxide-Acetete Foam',
     slug: 'oxide-acetete-foam',
+    faqs: [
+      {
+        question: 'What is oxide-acetete foam made from?',
+        answer:
+          'A blend that combines the mechanical strength of XLPE with the softness of nitrile rubber. The result is a closed-cell foam that is noticeably softer and more flexible than standard XPE while still working as both a thermal and an acoustic barrier.',
+      },
+      {
+        question: 'What fire ratings does it carry?',
+        answer:
+          'Class 1 surface spread of flame to BS 476 Part 7, Class O fire propagation to BS 476 Part 6, and a passed smoke and toxicity index under IMO MSC 307(88), which is the marine standard. That combination is what gets it onto projects with strict fire specifications.',
+      },
+      {
+        question: 'Can it be used outdoors or in humid environments?',
+        answer:
+          'Yes. Bare foam is UV resistant, water absorption is negligible, and it tests negative for fungal growth to ASTM G-21, bacterial growth to ASTM G-22, and mould growth to IS 3144:1992.',
+      },
+      {
+        question: 'What are the typical applications?',
+        answer:
+          'Hot and cold chilled water piping, HVAC ducting, glass spandrel insulation, and under-deck RCC and metallic roofing. Service window is -40 to +120 degrees C at 30 to 40 kg/m3, with thermal conductivity of 0.034 W/m.K at 23 degrees C.',
+      },
+    ],
     category: 'insulation-thermal',
     shortDescription:
       'Soft, flame-retardant insulation foam blending the mechanical strength of XLPE with the softness of nitrile rubber, for hot and chilled water piping, HVAC ducting, glass spandrel, and under-deck roofing.',
@@ -419,10 +585,11 @@ export const products: Product[] = [
       'CFC and HCFC free, RoHS compliant',
     ],
     applicationSlugs: ['insulation', 'construction'],
-    // The unhyphenated term "oxide acetate" is a copyrighted name, so the
-    // visible copy uses the hyphenated "oxide-acetate". For search we cover
-    // BOTH the hyphenated and unhyphenated spellings (plus the "acetete"
-    // variant used in the product name) so buyers find us either way.
+    // "Oxide acetate" is a copyrighted name that we cannot use in our own
+    // copy, so the product name, the visible text, and the URL slug all use
+    // the deliberate "acetete" variant. This is intentional: do not "correct"
+    // it. Keywords still cover the hyphenated and unhyphenated spellings so
+    // buyers searching the term they know can still find the page.
     keywords: [
       'oxide acetate foam',
       'oxide-acetate foam',
@@ -440,7 +607,7 @@ export const products: Product[] = [
       'glass spandrel insulation',
       'under-deck roof insulation foam',
     ],
-    image: '/foams/oxide-acetota-foam/oxide-acetate-duct-and-pipe-insulation-sheet.jpg',
+    image: '/foams/oxide-acetota-foam/oxide-acetete-duct-and-pipe-insulation-sheet.jpg',
     gallery: [
       '/foams/oxide-acetota-foam/acco-isolate-insulation-sheet.jpg',
     ],
@@ -451,6 +618,28 @@ export const products: Product[] = [
     id: 'p103',
     name: 'XPE Camping Mat',
     slug: 'camping-mat',
+    faqs: [
+      {
+        question: 'How compact does the camping mat pack down?',
+        answer:
+          'From 183 x 56 x 1.8 cm expanded to 56 x 14 x 14 cm folded, at 420 g. It folds in a concertina rather than rolling, so it packs flat against a pack rather than as a cylinder.',
+      },
+      {
+        question: 'How cold can it be used in?',
+        answer:
+          'It retains its physical properties down to -50 degrees C. The closed-cell foam does not absorb ground moisture, which is what actually keeps you warm: a wet mat conducts heat away no matter how thick it is.',
+      },
+      {
+        question: 'What does the aluminium film backing do?',
+        answer:
+          'It reflects body heat back up rather than letting it sink into the ground, and it adds a moisture barrier on the ground-facing side.',
+      },
+      {
+        question: 'Do you supply these for private label or bulk export?',
+        answer:
+          'Yes. Colours are customisable including two-tone designs, and we supply on a B2B and OEM basis. Contact us with your volumes and specification.',
+      },
+    ],
     category: 'sports-fitness',
     shortDescription:
       'Foldable IXPE/XPE foam mat with aluminium film backing: lightweight, waterproof, and thermally insulating for outdoor use.',
@@ -506,6 +695,28 @@ export const products: Product[] = [
     id: 'p104',
     name: 'Floating Mat',
     slug: 'floating-mat',
+    faqs: [
+      {
+        question: 'What sizes does the floating mat come in?',
+        answer:
+          'Single and small formats from 1.8 x 0.6 m up to 2.6 x 0.9 m, and multi-person formats from 2.2 x 1.8 m up to 5.5 x 1.8 m. Thickness is 3.3 cm throughout.',
+      },
+      {
+        question: 'Will it tear or delaminate in use?',
+        answer:
+          'It is built as a three-layer tear-proof XPE construction rather than a single foam slab, which is what stops the surface splitting under repeated boarding and dragging.',
+      },
+      {
+        question: 'What certifications does it hold?',
+        answer:
+          'SGS, CE, and REACH.',
+      },
+      {
+        question: 'What is included with the mat?',
+        answer:
+          'Storage straps and a 3 m anchor rope.',
+      },
+    ],
     category: 'sports-fitness',
     shortDescription:
       'Three-layer ECO XPE foam water flotation pad with rolling pillow, anchor rope, and tear-proof construction.',
@@ -554,6 +765,23 @@ export const products: Product[] = [
     id: 'p105',
     name: 'Shock Pad',
     slug: 'shock-pad',
+    faqs: [
+      {
+        question: 'What does a shock pad do under artificial turf?',
+        answer:
+          'It provides the controlled energy return and impact attenuation the surface needs, so the turf carpet itself does not have to. Because it is a separate closed-cell XPE layer, it stays in place when the carpet is replaced.',
+      },
+      {
+        question: 'Can it be reused when the turf is replaced?',
+        answer:
+          'Yes, and that is a large part of its value. Service life extends across multiple carpet replacements, so the pad is amortised over several turf cycles rather than one.',
+      },
+      {
+        question: 'How long does installation take?',
+        answer:
+          'A standard field is typically laid in about a day. Sizing is customised to the field dimensions before it ships, so there is minimal cutting on site.',
+      },
+    ],
     category: 'sports-fitness',
     shortDescription:
       'Closed-cell chemically cross-linked XPE foam underlay for artificial turf: shock absorption, drainage, and long service life.',
@@ -593,6 +821,23 @@ export const products: Product[] = [
     id: 'p106',
     name: 'Pool Cover',
     slug: 'pool-cover',
+    faqs: [
+      {
+        question: 'How does a foam pool cover reduce running costs?',
+        answer:
+          'Most of a heated pool\'s losses are evaporation from the surface. A closed-cell XPE cover with a thermal conductivity of 0.040 W/m.K stops evaporation overnight, which cuts both heating energy and water and chemical top-up.',
+      },
+      {
+        question: 'What thickness and roll size do you supply?',
+        answer:
+          '3 mm or 7 mm, 1.5 m wide, in standard 100 m rolls. The foam is bonded to a PE coated fabric for durability and handling.',
+      },
+      {
+        question: 'What temperature range does it tolerate?',
+        answer:
+          '-20 to +40 degrees C, in blue, black, or a customised colour.',
+      },
+    ],
     category: 'sports-fitness',
     shortDescription:
       'Three-layer XPE foam thermal blanket for swimming pools: reduces evaporation, retains heat, and blocks UV.',
@@ -642,6 +887,28 @@ export const products: Product[] = [
     id: 'p107',
     name: 'XPE Play Mat',
     slug: 'play-mat',
+    faqs: [
+      {
+        question: 'Is the play mat safe for babies and toddlers?',
+        answer:
+          'It is odourless, non-toxic, and BPA free. The XPE foam is closed cell, so spills sit on the surface and wipe off rather than soaking in and harbouring anything.',
+      },
+      {
+        question: 'What sizes and thickness are available?',
+        answer:
+          '120 x 150 cm, 150 x 180 cm, and 150 x 200 cm, at 6 mm thick, in premium XPE foam with a PE film backing.',
+      },
+      {
+        question: 'How easily does it store?',
+        answer:
+          'It folds flat in about three seconds and stands against a wall or slides under furniture, which is the practical difference against a roll-up mat that has to be fought back into shape.',
+      },
+      {
+        question: 'Do you supply play mats wholesale?',
+        answer:
+          'Yes, on a B2B and OEM basis, with customisable printing and colours. See the folding mat brochure or contact us with your volumes.',
+      },
+    ],
     category: 'kids-education',
     shortDescription:
       'Foldable XPE foam play mat for babies and children: reversible cartoon prints, waterproof, tear-resistant, and BPA-free.',

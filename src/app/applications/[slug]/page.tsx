@@ -11,7 +11,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
 import { getApplicationBySlug, applications } from '@/data/applications';
 import { getProductsBySlugs } from '@/data/products';
-import { SITE_URL, SITE_NAME, BRAND_KEYWORDS, buildKeywords } from '@/lib/site';
+import { SITE_URL, SITE_NAME, pageMetadata } from '@/lib/site';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -28,19 +28,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: app.name,
     description: app.description,
-    keywords: buildKeywords(app.keywords, BRAND_KEYWORDS),
-    alternates: { canonical: `/applications/${app.slug}` },
-    openGraph: {
+    ...pageMetadata({
+      path: `/applications/${app.slug}`,
       title: `${app.name} | ${SITE_NAME}`,
       description: app.description,
-      images: [{ url: app.image, alt: app.name }],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: `${app.name} | ${SITE_NAME}`,
-      description: app.description,
-      images: [app.image],
-    },
+      image: { url: app.image, alt: app.name },
+    }),
   };
 }
 
@@ -84,7 +77,9 @@ export default async function ApplicationDetailPage({ params }: Props) {
       <section className="bg-white py-12">
         <Container size="content">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-            <ScrollReveal>
+            {/* Above the fold: LCP candidate, so it must paint without waiting
+                for hydration. */}
+            <ScrollReveal immediate>
               <ProductGallery
                 image={app.image}
                 gallery={app.gallery}
@@ -92,7 +87,7 @@ export default async function ApplicationDetailPage({ params }: Props) {
               />
             </ScrollReveal>
 
-            <ScrollReveal delay={0.1}>
+            <ScrollReveal immediate>
               <div>
                 <Badge variant="primary" className="mb-4">Application</Badge>
                 <h1 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-4">

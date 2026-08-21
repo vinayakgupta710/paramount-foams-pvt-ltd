@@ -16,7 +16,7 @@ import { getCategoryBySlug, categories } from '@/data/categories';
 import { getApplicationBySlug } from '@/data/applications';
 import { products } from '@/data/products';
 import { CategorySlug } from '@/types';
-import { SITE_URL, SITE_NAME, BRAND_KEYWORDS, buildKeywords } from '@/lib/site';
+import { SITE_URL, SITE_NAME, pageMetadata } from '@/lib/site';
 
 interface Props {
   params: Promise<{ category: string; slug: string }>;
@@ -33,19 +33,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: product.name,
     description: product.shortDescription,
-    keywords: buildKeywords(product.keywords, BRAND_KEYWORDS),
-    alternates: { canonical: `/solutions/${product.category}/${product.slug}` },
-    openGraph: {
+    ...pageMetadata({
+      path: `/solutions/${product.category}/${product.slug}`,
       title: `${product.name} | ${SITE_NAME}`,
       description: product.shortDescription,
-      images: [{ url: product.image, alt: product.name }],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: `${product.name} | ${SITE_NAME}`,
-      description: product.shortDescription,
-      images: [product.image],
-    },
+      image: { url: product.image, alt: product.name },
+    }),
   };
 }
 
@@ -73,7 +66,32 @@ export default async function ProductDetailPage({ params }: Props) {
     brand: { '@type': 'Brand', name: 'Insulogy' },
     manufacturer: { '@type': 'Organization', name: SITE_NAME },
     url: `${SITE_URL}/solutions/${product.category}/${product.slug}/`,
+    // Every grade is made to order in bulk, so there is no list price to
+    // publish. Google accepts an offer without a price as long as the
+    // availability and the seller are stated, and having the node at all makes
+    // the page eligible for product treatment in results.
+    offers: {
+      '@type': 'Offer',
+      availability: 'https://schema.org/InStock',
+      priceCurrency: 'INR',
+      url: `${SITE_URL}/contact/`,
+      seller: { '@type': 'Organization', name: SITE_NAME },
+      areaServed: 'IN',
+      businessFunction: 'https://purl.org/goodrelations/v1#Sell',
+    },
   };
+
+  const faqJsonLd = product.faqs?.length
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: product.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      }
+    : null;
 
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
@@ -103,6 +121,12 @@ export default async function ProductDetailPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       {/* Breadcrumb */}
       <div className="bg-white border-b border-slate-100 pt-24">
         <Container size="content" className="py-4">
@@ -126,7 +150,9 @@ export default async function ProductDetailPage({ params }: Props) {
       <section className="bg-white py-12">
         <Container size="content">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-            <ScrollReveal>
+            {/* Above the fold: the gallery image is the LCP element here, so it
+                must not wait on hydration to become visible. */}
+            <ScrollReveal immediate>
               <ProductGallery
                 image={product.image}
                 gallery={product.gallery}
@@ -134,7 +160,7 @@ export default async function ProductDetailPage({ params }: Props) {
               />
             </ScrollReveal>
 
-            <ScrollReveal delay={0.1}>
+            <ScrollReveal immediate>
               <div>
                 {cat && <Badge variant="primary" className="mb-4">{cat.name}</Badge>}
                 <h1 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-4">
@@ -207,6 +233,32 @@ export default async function ProductDetailPage({ params }: Props) {
                     {app.name}
                     <ArrowRight className="w-3 h-3" />
                   </Link>
+                ))}
+              </div>
+            </ScrollReveal>
+          </Container>
+        </section>
+      )}
+
+      {/* Common questions. Plain <details> so the answers are in the initial
+          HTML and readable with JavaScript disabled, which matters both for
+          crawlers and for buyers on poor connections. */}
+      {product.faqs && product.faqs.length > 0 && (
+        <section className="bg-white py-16">
+          <Container size="content">
+            <ScrollReveal>
+              <h2 className="font-heading text-2xl font-bold text-primary-900 mb-8">
+                Common questions about {product.name}
+              </h2>
+              <div className="max-w-3xl divide-y divide-slate-200 border-y border-slate-200">
+                {product.faqs.map((faq) => (
+                  <details key={faq.question} className="group py-5">
+                    <summary className="flex cursor-pointer items-start justify-between gap-4 list-none font-medium text-primary-900 marker:content-none">
+                      <h3 className="text-base font-semibold">{faq.question}</h3>
+                      <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-primary-600 transition-transform group-open:rotate-90" />
+                    </summary>
+                    <p className="mt-3 pr-8 text-slate-600 leading-relaxed">{faq.answer}</p>
+                  </details>
                 ))}
               </div>
             </ScrollReveal>

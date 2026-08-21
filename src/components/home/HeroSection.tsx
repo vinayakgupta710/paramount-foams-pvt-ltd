@@ -35,7 +35,7 @@ export function HeroSection() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button href="/solutions" size="lg" variant="primary">
-            Explore Solutions
+            Explore XPE and XLPE foam solutions
             <ArrowRight className="w-5 h-5" />
           </Button>
           <Button href="/contact" size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-primary-900">

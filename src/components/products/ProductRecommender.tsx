@@ -279,7 +279,7 @@ function ResultsGrid({
   onClose: () => void;
   onReset: () => void;
 }) {
-  // Always use a CSS grid so cards stretch to fill — no leftover whitespace
+  // Always use a CSS grid so cards stretch to fill, with no leftover whitespace
   const colClass =
     items.length === 1 ? 'grid-cols-1' :
     items.length === 2 ? 'grid-cols-2' :
@@ -408,7 +408,7 @@ function WizardModal({ onClose }: { onClose: () => void }) {
   const recommendedProducts = step === 'results' ? getRecommendedProducts(answers) : [];
 
   return (
-    // The outer motion.div IS the backdrop — fixed inset-0 guarantees full viewport coverage
+    // The outer motion.div IS the backdrop, so fixed inset-0 guarantees full viewport coverage
     <motion.div
       className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm overflow-y-auto"
       initial={{ opacity: 0 }}

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Inter, Sora } from 'next/font/google';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
-import { SITE_URL, BRAND_KEYWORDS, ORGANIZATION_JSON_LD, OG_IMAGE } from '@/lib/site';
+import { SITE_URL, ORGANIZATION_JSON_LD, OG_IMAGE } from '@/lib/site';
 import './globals.css';
 
 const inter = Inter({
@@ -28,17 +28,6 @@ export const metadata: Metadata = {
   },
   description:
     "Precision-engineered cross-linked polyethylene (XLPE) foam, made in India for thermal and acoustic insulation across HVAC, construction, automotive, packaging, and sport.",
-  keywords: [
-    ...BRAND_KEYWORDS,
-    'XLPE foam',
-    'XPE foam',
-    'IXPE foam',
-    'thermal insulation foam',
-    'acoustic insulation foam',
-    'HVAC insulation',
-    'oxide acetate foam',
-    'oxide-acetate foam',
-  ],
   openGraph: {
     siteName: 'Paramount Foams Pvt Ltd',
     locale: 'en_IN',

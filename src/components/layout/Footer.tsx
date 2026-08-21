@@ -168,9 +168,13 @@ export function Footer() {
           <div className="md:flex-1 md:flex md:justify-end">
             <Image
               src="/makeinindia.png"
-              alt="make in india"
-              width={943}
-              height={439}
+              alt="Make in India"
+              // Declared at its rendered size (h-8, so roughly 69px wide),
+              // not the 943px intrinsic size of the source file. next/image
+              // builds the srcset from these numbers, and the old values made
+              // a 32px-tall footer badge download a 1080px-wide image.
+              width={138}
+              height={64}
               className="h-8 w-auto"
             />
           </div>

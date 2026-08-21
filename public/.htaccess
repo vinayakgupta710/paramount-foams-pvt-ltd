@@ -1,13 +1,100 @@
 # Static site (Next.js export) served on Apache, e.g. DreamHost shared hosting.
 # Pages are emitted as `route/index.html` (trailingSlash: true), which Apache
 # serves natively, so no rewrite rules are needed for clean URLs.
+#
+# IMPORTANT: this is a dotfile. Most FTP/SFTP clients hide dotfiles by default
+# and will silently skip it on upload. As of 21 Aug 2026 none of the directives
+# below were in effect on the live server, which is the signature of exactly
+# that. After deploying, verify with:
+#
+#   curl -sI https://www.foamparamount.com/ | head -1     # expect 301
+#   curl -sI https://foamparamount.com/foams/ | head -1   # expect 403
+#
+# If those still return 200, the file did not upload. Enable "show hidden
+# files" in the FTP client, or set the www redirect in the DreamHost panel
+# under Manage Domains, which does not depend on this file at all.
 
-# Canonical host: redirect www -> non-www over https so search engines see a
-# single site (avoids duplicate content). foamparamount.com is the primary.
+# ---------------------------------------------------------------------------
+# Directory listings
+# ---------------------------------------------------------------------------
+# Asset folders under public/ share a URL namespace with real routes, so
+# /solutions/camping-mat/ resolves to an image directory rather than a page.
+# Without this, Apache serves a browsable "Index of" listing there: a crawlable
+# HTTP 200 page with no content, competing with the real product page.
+Options -Indexes
+
+# ---------------------------------------------------------------------------
+# Canonical host: www -> non-www over https
+# ---------------------------------------------------------------------------
+# Both hostnames currently answer with 200, which means every URL exists twice
+# and any ranking signal is split between the two copies.
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
   RewriteCond %{HTTP_HOST} ^www\.foamparamount\.com [NC]
   RewriteRule ^(.*)$ https://foamparamount.com/$1 [R=301,L]
+
+  # Force https on the canonical host.
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^(.*)$ https://foamparamount.com/$1 [R=301,L]
+
+  # -------------------------------------------------------------------------
+  # Retired URLs
+  # -------------------------------------------------------------------------
+  # Static export cannot emit redirects, so any future slug change goes here.
+  # (None currently.)
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Compression
+# ---------------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript application/x-javascript
+  AddOutputFilterByType DEFLATE application/json application/xml
+  AddOutputFilterByType DEFLATE image/svg+xml application/rss+xml
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Caching
+# ---------------------------------------------------------------------------
+# Next emits content-hashed filenames under /_next/static/, so those are safe
+# to cache forever. HTML must stay short-lived or content edits never surface.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault                          "access plus 1 week"
+  ExpiresByType text/html                 "access plus 10 minutes"
+  ExpiresByType application/xml           "access plus 1 hour"
+  ExpiresByType image/jpeg                "access plus 6 months"
+  ExpiresByType image/png                 "access plus 6 months"
+  ExpiresByType image/webp                "access plus 6 months"
+  ExpiresByType image/avif                "access plus 6 months"
+  ExpiresByType image/svg+xml             "access plus 6 months"
+  ExpiresByType font/woff2                "access plus 1 year"
+  ExpiresByType application/pdf           "access plus 1 month"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(jpg|jpeg|png|webp|avif|svg|ico)$">
+    Header set Cache-Control "public, max-age=15552000"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=600, must-revalidate"
+  </FilesMatch>
+
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+</IfModule>
+
+# Modern image formats, in case the server does not already know them.
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType image/avif .avif
 </IfModule>
 
 # Serve the exported 404 page for missing paths.

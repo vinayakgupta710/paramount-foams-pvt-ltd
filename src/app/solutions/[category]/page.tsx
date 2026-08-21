@@ -5,11 +5,12 @@ import { ArrowLeft } from 'lucide-react';
 import { PageHero } from '@/components/layout/PageHero';
 import { Container } from '@/components/layout/Container';
 import { ProductGrid } from '@/components/products/ProductGrid';
+import { ProseIntro } from '@/components/layout/ProseIntro';
 import { getCategoryBySlug } from '@/data/categories';
 import { getProductsByCategory } from '@/data/products';
 import { categories } from '@/data/categories';
 import { CategorySlug } from '@/types';
-import { BRAND_KEYWORDS, buildKeywords } from '@/lib/site';
+import { pageMetadata, SITE_NAME } from '@/lib/site';
 
 interface Props {
   params: Promise<{ category: string }>;
@@ -26,8 +27,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: cat.name,
     description: cat.description,
-    keywords: buildKeywords(cat.keywords, BRAND_KEYWORDS),
-    alternates: { canonical: `/solutions/${cat.slug}` },
+    ...pageMetadata({
+      path: `/solutions/${cat.slug}`,
+      title: `${cat.name} | ${SITE_NAME}`,
+      description: cat.description,
+    }),
   };
 }
 
@@ -54,6 +58,8 @@ export default async function CategoryPage({ params }: Props) {
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-0.5" />
             All Solutions
           </Link>
+          {cat.intro && <ProseIntro paragraphs={cat.intro} className="mb-12" />}
+
           <ProductGrid products={categoryProducts} />
         </Container>
       </section>

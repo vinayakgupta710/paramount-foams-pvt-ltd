@@ -1,22 +1,19 @@
 import type { Metadata } from 'next';
 import { ContactPageClient } from '@/components/contact/ContactPageClient';
-import { BRAND_KEYWORDS, buildKeywords, LOCATIONS_JSON_LD } from '@/lib/site';
+import { LOCATIONS_JSON_LD, pageMetadata, SITE_NAME } from '@/lib/site';
+
+const TITLE = 'Contact Us';
+const DESCRIPTION =
+  'Contact Paramount Foams Pvt Ltd for XPE/XLPE foam enquiries and bulk quotes. Factory in Sonipat, Haryana and office in Pitampura, New Delhi. Call +91 92170 02767 or message us on WhatsApp.';
 
 export const metadata: Metadata = {
-  title: 'Contact Us',
-  description:
-    'Contact Paramount Foams Pvt Ltd for XPE/XLPE foam enquiries and bulk quotes. Factory in Sonipat, Haryana and office in Pitampura, New Delhi. Call +91 92170 02767 or message us on WhatsApp.',
-  keywords: buildKeywords(
-    [
-      'contact Paramount Foams',
-      'XPE foam supplier contact',
-      'foam manufacturer contact India',
-      'foam quote request',
-      'XLPE foam Sonipat',
-      'foam manufacturer Delhi',
-    ],
-    BRAND_KEYWORDS,
-  ),
+  title: TITLE,
+  description: DESCRIPTION,
+  ...pageMetadata({
+    path: '/contact',
+    title: `${TITLE} | ${SITE_NAME}`,
+    description: DESCRIPTION,
+  }),
 };
 
 export default function ContactPage() {

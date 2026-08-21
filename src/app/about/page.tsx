@@ -5,15 +5,20 @@ import { Container } from '@/components/layout/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { CheckCircle } from 'lucide-react';
-import { BRAND_KEYWORDS, buildKeywords } from '@/lib/site';
+import { pageMetadata, SITE_NAME } from '@/lib/site';
+
+const TITLE = 'About Us';
+const DESCRIPTION =
+  'Learn about Paramount Foams Pvt Ltd: one of India\'s first homegrown manufacturers of XPE Polyethylene Insulation, incorporated in 2000. 25+ years of XLPE foam manufacturing expertise across HVAC, automotive, PEB, defence, sports, and waterproofing, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India.';
 
 export const metadata: Metadata = {
-  title: 'About Us',
-  description: 'Learn about Paramount Foams Pvt Ltd: one of India\'s first homegrown manufacturers of XPE Polyethylene Insulation, incorporated in 2000. 25+ years of XLPE foam manufacturing expertise across HVAC, automotive, PEB, defence, sports, and waterproofing, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India.',
-  keywords: buildKeywords(
-    ['about Paramount Foams', 'XPE foam company India', 'foam manufacturing company', 'Insulogy thermal insulation', 'ADHINS coatings'],
-    BRAND_KEYWORDS,
-  ),
+  title: TITLE,
+  description: DESCRIPTION,
+  ...pageMetadata({
+    path: '/about',
+    title: `${TITLE} | ${SITE_NAME}`,
+    description: DESCRIPTION,
+  }),
 };
 
 const values = [

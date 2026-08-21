@@ -24,6 +24,12 @@ export interface ParameterTable {
   rows: ParameterTableRow[];
 }
 
+/** One question-and-answer pair shown on a product page. */
+export interface ProductFaq {
+  question: string;
+  answer: string;
+}
+
 export interface Product {
   id: string;
   name: string;
@@ -38,8 +44,23 @@ export interface Product {
   cataloguePdf?: string;
   image: string;
   gallery?: string[];
-  /** Page-specific SEO keywords, merged with BRAND_KEYWORDS at render time. */
+  /**
+   * Target search terms for this entity. No longer rendered anywhere: the
+   * meta keywords tag was removed on 21 Aug 2026 because search engines ignore
+   * it. Kept as content-planning input, since these terms still need to be
+   * worked into the title, H1, and body copy of the matching page, which is
+   * what actually ranks. Full inventory in docs/seo-keywords.txt.
+   */
   keywords?: string[];
+  /**
+   * Buyer questions answered on the product page and emitted as FAQPage
+   * structured data. These exist mainly to match the long-tail, question-shaped
+   * queries a specifier actually types, which is where a new domain can realistically
+   * compete. Note that Google restricted FAQ rich results to authoritative
+   * health and government sites in 2023, so treat the markup as a bonus and
+   * the on-page answers as the real value.
+   */
+  faqs?: ProductFaq[];
 }
 
 export interface Category {
@@ -47,7 +68,20 @@ export interface Category {
   name: string;
   description: string;
   image: string;
-  /** Page-specific SEO keywords, merged with BRAND_KEYWORDS at render time. */
+  /**
+   * Long-form copy shown above the product grid. Category pages were a hero
+   * plus a grid of cards, which gave a crawler almost nothing to rank: the
+   * only text was product names already covered better by the product pages
+   * themselves. Each paragraph here should help a buyer actually choose.
+   */
+  intro?: string[];
+  /**
+   * Target search terms for this entity. No longer rendered anywhere: the
+   * meta keywords tag was removed on 21 Aug 2026 because search engines ignore
+   * it. Kept as content-planning input, since these terms still need to be
+   * worked into the title, H1, and body copy of the matching page, which is
+   * what actually ranks. Full inventory in docs/seo-keywords.txt.
+   */
   keywords?: string[];
 }
 
@@ -69,7 +103,13 @@ export interface Application {
   linkedProductSlugs: string[];
   useCases: string[];
   comparison?: ApplicationComparison;
-  /** Page-specific SEO keywords, merged with BRAND_KEYWORDS at render time. */
+  /**
+   * Target search terms for this entity. No longer rendered anywhere: the
+   * meta keywords tag was removed on 21 Aug 2026 because search engines ignore
+   * it. Kept as content-planning input, since these terms still need to be
+   * worked into the title, H1, and body copy of the matching page, which is
+   * what actually ranks. Full inventory in docs/seo-keywords.txt.
+   */
   keywords?: string[];
 }
 
