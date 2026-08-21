@@ -24,13 +24,23 @@ of a page that says it, in prose a buyer would want to read.
 
 THE SIZE OF THE GAP
 ------------------------------------------------------------------------------
-  Unique terms previously declared      : 225
+  Unique terms previously declared      : 217
   Terms that appear in visible copy     : 53
-  Terms that appear NOWHERE on the site : 172
+  Terms that appear NOWHERE on the site : 164
 
 That last number is the whole problem in one figure. Roughly three quarters
 of the terms the site claimed to target were not written anywhere a search
 engine could read them.
+
+EXCLUDED: THE OXIDE FOAM PRODUCT
+------------------------------------------------------------------------------
+Terms spelled "oxide acetate" or "oxide-acetate" have been REMOVED from the
+lists below rather than left in as backlog items. That spelling is a
+copyrighted name the company cannot use, which is why the product is written
+throughout as "Oxide-Acetete". Putting those terms into visible page copy
+would be the exact thing we are not allowed to do, so they are not a task.
+See the comment in src/data/products.ts.
+
 
 HOW TO USE THIS FILE
 ------------------------------------------------------------------------------
@@ -48,7 +58,7 @@ knows the product.
 
 
 ==============================================================================
-SECTION 1: TERMS WITH NO ON-PAGE PRESENCE (172)
+SECTION 1: TERMS WITH NO ON-PAGE PRESENCE (164)
 ==============================================================================
 
 These are the priority. Each one is a term the site wanted to rank for and
@@ -206,10 +216,6 @@ never mentions. Ordered as they appeared in the source data.
         was declared on: /downloads/
   [ ] open cell polyolefin foam
         was declared on: /, /solutions/insulation-thermal/open-cell-foam/
-  [ ] oxide acetate foam
-        was declared on: /, /solutions/, /solutions/insulation-thermal/oxide-acetete-foam/
-  [ ] oxide-acetate foam
-        was declared on: /, /solutions/, /solutions/insulation-thermal/oxide-acetete-foam/
   [ ] foam quality standards
         was declared on: /quality/
   [ ] foam testing
@@ -276,18 +282,6 @@ never mentions. Ordered as they appeared in the source data.
         was declared on: /solutions/insulation-thermal/open-cell-foam/
   [ ] open-cell acoustic liner
         was declared on: /solutions/insulation-thermal/open-cell-foam/
-  [ ] oxide acetate
-        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
-  [ ] oxide-acetate
-        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
-  [ ] oxide acetate insulation
-        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
-  [ ] oxide-acetate insulation
-        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
-  [ ] oxide acetate insulation foam
-        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
-  [ ] oxide-acetate insulation foam
-        was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
   [ ] oxide acetete foam
         was declared on: /solutions/insulation-thermal/oxide-acetete-foam/
   [ ] XLPE nitrile rubber foam
@@ -922,8 +916,6 @@ small number of genuine variants.
   [x] thermal and duct insulation foam
   [x] pipe insulation foam
   [ ] open cell polyolefin foam
-  [ ] oxide acetate foam
-  [ ] oxide-acetate foam
   [x] camping mat
   [x] floating mat
   [x] shock pad
@@ -995,8 +987,6 @@ small number of genuine variants.
   [x] IXPE foam
   [x] pipe insulation foam
   [x] duct insulation foam
-  [ ] oxide acetate foam
-  [ ] oxide-acetate foam
   [x] open cell foam
   [ ] foam catalogue India
   [x] Insulogy
@@ -1146,14 +1136,6 @@ small number of genuine variants.
 ------------------------------------------------------------------------------
 /solutions/insulation-thermal/oxide-acetete-foam/   (34 terms)
 ------------------------------------------------------------------------------
-  [ ] oxide acetate foam
-  [ ] oxide-acetate foam
-  [ ] oxide acetate
-  [ ] oxide-acetate
-  [ ] oxide acetate insulation
-  [ ] oxide-acetate insulation
-  [ ] oxide acetate insulation foam
-  [ ] oxide-acetate insulation foam
   [ ] oxide acetete foam
   [x] oxide-acetete foam
   [ ] XLPE nitrile rubber foam
@@ -1515,14 +1497,4 @@ small number of genuine variants.
   [ ] foam manufacturer Sonipat
   [ ] made in India foam
 
-
-==============================================================================
-NOTE ON THE OXIDE FOAM PRODUCT
-==============================================================================
-
-Terms containing 'oxide acetate' or 'oxide-acetate' appear in the lists
-above because they were in the tag. They are recorded here for completeness
-only. That spelling is a copyrighted name the company cannot use, which is
-why the product is written throughout as 'Oxide-Acetete'. Do NOT move those
-terms into visible page copy. See the comment in src/data/products.ts.
 
