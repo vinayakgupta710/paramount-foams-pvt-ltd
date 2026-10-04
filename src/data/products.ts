@@ -4,8 +4,12 @@ export const products: Product[] = [
   // ── Thermal & Sound Insulation ────────────────────────────────────────────
   {
     id: 'p201',
-    name: 'Insulogy by Paramount XPE/XLPE',
+    // The name is the H1 and the anchor text of every card and footer link to
+    // this page, so it carries the terms buyers type ("XPE insulation", "XLPE
+    // insulation", "XLPE foam") rather than leading with the brand alone.
+    name: 'Insulogy XPE/XLPE Foam Insulation',
     slug: 'xpe-foam',
+    seoTitle: 'XPE & XLPE Foam Insulation Manufacturer | Paramount Foams',
     faqs: [
       {
         question: 'What is the difference between XPE and XLPE foam?',
@@ -30,9 +34,9 @@ export const products: Product[] = [
     ],
     category: 'insulation-thermal',
     shortDescription:
-      'Closed-cell chemically cross-linked polyethylene foam (XPE) engineered for thermal insulation, waterproofing, and sound control across HVAC, automotive, building and construction, and sports and leisure.',
+      'XPE and XLPE foam insulation in sheets and rolls: closed-cell cross-linked polyethylene foam for thermal insulation, waterproofing, and sound control across HVAC, automotive, building and construction, and sports and leisure.',
     description:
-      'Our flagship XPE foam is produced from low-density polyethylene resin with a cross-linking agent and a foaming agent, foamed continuously at high temperature for a uniform closed-cell structure. The result is chemically stable, odourless, and flexible, and resists decomposition over a long service life. In a single material it delivers thermal insulation, waterproofing, and sound control, along with shock absorption and thermal-forming capability, which is why it is specified across HVAC and air conditioning, automotive, defence, building and construction, sports and leisure, shoes, and mats.',
+      'Our flagship XPE and XLPE foam insulation is sold under Insulogy, the insulation brand of Paramount Foams, and made at our own plant in Sonipat. It is produced from low-density polyethylene resin with a cross-linking agent and a foaming agent, foamed continuously at high temperature for a uniform closed-cell structure. The result is chemically stable, odourless, and flexible, and resists decomposition over a long service life. In a single material it delivers thermal insulation, waterproofing, and sound control, along with shock absorption and thermal-forming capability, which is why it is specified across HVAC and air conditioning, automotive, defence, building and construction, sports and leisure, shoes, and mats.',
     specs: [
       { label: 'Product Name', value: 'Cross-linked polyethylene foam' },
       { label: 'Material', value: 'LDPE (low density polyethylene) and EVA' },
@@ -79,6 +83,8 @@ export const products: Product[] = [
       'Insulogy XPE',
       'Insulogy XLPE',
       'Insulogy by Paramount XPE/XLPE',
+      'XPE insulation',
+      'XLPE insulation',
       'XPE foam',
       'XLPE foam',
       'closed-cell PE foam',
@@ -103,6 +109,7 @@ export const products: Product[] = [
     id: 'p102',
     name: 'XPE/XLPE Foam Tube for Insulation',
     slug: 'ixpe-foam-tube-for-insulation',
+    seoTitle: 'XPE Foam Pipe Insulation Tubes, India | Paramount Foams',
     faqs: [
       {
         question: 'What insulation thickness is available on the foam tube?',
@@ -178,6 +185,7 @@ export const products: Product[] = [
     id: 'p202',
     name: 'IXPE Foam',
     slug: 'ixpe-foam',
+    seoTitle: 'IXPE Foam Manufacturer in India | Paramount Foams',
     faqs: [
       {
         question: 'How thin can IXPE foam be made?',
@@ -245,6 +253,7 @@ export const products: Product[] = [
     id: 'p203',
     name: 'Ultra Thin IXPE Foam',
     slug: 'ultra-thin-ixpe-foam',
+    seoTitle: 'Ultra Thin IXPE Foam Manufacturer | Paramount Foams',
     faqs: [
       {
         question: 'How thin is ultra thin IXPE foam?',
@@ -327,6 +336,7 @@ export const products: Product[] = [
     id: 'p204',
     name: 'Roof Thermal Insulation/PEB Roof Insulation',
     slug: 'thermal-duct-insulation-foam',
+    seoTitle: 'PEB Roof Insulation Foam, India | Paramount Foams',
     faqs: [
       {
         question: 'How much heat does foil-faced roof insulation actually reflect?',
@@ -400,6 +410,7 @@ export const products: Product[] = [
     id: 'p205',
     name: 'Pipe Insulation Foam',
     slug: 'pipe-insulation-foam',
+    seoTitle: 'Pipe Insulation Foam Manufacturer | Paramount Foams',
     faqs: [
       {
         question: 'What pipe sizes do you cover?',
@@ -467,6 +478,7 @@ export const products: Product[] = [
     id: 'p206',
     name: 'Open Cell Acoustic Foam',
     slug: 'open-cell-foam',
+    seoTitle: 'Open Cell Acoustic Foam Manufacturer | Paramount Foams',
     faqs: [
       {
         question: 'How does open cell acoustic foam differ from your closed-cell grades?',
@@ -530,6 +542,7 @@ export const products: Product[] = [
     id: 'p207',
     name: 'Oxide-Acetete Foam',
     slug: 'oxide-acetete-foam',
+    seoTitle: 'Oxide-Acetete Foam Manufacturer, India | Paramount Foams',
     faqs: [
       {
         question: 'What is oxide-acetete foam made from?',
@@ -618,6 +631,7 @@ export const products: Product[] = [
     id: 'p103',
     name: 'XPE Camping Mat',
     slug: 'camping-mat',
+    seoTitle: 'XPE Foam Camping Mat Manufacturer | Paramount Foams',
     faqs: [
       {
         question: 'How compact does the camping mat pack down?',
@@ -695,6 +709,7 @@ export const products: Product[] = [
     id: 'p104',
     name: 'Floating Mat',
     slug: 'floating-mat',
+    seoTitle: 'Foam Floating Mat Manufacturer | Paramount Foams',
     faqs: [
       {
         question: 'What sizes does the floating mat come in?',
@@ -765,6 +780,7 @@ export const products: Product[] = [
     id: 'p105',
     name: 'Shock Pad',
     slug: 'shock-pad',
+    seoTitle: 'Artificial Turf Shock Pad Manufacturer | Paramount Foams',
     faqs: [
       {
         question: 'What does a shock pad do under artificial turf?',
@@ -821,6 +837,7 @@ export const products: Product[] = [
     id: 'p106',
     name: 'Pool Cover',
     slug: 'pool-cover',
+    seoTitle: 'XPE Foam Pool Cover Manufacturer | Paramount Foams',
     faqs: [
       {
         question: 'How does a foam pool cover reduce running costs?',
@@ -885,8 +902,13 @@ export const products: Product[] = [
   // ── Kids & Education ──────────────────────────────────────────────────────
   {
     id: 'p107',
-    name: 'XPE Play Mat',
+    // The printed catalogue sells this one product as "Baby Floor Mat / Baby
+    // Play Mat / Folding Mat / Crawling Mat", and those are the terms buyers
+    // search, so they lead the name, title, and opening copy. The camping mat
+    // also folds, but this page is the one that owns "foldable mat".
+    name: 'Foldable XPE Baby Play Mat',
     slug: 'play-mat',
+    seoTitle: 'Foldable Baby Play Mat Manufacturer, India | Paramount Foams',
     faqs: [
       {
         question: 'Is the play mat safe for babies and toddlers?',
@@ -911,9 +933,9 @@ export const products: Product[] = [
     ],
     category: 'kids-education',
     shortDescription:
-      'Foldable XPE foam play mat for babies and children: reversible cartoon prints, waterproof, tear-resistant, and BPA-free.',
+      'Foldable baby play mat in XPE foam, also sold as a folding mat, baby floor mat, or crawling mat: reversible cartoon prints, waterproof, tear-resistant, and BPA-free.',
     description:
-      'Our XPE foam play mat is a foldable, lightweight floor mat designed for babies and toddlers. Premium XPE foam gives shock absorption and thermal insulation underfoot, and the PE film backing makes the surface waterproof and tear resistant. The mat folds in roughly three seconds for storage and reverses to show different cartoon illustrations on each side. Odourless, non-toxic, and certified to international toy safety standards, it suits home use, camping trips, and picnics.',
+      'Our foldable baby play mat, also known as a folding mat, baby floor mat, or crawling mat, is a lightweight XPE foam floor mat designed for babies and toddlers. Premium XPE foam gives shock absorption and thermal insulation underfoot, and the PE film backing makes the surface waterproof and tear resistant. The mat folds in roughly three seconds for storage and reverses to show different cartoon illustrations on each side. Odourless, non-toxic, and certified to international toy safety standards, it suits home use, camping trips, and picnics.',
     specs: [
       { label: 'Material', value: 'Premium XPE Foam with PE Film Backing' },
       { label: 'Available sizes', value: '120x150cm, 150×180cm, 150×200cm' },
@@ -934,6 +956,11 @@ export const products: Product[] = [
     keywords: [
       'play mat',
       'baby play mat',
+      'baby playmat',
+      'foldable mat',
+      'folding mat',
+      'baby floor mat',
+      'crawling mat',
       'kids foam play mat',
       'XPE play mat',
       'foldable play mat',

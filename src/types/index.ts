@@ -45,6 +45,17 @@ export interface Product {
   image: string;
   gallery?: string[];
   /**
+   * Complete <title> for this page, replacing the `%s | Paramount Foams Pvt Ltd`
+   * template rather than feeding it. Set it when the display `name` is
+   * brand-first, because a title has to lead with the term a buyer actually
+   * types. `name` stays the display string for the H1, breadcrumbs, cards, and
+   * Product JSON-LD, so changing this does not touch the visible page.
+   *
+   * Keep the whole string under about 60 characters. Google truncates past
+   * that, and the part it cuts is the end.
+   */
+  seoTitle?: string;
+  /**
    * Target search terms for this entity. No longer rendered anywhere: the
    * meta keywords tag was removed on 21 Aug 2026 because search engines ignore
    * it. Kept as content-planning input, since these terms still need to be
@@ -75,6 +86,17 @@ export interface Category {
    * themselves. Each paragraph here should help a buyer actually choose.
    */
   intro?: string[];
+  /**
+   * Complete <title> for this page, replacing the `%s | Paramount Foams Pvt Ltd`
+   * template rather than feeding it. Set it when the display `name` is
+   * brand-first, because a title has to lead with the term a buyer actually
+   * types. `name` stays the display string for the H1, breadcrumbs, cards, and
+   * Product JSON-LD, so changing this does not touch the visible page.
+   *
+   * Keep the whole string under about 60 characters. Google truncates past
+   * that, and the part it cuts is the end.
+   */
+  seoTitle?: string;
   /**
    * Target search terms for this entity. No longer rendered anywhere: the
    * meta keywords tag was removed on 21 Aug 2026 because search engines ignore

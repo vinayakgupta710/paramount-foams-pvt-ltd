@@ -62,12 +62,32 @@ export const BRAND_KEYWORDS: string[] = [
  * Paramount Intercontinental or Paramount Iron & Steel Works. A wrong entry
  * actively misleads search engines about who we are.
  *
- * TODO: add the LinkedIn company page and both Google Business Profile URLs
- * here as soon as they are created and verified.
+ * Social profiles live in SOCIAL_PROFILES below and are folded into `sameAs`
+ * automatically, so they do not need to be repeated here.
+ *
+ * TODO: add both Google Business Profile URLs here as soon as they are created
+ * and verified. A LinkedIn *company* page is also still outstanding: the URL in
+ * SOCIAL_PROFILES is a personal member profile (/in/), which is a weaker entity
+ * signal than a /company/ page for an Organization.
  */
 export const COMPANY_PROFILES: string[] = [
   'https://www.indiamart.com/paramount-foams/',
   'https://www.zaubacorp.com/company/PARAMOUNT-FOAMS-PRIVATE-LIMITED/U25209DL2003PTC122105',
+];
+
+/**
+ * Official social profiles, rendered as footer links and folded into the
+ * Organization `sameAs` below. Kept in one place so the visible links and the
+ * structured data can never disagree, which is the whole point of `sameAs`:
+ * it only helps if Google can corroborate the link from the page itself.
+ *
+ * `label` doubles as the accessible name of the footer link and as the key
+ * that picks the icon, so it has to match the icon map in Footer.tsx.
+ */
+export const SOCIAL_PROFILES: { label: string; href: string }[] = [
+  { label: 'Instagram', href: 'https://www.instagram.com/insulogy/' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/insulogy-by-paramount-58a156428/' },
+  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61593145947284' },
 ];
 
 /**
@@ -119,16 +139,24 @@ export function pageMetadata(opts: {
 
 /**
  * Organization structured data (schema.org JSON-LD). Rendered once sitewide
- * from the root layout so Google can attach the Insulogy and Paramount
- * Insulation aliases to a single business entity.
+ * from the root layout so Google can attach the Paramount Insulation alias and
+ * the Insulogy brand to a single business entity.
+ *
+ * Insulogy is a sub-brand of Paramount Foams, not another name for the
+ * company, so it goes in `brand` rather than `alternateName`.
  */
 export const ORGANIZATION_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: SITE_NAME,
-  alternateName: ['Paramount Foams', 'Paramount Insulation', 'Insulogy'],
+  alternateName: ['Paramount Foams', 'Paramount Insulation'],
+  brand: {
+    '@type': 'Brand',
+    name: 'Insulogy',
+    alternateName: 'Insulogy by Paramount',
+  },
   url: SITE_URL,
-  sameAs: COMPANY_PROFILES,
+  sameAs: [...COMPANY_PROFILES, ...SOCIAL_PROFILES.map((p) => p.href)],
   logo: `${SITE_URL}/paramount-foams-logo.png`,
   description:
     "One of India's first homegrown XPE/XLPE foam manufacturers, incorporated in 2000. Precision-engineered cross-linked polyethylene foam for thermal and acoustic insulation across HVAC, construction, automotive, packaging, and sport.",

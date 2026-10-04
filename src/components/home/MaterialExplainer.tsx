@@ -18,7 +18,7 @@ const routes = [
       'From 0.034 W/m·K',
     ],
     href: '/solutions/insulation-thermal/xpe-foam',
-    linkLabel: 'XPE and XLPE foam sheets and rolls',
+    linkLabel: 'XPE and XLPE foam insulation sheets and rolls',
   },
   {
     name: 'IXPE, electron-beam cross-linked',

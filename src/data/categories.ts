@@ -3,6 +3,7 @@ import { Category } from '@/types';
 export const categories: Category[] = [
   {
     slug: 'insulation-thermal',
+    seoTitle: 'Thermal & Sound Insulation Foam, India | Paramount Foams',
     name: 'Thermal & Sound Insulation',
     description: 'Engineered XLPE foam solutions that manage heat, control noise, and meet fire-retardant requirements across HVAC, building, and industrial systems.',
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',

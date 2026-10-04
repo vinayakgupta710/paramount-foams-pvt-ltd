@@ -1,35 +1,36 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
-import { categories } from '@/data/categories';
+import { products } from '@/data/products';
 import { Container } from '@/components/layout/Container';
 import { CONTACT_EMAILS, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF } from '@/lib/contact';
+import { SOCIAL_PROFILES } from '@/lib/site';
 
-// Social links are hidden until the Facebook/Instagram pages are ready.
-// Re-enable by uncommenting this array and the render block below, then update
-// the hrefs to the live profile URLs.
-// const socialLinks = [
-//   {
-//     label: 'Facebook',
-//     href: 'https://www.facebook.com/paramountfoamspvtltd/',
-//     svg: (
-//       <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
-//         <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-//       </svg>
-//     ),
-//   },
-//   {
-//     label: 'Instagram',
-//     href: 'https://www.instagram.com/paramountfoams',
-//     svg: (
-//       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
-//         <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-//         <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-//         <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-//       </svg>
-//     ),
-//   },
-// ];
+// Icons for SOCIAL_PROFILES, keyed by its `label`. These are inline SVG rather
+// than lucide imports because lucide dropped its brand icons in v1. All three
+// are copied from lucide's last brand set, outlined at stroke 2, so they read
+// as one family; mixing filled and outlined icons in this row looks broken.
+const socialIcons: Record<string, React.ReactNode> = {
+  Instagram: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  ),
+  LinkedIn: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+      <rect width="4" height="12" x="2" y="9" />
+      <circle cx="4" cy="4" r="2" />
+    </svg>
+  ),
+  Facebook: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </svg>
+  ),
+};
 
 const quickLinks = [
   { label: 'Home', href: '/' },
@@ -71,17 +72,22 @@ export function Footer() {
             </a>
           </div>
 
-          {/* Solutions */}
+          {/* Products. Every product page is linked from every page here, by
+              name. Before this, product pages were reachable only through
+              their category, while About Us was linked sitewide from the nav
+              and this footer, which is how About came to outrank product pages
+              for product searches. Categories stay linked sitewide from the
+              navbar dropdown. */}
           <div>
-            <h3 className="font-heading font-semibold text-primary-900 mb-4">Solution Categories</h3>
+            <h3 className="font-heading font-semibold text-primary-900 mb-4">Products</h3>
             <ul className="space-y-2">
-              {categories.map((cat) => (
-                <li key={cat.slug}>
+              {products.map((p) => (
+                <li key={p.slug}>
                   <Link
-                    href={`/solutions/${cat.slug}`}
+                    href={`/solutions/${p.category}/${p.slug}`}
                     className="text-slate-600 hover:text-accent text-sm transition-colors"
                   >
-                    {cat.name}
+                    {p.name}
                   </Link>
                 </li>
               ))}
@@ -149,10 +155,8 @@ export function Footer() {
           <p className="text-slate-500 text-sm md:flex-1">
             © {new Date().getFullYear()} Paramount Foams Pvt Ltd. All rights reserved.
           </p>
-          {/* Social links hidden until the Facebook/Instagram pages are ready.
-              Re-enable together with the socialLinks array above. */}
-          {/* <div className="flex items-center gap-4">
-            {socialLinks.map(({ label, href, svg }) => (
+          <div className="flex items-center gap-4">
+            {SOCIAL_PROFILES.map(({ label, href }) => (
               <a
                 key={label}
                 href={href}
@@ -161,10 +165,10 @@ export function Footer() {
                 aria-label={label}
                 className="text-slate-500 hover:text-accent transition-colors"
               >
-                {svg}
+                {socialIcons[label]}
               </a>
             ))}
-          </div> */}
+          </div>
           <div className="md:flex-1 md:flex md:justify-end">
             <Image
               src="/makeinindia.png"

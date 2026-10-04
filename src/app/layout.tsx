@@ -50,7 +50,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${inter.variable} ${sora.variable} h-full`}
       data-scroll-behavior="smooth"
     >
-      <body className="min-h-full flex flex-col antialiased">
+      {/* Browser extensions (VPNs, password managers, security tools) inject
+          their own attributes onto <body> before React hydrates, which React
+          reports as a hydration mismatch. This only silences attribute
+          differences on <body> itself, not on anything inside it. */}
+      <body className="min-h-full flex flex-col antialiased" suppressHydrationWarning>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_JSON_LD) }}

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import { PageHero } from '@/components/layout/PageHero';
 import { Container } from '@/components/layout/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
@@ -7,9 +8,14 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { CheckCircle } from 'lucide-react';
 import { pageMetadata, SITE_NAME } from '@/lib/site';
 
+// This page is about the company, not the products. It used to describe itself
+// as an "XPE and XLPE foam manufacturer" in its description and an H2, and
+// Search Console showed it outranking the XPE/XLPE product page for "xpe foam
+// manufacturer". Product terms belong on product pages; here they are links
+// to those pages, so this page passes its relevance on instead of competing.
 const TITLE = 'About Us';
 const DESCRIPTION =
-  'Learn about Paramount Foams Pvt Ltd: one of India\'s first homegrown manufacturers of XPE Polyethylene Insulation, incorporated in 2000. 25+ years of XLPE foam manufacturing expertise across HVAC, automotive, PEB, defence, sports, and waterproofing, Insulogy thermal insulation, ADHINS coatings, and B2B wholesale supply across India.';
+  'Paramount Foams Pvt Ltd was incorporated in 2000 and was among the first companies to make cross-linked polyethylene foam in India. Our story, our Sonipat plant, and the Insulogy brand.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -20,6 +26,8 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
   }),
 };
+
+const inlineLink = 'text-primary-600 underline underline-offset-2 hover:text-primary-800';
 
 const values = [
   { title: 'Quality First', description: 'We build consistency into every grade of foam we make, so performance stays dependable from the first roll to the thousandth. What you specify is what you receive.' },
@@ -82,12 +90,16 @@ export default function AboutPage() {
           <ScrollReveal>
             <div className="max-w-4xl mx-auto">
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-6">
-              An XPE and XLPE foam manufacturer in India since 2000.
+              The company behind Insulogy, since 2000.
             </h2>
             <p className="text-slate-500 text-lg leading-relaxed text-justify">
-              Mr. Ajay Gupta (MSC. MEngg. in Polymer science & Technology from University of Sheffield, UK), is the 
-              first person to introduce and manufacture Crosslinked Polyethylene Foams in India. Paramount Foams Pvt. Ltd. 
-              has now started Insulogy Brand XPE/XLPE foam for Thermal & Sound Insulation.
+              Mr. Ajay Gupta (MSC. MEngg. in Polymer science & Technology from University of Sheffield, UK), is the
+              first person to introduce and manufacture Crosslinked Polyethylene Foams in India. Paramount Foams Pvt. Ltd.
+              has now started{' '}
+              <Link href="/solutions/insulation-thermal/xpe-foam" className={inlineLink}>
+                Insulogy Brand XPE/XLPE foam
+              </Link>{' '}
+              for Thermal & Sound Insulation.
               
               Insulogy (Insulation + Technology) by Paramount is Crosslinked Closed cell Polyethylene foam produced by 
               crosslinking the Ethylene molecules TRI-Dimensionally thus providing very good mechanical strength and 
@@ -99,7 +111,19 @@ export default function AboutPage() {
               by Paramount also provides excellent sound Insulation and capable of dampening vibrations.    
 
               It is specified across HVAC, automotive, PEB structures, defence, sports, and waterproofing. 
-              From sheets, rolls, and pre-formed pipes to camping mats, play mats, and sports flooring, every product
+              From sheets, rolls, and{' '}
+              <Link href="/solutions/insulation-thermal/pipe-insulation-foam" className={inlineLink}>
+                pre-formed pipes
+              </Link>{' '}
+              to{' '}
+              <Link href="/solutions/sports-fitness/camping-mat" className={inlineLink}>
+                camping mats
+              </Link>
+              ,{' '}
+              <Link href="/solutions/kids-education/play-mat" className={inlineLink}>
+                baby play mats
+              </Link>
+              , and sports flooring, every product
               is engineered and made at our own plant in Sonipat.
             </p>
             </div>

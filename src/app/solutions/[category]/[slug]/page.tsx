@@ -30,12 +30,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) return {};
+  // `seoTitle` replaces the layout's `%s | Paramount Foams Pvt Ltd` template
+  // outright, so a page whose display name leads with the brand can still lead
+  // its title with the term buyers search. Products without one keep the
+  // template. `product.name` stays the display string everywhere on the page.
+  const shareTitle = product.seoTitle ?? `${product.name} | ${SITE_NAME}`;
   return {
-    title: product.name,
+    title: product.seoTitle ? { absolute: product.seoTitle } : product.name,
     description: product.shortDescription,
     ...pageMetadata({
       path: `/solutions/${product.category}/${product.slug}`,
-      title: `${product.name} | ${SITE_NAME}`,
+      title: shareTitle,
       description: product.shortDescription,
       image: { url: product.image, alt: product.name },
     }),
@@ -56,31 +61,13 @@ export default async function ProductDetailPage({ params }: Props) {
     .filter((p) => p.slug !== slug)
     .slice(0, 3);
 
-  const productJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: product.name,
-    description: product.shortDescription,
-    image: `${SITE_URL}${product.image}`,
-    category: cat?.name,
-    brand: { '@type': 'Brand', name: 'Insulogy' },
-    manufacturer: { '@type': 'Organization', name: SITE_NAME },
-    url: `${SITE_URL}/solutions/${product.category}/${product.slug}/`,
-    // Every grade is made to order in bulk, so there is no list price to
-    // publish. Google accepts an offer without a price as long as the
-    // availability and the seller are stated, and having the node at all makes
-    // the page eligible for product treatment in results.
-    offers: {
-      '@type': 'Offer',
-      availability: 'https://schema.org/InStock',
-      priceCurrency: 'INR',
-      url: `${SITE_URL}/contact/`,
-      seller: { '@type': 'Organization', name: SITE_NAME },
-      areaServed: 'IN',
-      businessFunction: 'https://purl.org/goodrelations/v1#Sell',
-    },
-  };
-
+  // No Product structured data on purpose. Google only accepts a Product node
+  // that carries a price (in `offers`), a review, or an aggregate rating, and
+  // every grade here is quoted to order with no reviews on the site. The
+  // priceless Offer this page used to emit was reported in Search Console as an
+  // invalid item under both Product snippets and Merchant listings ("Either
+  // price or priceSpecification.price should be specified"). Re-add it only
+  // with a real published price, never a placeholder.
   const faqJsonLd = product.faqs?.length
     ? {
         '@context': 'https://schema.org',
@@ -113,10 +100,6 @@ export default async function ProductDetailPage({ params }: Props) {
 
   return (
     <PageWrapper>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}

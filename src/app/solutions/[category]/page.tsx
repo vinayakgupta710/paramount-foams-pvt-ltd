@@ -24,12 +24,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category } = await params;
   const cat = getCategoryBySlug(category);
   if (!cat) return {};
+  // See the note on seoTitle in the product page: it replaces the title
+  // template rather than feeding it, and leaves `cat.name` as the display string.
+  const shareTitle = cat.seoTitle ?? `${cat.name} | ${SITE_NAME}`;
   return {
-    title: cat.name,
+    title: cat.seoTitle ? { absolute: cat.seoTitle } : cat.name,
     description: cat.description,
     ...pageMetadata({
       path: `/solutions/${cat.slug}`,
-      title: `${cat.name} | ${SITE_NAME}`,
+      title: shareTitle,
       description: cat.description,
     }),
   };
