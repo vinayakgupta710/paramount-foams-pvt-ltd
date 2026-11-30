@@ -56,3 +56,31 @@ html {
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
 }
+
+/* Print: product datasheets and the spec comparison print as clean A4. */
+@page {
+  size: A4;
+  margin: 14mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+  }
+
+  /* While the spec comparison prints, hide everything else on the page. */
+  body.print-compare * {
+    visibility: hidden;
+  }
+  body.print-compare .print-compare-area,
+  body.print-compare .print-compare-area * {
+    visibility: visible;
+  }
+  body.print-compare .print-compare-area {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    box-shadow: none !important;
+  }
+}

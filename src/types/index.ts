@@ -35,6 +35,15 @@ export interface Product {
   name: string;
   slug: string;
   category: CategorySlug;
+  /**
+   * Set to 'consumer' for finished retail products (mats, pool covers). They
+   * are listed apart from the industrial range in the navigation and the
+   * catalogue so engineering buyers see a focused B2B list. Leave unset for
+   * industrial products. This does not change the URL.
+   */
+  audience?: 'consumer';
+  /** One short line of headline specs, shown in the mega-menu. */
+  quickSpec?: string;
   shortDescription: string;
   description: string;
   specs: ProductSpec[];
@@ -121,6 +130,13 @@ export interface Application {
   slug: string;
   description: string;
   /**
+   * Two-line card summary for the home carousel and the industries grid. The
+   * full `description` belongs on the detail page; on a card it ran to five or
+   * six lines (the PEB one most of all) and buried the one thing a buyer is
+   * scanning for. Keep it under about 110 characters.
+   */
+  summary?: string;
+  /**
    * The one property that dominates in this sector, shown on the application
    * card. Every sector uses the same base foam, so what actually differs is
    * which of its properties the job leans on, and that is the useful thing to
@@ -139,6 +155,67 @@ export interface Application {
    * worked into the title, H1, and body copy of the matching page, which is
    * what actually ranks. Full inventory in docs/seo-keywords.txt.
    */
+  keywords?: string[];
+}
+
+/** One titled block of prose inside a guide. */
+export interface GuideSection {
+  heading: string;
+  paragraphs: string[];
+  points?: string[];
+}
+
+/** A numbered "how to fix it" step on a problem guide. */
+export interface GuideStep {
+  label: string;
+  title: string;
+  body: string;
+}
+
+export interface GuideComparisonRow {
+  label: string;
+  ours: string;
+  theirs: string;
+}
+
+/** The side-by-side table and "choose which when" lists on a comparison guide. */
+export interface GuideComparison {
+  ourLabel: string;
+  theirLabel: string;
+  rows: GuideComparisonRow[];
+  chooseOurs: string[];
+  chooseTheirs: string[];
+}
+
+/**
+ * A plain-language guide under /guides. These exist to catch the searches that
+ * product pages cannot: buyers who describe a problem ("tin shed too hot",
+ * "AC pipe dripping") rather than name a material, and buyers comparing XLPE
+ * with something they already know. Copy here must stay honest about where
+ * the other material is the better choice; that candour is the brand.
+ */
+export interface Guide {
+  slug: string;
+  kind: 'problem' | 'comparison';
+  /** H1, card title, and breadcrumb label. */
+  title: string;
+  /** Complete <title>, replacing the layout template. Keep under ~60 chars. */
+  seoTitle: string;
+  /** Meta description, hero subtitle, and card summary. */
+  description: string;
+  image: string;
+  /** Three or four bullets answering the question outright, shown first. */
+  shortAnswer: string[];
+  intro: string[];
+  steps?: GuideStep[];
+  comparison?: GuideComparison;
+  sections: GuideSection[];
+  productSlugs: string[];
+  /** Applications pages that should link back to this guide. */
+  applicationSlugs: string[];
+  relatedSlugs: string[];
+  faqs: ProductFaq[];
+  /** Target search terms, for planning only; not rendered. */
   keywords?: string[];
 }
 

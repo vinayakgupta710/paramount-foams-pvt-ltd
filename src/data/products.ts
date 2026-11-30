@@ -9,6 +9,7 @@ export const products: Product[] = [
     // insulation", "XLPE foam") rather than leading with the brand alone.
     name: 'Insulogy XPE/XLPE Foam Insulation',
     slug: 'xpe-foam',
+    quickSpec: '25 to 120 kg/m³, 2 to 100 mm',
     seoTitle: 'XPE & XLPE Foam Insulation Manufacturer | Paramount Foams',
     faqs: [
       {
@@ -78,7 +79,7 @@ export const products: Product[] = [
       'Chemically stable, odourless, and weather resistant',
       'Available in conductive, ESD, antibacterial, FR, and UV-resistant variants',
     ],
-    applicationSlugs: ['insulation', 'automotive', 'construction', 'sports', 'foam-tape', 'packaging-oem'],
+    applicationSlugs: ['hvac', 'automotive', 'construction', 'sports', 'foam-tape', 'packaging-oem'],
     keywords: [
       'Insulogy XPE',
       'Insulogy XLPE',
@@ -108,7 +109,8 @@ export const products: Product[] = [
   {
     id: 'p102',
     name: 'XPE/XLPE Foam Tube for Insulation',
-    slug: 'ixpe-foam-tube-for-insulation',
+    slug: 'xpe-foam-tube-for-insulation',
+    quickSpec: '3 to 35 mm wall, Class O',
     seoTitle: 'XPE Foam Pipe Insulation Tubes, India | Paramount Foams',
     faqs: [
       {
@@ -159,7 +161,7 @@ export const products: Product[] = [
       'Customisable print and colour for system identification',
       'Suited to HVAC, construction, industrial, and automotive AC systems',
     ],
-    applicationSlugs: ['insulation', 'construction', 'automotive'],
+    applicationSlugs: ['hvac', 'construction', 'automotive'],
     keywords: [
       'IXPE foam tube',
       'AC pipe insulation',
@@ -185,6 +187,7 @@ export const products: Product[] = [
     id: 'p202',
     name: 'IXPE Foam',
     slug: 'ixpe-foam',
+    quickSpec: 'From 0.15 mm, up to 2400 mm wide',
     seoTitle: 'IXPE Foam Manufacturer in India | Paramount Foams',
     faqs: [
       {
@@ -231,7 +234,7 @@ export const products: Product[] = [
       'Available in flame-retardant and conductive variants',
       'Consistent gauge tolerance across wide rolls',
     ],
-    applicationSlugs: ['construction', 'insulation', 'automotive', 'sports', 'foam-tape', 'packaging-oem'],
+    applicationSlugs: ['construction', 'hvac', 'automotive', 'sports', 'foam-tape', 'packaging-oem'],
     keywords: [
       'IXPE foam',
       'irradiation cross-linked polyethylene foam',
@@ -253,6 +256,7 @@ export const products: Product[] = [
     id: 'p203',
     name: 'Ultra Thin IXPE Foam',
     slug: 'ultra-thin-ixpe-foam',
+    quickSpec: '0.8 to 3 mm tape and gasket carrier',
     seoTitle: 'Ultra Thin IXPE Foam Manufacturer | Paramount Foams',
     faqs: [
       {
@@ -312,7 +316,7 @@ export const products: Product[] = [
       'Compatible with acrylic, rubber, and silicone PSAs',
       'Applications include foam tapes, under floor tiles, automative, defence and packaging',
     ],
-    applicationSlugs: ['foam-tape', 'packaging-oem', 'insulation'],
+    applicationSlugs: ['foam-tape', 'packaging-oem', 'hvac'],
     keywords: [
       'ultra thin IXPE foam',
       'thin IXPE film',
@@ -335,7 +339,8 @@ export const products: Product[] = [
   {
     id: 'p204',
     name: 'Roof Thermal Insulation/PEB Roof Insulation',
-    slug: 'thermal-duct-insulation-foam',
+    slug: 'peb-roof-insulation-foam',
+    quickSpec: 'Foil faced, up to 95% radiant reflectance',
     seoTitle: 'PEB Roof Insulation Foam, India | Paramount Foams',
     faqs: [
       {
@@ -380,7 +385,7 @@ export const products: Product[] = [
       'Reduces duct-borne noise and rumble',
       'Dust-free, fibre-free, odourless, and easy to cut',
     ],
-    applicationSlugs: ['insulation', 'construction'],
+    applicationSlugs: ['hvac', 'construction'],
     keywords: [
       'thermal insulation foam',
       'duct insulation foam',
@@ -410,6 +415,7 @@ export const products: Product[] = [
     id: 'p205',
     name: 'Pipe Insulation Foam',
     slug: 'pipe-insulation-foam',
+    quickSpec: 'Pipe ID 6.3 to 88.9 mm',
     seoTitle: 'Pipe Insulation Foam Manufacturer | Paramount Foams',
     faqs: [
       {
@@ -455,7 +461,7 @@ export const products: Product[] = [
       'Optional foil jacket for UV and radiant heat exposure',
       'Low thermal conductivity reduces energy loss across the run',
     ],
-    applicationSlugs: ['insulation'],
+    applicationSlugs: ['hvac'],
     keywords: [
       'pipe insulation foam',
       'XLPE pipe insulation',
@@ -478,6 +484,7 @@ export const products: Product[] = [
     id: 'p206',
     name: 'Open Cell Acoustic Foam',
     slug: 'open-cell-foam',
+    quickSpec: 'NRC 0.5 at 10 mm, UL HF-1',
     seoTitle: 'Open Cell Acoustic Foam Manufacturer | Paramount Foams',
     faqs: [
       {
@@ -518,7 +525,7 @@ export const products: Product[] = [
       'Laminatable with foil, film, or fabric facings',
       'Die-cuttable into headliners, panels, and gaskets',
     ],
-    applicationSlugs: ['insulation', 'automotive', 'construction', 'packaging-oem'],
+    applicationSlugs: ['hvac', 'automotive', 'construction', 'packaging-oem'],
     keywords: [
       'open cell polyolefin foam',
       'open cell PE foam',
@@ -542,6 +549,7 @@ export const products: Product[] = [
     id: 'p207',
     name: 'Oxide-Acetete Foam',
     slug: 'oxide-acetete-foam',
+    quickSpec: 'Soft, Class O and Class 1 fire rated',
     seoTitle: 'Oxide-Acetete Foam Manufacturer, India | Paramount Foams',
     faqs: [
       {
@@ -597,7 +605,7 @@ export const products: Product[] = [
       'UV resistant in bare-foam form, suitable for exposed runs',
       'CFC and HCFC free, RoHS compliant',
     ],
-    applicationSlugs: ['insulation', 'construction'],
+    applicationSlugs: ['hvac', 'construction'],
     // "Oxide acetate" is a copyrighted name that we cannot use in our own
     // copy, so the product name, the visible text, and the URL slug all use
     // the deliberate "acetete" variant. This is intentional: do not "correct"
@@ -626,11 +634,13 @@ export const products: Product[] = [
     ],
   },
 
-  // ── Sports & Fitness ──────────────────────────────────────────────────────
+  // ── Sports & Leisure ──────────────────────────────────────────────────────
   {
     id: 'p103',
     name: 'XPE Camping Mat',
     slug: 'camping-mat',
+    quickSpec: 'Foldable, 420 g',
+    audience: 'consumer',
     seoTitle: 'XPE Foam Camping Mat Manufacturer | Paramount Foams',
     faqs: [
       {
@@ -709,6 +719,8 @@ export const products: Product[] = [
     id: 'p104',
     name: 'Floating Mat',
     slug: 'floating-mat',
+    quickSpec: 'Three-layer tear-proof XPE',
+    audience: 'consumer',
     seoTitle: 'Foam Floating Mat Manufacturer | Paramount Foams',
     faqs: [
       {
@@ -780,6 +792,7 @@ export const products: Product[] = [
     id: 'p105',
     name: 'Shock Pad',
     slug: 'shock-pad',
+    quickSpec: 'Artificial turf underlay',
     seoTitle: 'Artificial Turf Shock Pad Manufacturer | Paramount Foams',
     faqs: [
       {
@@ -837,6 +850,8 @@ export const products: Product[] = [
     id: 'p106',
     name: 'Pool Cover',
     slug: 'pool-cover',
+    quickSpec: '3 or 7 mm, 100 m rolls',
+    audience: 'consumer',
     seoTitle: 'XPE Foam Pool Cover Manufacturer | Paramount Foams',
     faqs: [
       {
@@ -908,6 +923,8 @@ export const products: Product[] = [
     // also folds, but this page is the one that owns "foldable mat".
     name: 'Foldable XPE Baby Play Mat',
     slug: 'play-mat',
+    quickSpec: 'Foldable, BPA free',
+    audience: 'consumer',
     seoTitle: 'Foldable Baby Play Mat Manufacturer, India | Paramount Foams',
     faqs: [
       {

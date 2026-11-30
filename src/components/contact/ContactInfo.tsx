@@ -1,5 +1,5 @@
 import { MapPin, Phone, Mail, MessageCircle, Clock } from 'lucide-react';
-import { CONTACT_EMAILS, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF } from '@/lib/contact';
+import { PUBLIC_EMAILS, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF } from '@/lib/contact';
 
 export function ContactInfo() {
   return (
@@ -40,7 +40,7 @@ export function ContactInfo() {
           <Mail className="w-5 h-5 text-accent mt-0.5 shrink-0" />
           <div>
             <p className="font-semibold text-primary-900 text-sm mb-1">Email</p>
-            {CONTACT_EMAILS.map((email) => (
+            {PUBLIC_EMAILS.map((email) => (
               <a key={email} href={`mailto:${email}`} className="block text-primary-600 hover:text-primary-800 text-sm">{email}</a>
             ))}
           </div>

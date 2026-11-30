@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { SALES_EMAIL } from '@/lib/contact';
 
 // Canonical, absolute base URL of the live site. Used for metadataBase
 // (Open Graph / canonical resolution), the sitemap, and robots.txt.
@@ -68,7 +69,10 @@ export const BRAND_KEYWORDS: string[] = [
  * TODO: add both Google Business Profile URLs here as soon as they are created
  * and verified. A LinkedIn *company* page is also still outstanding: the URL in
  * SOCIAL_PROFILES is a personal member profile (/in/), which is a weaker entity
- * signal than a /company/ page for an Organization.
+ * signal than a /company/ page for an Organization. Swap it for the
+ * linkedin.com/company/... URL once that page exists. The Facebook URL is the
+ * page's public /p/ address; if a username is ever set on the page, use
+ * facebook.com/<username> instead.
  */
 export const COMPANY_PROFILES: string[] = [
   'https://www.indiamart.com/paramount-foams/',
@@ -87,7 +91,7 @@ export const COMPANY_PROFILES: string[] = [
 export const SOCIAL_PROFILES: { label: string; href: string }[] = [
   { label: 'Instagram', href: 'https://www.instagram.com/insulogy/' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/insulogy-by-paramount-58a156428/' },
-  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61593145947284' },
+  { label: 'Facebook', href: 'https://www.facebook.com/p/Insulogy-ByParamount-61593145947284/' },
 ];
 
 /**
@@ -171,7 +175,7 @@ export const ORGANIZATION_JSON_LD = {
   contactPoint: {
     '@type': 'ContactPoint',
     telephone: '+91-92170-02767',
-    email: 'cmoasaf@foamparamount.com',
+    email: SALES_EMAIL,
     contactType: 'sales',
     areaServed: 'IN',
   },
@@ -193,7 +197,7 @@ export const LOCATIONS_JSON_LD = [
     url: SITE_URL,
     image: `${SITE_URL}/paramount-foams-logo.png`,
     telephone: '+91-92170-02767',
-    email: 'cmoasaf@foamparamount.com',
+    email: SALES_EMAIL,
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'O1 and O1A, Industrial Area',
@@ -212,7 +216,7 @@ export const LOCATIONS_JSON_LD = [
     url: SITE_URL,
     image: `${SITE_URL}/paramount-foams-logo.png`,
     telephone: '+91-92170-02767',
-    email: 'cmoasaf@foamparamount.com',
+    email: SALES_EMAIL,
     address: {
       '@type': 'PostalAddress',
       streetAddress: '350, SF, Tarun Enclave, Pitampura',

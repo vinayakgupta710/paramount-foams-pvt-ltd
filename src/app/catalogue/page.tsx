@@ -5,7 +5,7 @@ import { pageMetadata, SITE_NAME } from '@/lib/site';
 import { MobileRedirect } from './MobileRedirect';
 
 const BROCHURE_PDF = '/FoldingMatBrochure.pdf';
-const BACK_HREF = '/solutions/kids-education/play-mat/';
+const BACK_HREF = '/products/kids-education/play-mat/';
 
 export const metadata: Metadata = {
   title: 'Folding Mat Brochure',

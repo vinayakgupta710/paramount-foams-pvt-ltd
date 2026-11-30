@@ -4,25 +4,10 @@ import { useState } from 'react';
 import { MapPin, Building2, Factory } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Container } from '@/components/layout/Container';
+import { locations } from '@/data/locations';
 
-const locations = [
-  {
-    id: 'factory' as const,
-    label: 'Factory',
-    sublabel: 'Manufacturing Unit',
-    icon: Factory,
-    address: 'O1 and O1A, Industrial Area, Sonipat-131001, Haryana, India',
-    mapSrc: 'https://maps.google.com/maps?q=Industrial+Area+Sonipat+Haryana+131001+India&output=embed',
-  },
-  {
-    id: 'office' as const,
-    label: 'Office',
-    sublabel: 'Delhi Office',
-    icon: Building2,
-    address: '350, SF, Tarun Enclave, Pitampura, New Delhi-110034, India',
-    mapSrc: 'https://maps.google.com/maps?q=350+Tarun+Enclave+Pitampura+New+Delhi+110034&output=embed',
-  },
-];
+// Shared with the footer maps; the icon is the only thing local to this view.
+const icons = { factory: Factory, office: Building2 } as const;
 
 export function LocationsMap() {
   const [selected, setSelected] = useState<'factory' | 'office'>('factory');
@@ -38,7 +23,9 @@ export function LocationsMap() {
           {/* Sidebar */}
           <div className="lg:w-72 shrink-0 flex flex-col border-b lg:border-b-0 lg:border-r border-slate-100">
             <div className="flex lg:flex-col">
-              {locations.map(({ id, label, sublabel, icon: Icon, address }) => (
+              {locations.map(({ id, label, sublabel, address }) => {
+                const Icon = icons[id];
+                return (
                 <button
                   key={id}
                   onClick={() => setSelected(id)}
@@ -85,7 +72,8 @@ export function LocationsMap() {
                     </div>
                   </div>
                 </button>
-              ))}
+                );
+              })}
             </div>
 
             {/* Bottom address on mobile (shown below selector, full width) */}

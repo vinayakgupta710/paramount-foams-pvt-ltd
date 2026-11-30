@@ -2,6 +2,9 @@ import type { Metadata } from 'next';
 import { Inter, Sora } from 'next/font/google';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
+import { LeadChannels } from '@/components/layout/LeadChannels';
+import { Analytics } from '@/components/layout/Analytics';
+import { SampleKitProvider } from '@/components/sample-kit/SampleKitContext';
 import { SITE_URL, ORGANIZATION_JSON_LD, OG_IMAGE } from '@/lib/site';
 import './globals.css';
 
@@ -59,9 +62,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_JSON_LD) }}
         />
-        <Navbar />
-        <div className="flex-1">{children}</div>
-        <Footer />
+        <SampleKitProvider>
+          <Navbar />
+          <div className="flex-1">{children}</div>
+          <Footer />
+          <LeadChannels />
+        </SampleKitProvider>
+        <Analytics />
       </body>
     </html>
   );

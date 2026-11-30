@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CheckCircle, XCircle, ArrowLeft } from 'lucide-react';
+import { CheckCircle, XCircle, ArrowLeft, ArrowRight } from 'lucide-react';
 import { PageWrapper } from '@/components/layout/PageWrapper';
 import { Container } from '@/components/layout/Container';
 import { ProductGrid } from '@/components/products/ProductGrid';
@@ -11,7 +11,11 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Badge } from '@/components/ui/Badge';
 import { getApplicationBySlug, applications } from '@/data/applications';
 import { getProductsBySlugs } from '@/data/products';
+import { getGuidesForApplication } from '@/data/guides';
+import { RelatedGuides } from '@/components/guides/RelatedGuides';
 import { SITE_URL, SITE_NAME, pageMetadata } from '@/lib/site';
+import { quoteHref } from '@/lib/contact';
+import { Button } from '@/components/ui/Button';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -29,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: app.name,
     description: app.description,
     ...pageMetadata({
-      path: `/applications/${app.slug}`,
+      path: `/industries/${app.slug}`,
       title: `${app.name} | ${SITE_NAME}`,
       description: app.description,
       image: { url: app.image, alt: app.name },
@@ -43,14 +47,15 @@ export default async function ApplicationDetailPage({ params }: Props) {
   if (!app) notFound();
 
   const linkedProducts = getProductsBySlugs(app.linkedProductSlugs);
+  const guidesForApp = getGuidesForApplication(app.slug);
 
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-      { '@type': 'ListItem', position: 2, name: 'Applications', item: `${SITE_URL}/applications/` },
-      { '@type': 'ListItem', position: 3, name: app.name, item: `${SITE_URL}/applications/${app.slug}/` },
+      { '@type': 'ListItem', position: 2, name: 'Industries', item: `${SITE_URL}/industries/` },
+      { '@type': 'ListItem', position: 3, name: app.name, item: `${SITE_URL}/industries/${app.slug}/` },
     ],
   };
 
@@ -66,7 +71,7 @@ export default async function ApplicationDetailPage({ params }: Props) {
           <nav className="flex items-center gap-2 text-sm text-slate-500">
             <Link href="/" className="hover:text-primary-700">Home</Link>
             <span>/</span>
-            <Link href="/applications" className="hover:text-primary-700">Applications</Link>
+            <Link href="/industries" className="hover:text-primary-700">Industries</Link>
             <span>/</span>
             <span className="text-primary-900 font-medium">{app.name}</span>
           </nav>
@@ -89,13 +94,17 @@ export default async function ApplicationDetailPage({ params }: Props) {
 
             <ScrollReveal immediate>
               <div>
-                <Badge variant="primary" className="mb-4">Application</Badge>
+                <Badge variant="primary" className="mb-4">Industry</Badge>
                 <h1 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 mb-4">
                   {app.name}
                 </h1>
-                <p className="text-slate-600 text-lg leading-relaxed">
+                <p className="text-slate-600 text-lg leading-relaxed mb-8">
                   {app.description}
                 </p>
+                <Button href={quoteHref({ application: app.slug })} size="lg">
+                  Request a quote for {app.name}
+                  <ArrowRight className="w-5 h-5" />
+                </Button>
               </div>
             </ScrollReveal>
           </div>
@@ -168,14 +177,16 @@ export default async function ApplicationDetailPage({ params }: Props) {
         </section>
       )}
 
+      <RelatedGuides guides={guidesForApp} className="bg-white pt-4 pb-16" />
+
       {/* Recommended Solutions */}
       {linkedProducts.length > 0 && (
         <section className="bg-white py-16">
           <Container size="wide">
             <ScrollReveal>
               <SectionHeading
-                eyebrow="Recommended Solutions"
-                title="Solutions for This Application"
+                eyebrow="Recommended products"
+                title={`Products for ${app.name}`}
                 align="left"
               />
             </ScrollReveal>
@@ -189,8 +200,8 @@ export default async function ApplicationDetailPage({ params }: Props) {
       {/* Back */}
       <div className="bg-white py-8">
         <Container size="content">
-          <Link href="/applications" className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm">
-            <ArrowLeft className="w-4 h-4" /> Back to Applications
+          <Link href="/industries" className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-800 font-medium text-sm">
+            <ArrowLeft className="w-4 h-4" /> Back to all industries
           </Link>
         </Container>
       </div>

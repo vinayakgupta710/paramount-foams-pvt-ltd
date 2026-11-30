@@ -7,6 +7,9 @@ import { FeaturedCategories } from '@/components/home/FeaturedCategories';
 import { MaterialExplainer } from '@/components/home/MaterialExplainer';
 import { WhyUsSection } from '@/components/home/WhyUsSection';
 import { CTAStrip } from '@/components/home/CTAStrip';
+import { TrustStrip } from '@/components/home/TrustStrip';
+import { EngineeringFaq } from '@/components/home/EngineeringFaq';
+import { IndustryExplorer } from '@/components/home/IndustryExplorer';
 
 const TITLE = 'Paramount Foams Pvt Ltd - Engineering Excellence in XLPE Foam';
 const DESCRIPTION =
@@ -22,11 +25,14 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      {/* <TrustedBySection /> */}
-      {/* <StatsBar /> */}
+      <TrustStrip />
+      {/* <TrustedBySection /> unverified placeholder logos, see TrustStrip */}
+      {/* <StatsBar /> unverified figures, see TrustStrip */}
       <FeaturedCategories />
+      <IndustryExplorer />
       <WhyUsSection />
       <MaterialExplainer />
+      <EngineeringFaq />
       <CTAStrip />
     </>
   );

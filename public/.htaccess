@@ -17,7 +17,7 @@
 # ---------------------------------------------------------------------------
 # Directory listings
 # ---------------------------------------------------------------------------
-# Asset folders under public/ share a URL namespace with real routes, so
+# Asset folders under public/ share a URL namespace with routes, so
 # /solutions/camping-mat/ resolves to an image directory rather than a page.
 # Without this, Apache serves a browsable "Index of" listing there: a crawlable
 # HTTP 200 page with no content, competing with the real product page.
@@ -31,6 +31,38 @@ Options -Indexes
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # -------------------------------------------------------------------------
+  # Retired URLs
+  # -------------------------------------------------------------------------
+  # Static export cannot emit redirects, so slug changes are handled here.
+  # These sit above the host rules and point at the absolute canonical URL,
+  # so an old www or http link reaches the new page in a single hop rather
+  # than bouncing through the host redirect first.
+  #
+  # Renamed 30 Nov 2026 because each slug described a different product from
+  # the page it served (website audit, P0):
+  #   thermal-duct-insulation-foam   served "Roof Thermal Insulation/PEB Roof Insulation"
+  #   ixpe-foam-tube-for-insulation  served "XPE/XLPE Foam Tube for Insulation"
+  #   applications/insulation        served "HVAC Systems"
+  # They point straight at the final /products and /industries URLs below,
+  # so they also take one hop, not two.
+  RewriteRule ^solutions/insulation-thermal/thermal-duct-insulation-foam/?$ https://foamparamount.com/products/insulation-thermal/peb-roof-insulation-foam/ [R=301,L]
+  RewriteRule ^solutions/insulation-thermal/ixpe-foam-tube-for-insulation/?$ https://foamparamount.com/products/insulation-thermal/xpe-foam-tube-for-insulation/ [R=301,L]
+  RewriteRule ^applications/insulation/?$ https://foamparamount.com/industries/hvac/ [R=301,L]
+
+  # Section renames, 30 Nov 2026: /solutions became /products and
+  # /applications became /industries, to match the navigation labels. Every
+  # page under the old prefix moves to the same path under the new one.
+  #
+  # Product and industry IMAGES were not moved: they still live under
+  # public/solutions/ and public/applications/. The !-f condition leaves any
+  # real file alone, so only page URLs are redirected. Each RewriteCond only
+  # applies to the rule directly below it, hence the repeat.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^solutions(/.*)?$ https://foamparamount.com/products$1 [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^applications(/.*)?$ https://foamparamount.com/industries$1 [R=301,L]
+
   RewriteCond %{HTTP_HOST} ^www\.foamparamount\.com [NC]
   RewriteRule ^(.*)$ https://foamparamount.com/$1 [R=301,L]
 
@@ -38,12 +70,6 @@ Options -Indexes
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^(.*)$ https://foamparamount.com/$1 [R=301,L]
-
-  # -------------------------------------------------------------------------
-  # Retired URLs
-  # -------------------------------------------------------------------------
-  # Static export cannot emit redirects, so any future slug change goes here.
-  # (None currently.)
 </IfModule>
 
 # ---------------------------------------------------------------------------

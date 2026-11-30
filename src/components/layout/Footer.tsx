@@ -3,8 +3,10 @@ import Image from 'next/image';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 import { products } from '@/data/products';
 import { Container } from '@/components/layout/Container';
-import { CONTACT_EMAILS, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF } from '@/lib/contact';
+import { PUBLIC_EMAILS, PHONE_DISPLAY, WHATSAPP_URL, TEL_HREF } from '@/lib/contact';
 import { SOCIAL_PROFILES } from '@/lib/site';
+import { locations } from '@/data/locations';
+import { FooterMaps } from '@/components/layout/FooterMaps';
 
 // Icons for SOCIAL_PROFILES, keyed by its `label`. These are inline SVG rather
 // than lucide imports because lucide dropped its brand icons in v1. All three
@@ -35,7 +37,9 @@ const socialIcons: Record<string, React.ReactNode> = {
 const quickLinks = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
-  { label: 'Applications', href: '/applications' },
+  { label: 'All Products', href: '/products' },
+  { label: 'Industries', href: '/industries' },
+  { label: 'Guides', href: '/guides' },
   { label: 'Quality & Testing', href: '/quality' },
   { label: 'Downloads', href: '/downloads' },
   { label: 'Contact Us', href: '/contact' },
@@ -43,7 +47,8 @@ const quickLinks = [
 
 export function Footer() {
   return (
-    <footer className="bg-surface border-t border-slate-200 text-slate-600">
+    // Bottom padding on mobile clears the sticky Call / WhatsApp / Quote bar.
+    <footer className="bg-surface border-t border-slate-200 text-slate-600 pb-16 lg:pb-0 print:hidden">
       <Container size="content" className="py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
@@ -57,9 +62,13 @@ export function Footer() {
                 className="h-12 w-auto"
               />
             </Link>
-            <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              Precision-engineered XLPE foam, made in India. We manufacture cross-linked
-              polyethylene foam solutions for thermal and acoustic insulation for HVAC, construction, automotive, defence etc.
+            <p className="text-slate-600 text-sm leading-relaxed mb-3">
+              Paramount Foams Pvt Ltd manufactures cross-linked polyethylene (XPE and XLPE) foam in
+              India for thermal and acoustic insulation across HVAC, construction, automotive,
+              packaging, and sport.
+            </p>
+            <p className="text-slate-500 text-xs leading-relaxed mb-6">
+              Insulogy is the insulation brand of Paramount Foams Pvt Ltd.
             </p>
             <a
               href={WHATSAPP_URL}
@@ -84,7 +93,7 @@ export function Footer() {
               {products.map((p) => (
                 <li key={p.slug}>
                   <Link
-                    href={`/solutions/${p.category}/${p.slug}`}
+                    href={`/products/${p.category}/${p.slug}`}
                     className="text-slate-600 hover:text-accent text-sm transition-colors"
                   >
                     {p.name}
@@ -115,22 +124,17 @@ export function Footer() {
           <div>
             <h3 className="font-heading font-semibold text-primary-900 mb-4">Contact Us</h3>
             <ul className="space-y-3">
-              <li className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" />
-                <span className="text-slate-600 text-sm">
-                  <span className="font-semibold text-primary-900">Delhi Office:</span><br />
-                  350, SF, Tarun Enclave,<br />
-                  Pitampura, New Delhi-110034
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" />
-                <span className="text-slate-600 text-sm">
-                  <span className="font-semibold text-primary-900">Factory:</span><br />
-                  O1 and O1A, Industrial Area,<br />
-                  Sonipat-131001, Haryana
-                </span>
-              </li>
+              {locations.map((loc) => (
+                <li key={loc.id} className="flex items-start gap-3">
+                  <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" aria-hidden="true" />
+                  <span className="text-slate-600 text-sm">
+                    <span className="font-semibold text-primary-900">{loc.label}:</span>
+                    {loc.lines.map((line) => (
+                      <span key={line} className="block">{line}</span>
+                    ))}
+                  </span>
+                </li>
+              ))}
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent shrink-0" />
                 <a href={TEL_HREF} className="text-slate-600 hover:text-accent text-sm transition-colors">
@@ -140,7 +144,7 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Mail className="w-4 h-4 text-accent mt-0.5 shrink-0" />
                 <span className="flex flex-col gap-0.5">
-                  {CONTACT_EMAILS.map((email) => (
+                  {PUBLIC_EMAILS.map((email) => (
                     <a key={email} href={`mailto:${email}`} className="text-slate-600 hover:text-accent text-sm transition-colors">
                       {email}
                     </a>
@@ -150,6 +154,8 @@ export function Footer() {
             </ul>
           </div>
         </div>
+
+        <FooterMaps />
 
         <div className="border-t border-slate-200 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-slate-500 text-sm md:flex-1">

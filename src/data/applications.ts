@@ -2,7 +2,7 @@ import { Application } from '@/types';
 
 // Applications list aligned to cygtefa.com (the OEM whose foam catalogue we
 // represent in India). Order and copy follow cygtefa's published taxonomy:
-// Construction, Automotive, HVAC System, Foam Tape, ESD Solution, Packaging,
+// Construction, Automotive, HVAC Systems, Foam Tape, ESD Solutions, Packaging,
 // Sports & Leisure. Five legacy entries that are not part of the cygtefa
 // taxonomy are preserved below as block comments for future use.
 
@@ -11,6 +11,7 @@ export const applications: Application[] = [
     id: 'a006',
     name: 'Construction',
     slug: 'construction',
+    summary: 'Heat, water and sound insulation for roofs, walls and floors in one layer.',
     dominantConstraint: 'Heat, water and sound in one layer',
     description:
       'A single closed-cell sheet of cross-linked PE foam delivers thermal insulation, waterproofing, and sound control at once, which makes it a dependable material across modern construction and home-appliance assemblies. The same foam works from roof and wall systems through to floating floors and artificial-turf shock pads, keeping buildings quieter, drier, and more energy efficient.',
@@ -26,7 +27,7 @@ export const applications: Application[] = [
       '/applications/construction/foam-underlayment.jpg',
       '/applications/construction/pe-underlayment.jpg',
     ],
-    linkedProductSlugs: ['ixpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'thermal-duct-insulation-foam'],
+    linkedProductSlugs: ['xpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'peb-roof-insulation-foam'],
     keywords: [
       'foam for construction',
       'construction insulation foam',
@@ -51,6 +52,7 @@ export const applications: Application[] = [
     id: 'a013',
     name: 'PEB & Metal Buildings',
     slug: 'peb',
+    summary: 'Foil-faced XLPE that cuts solar heat and stops condensation under metal roofs.',
     dominantConstraint: 'Radiant heat through the roof deck',
     description:
       'Pre-engineered building insulation has one dominant job: stopping solar heat coming through the roof sheet. PEB structures, factories, warehouses, and logistics sheds gain and lose heat fast through their metal roof and wall panels, so metal building insulation belongs on the envelope rather than inside it. Our XLPE foam for PEB roofs is used as warehouse roof insulation and factory shed insulation across the industrial belt. This metal roof insulation foam is a closed-cell cross-linked polyethylene sheet laminated with a reflective aluminium foil facing, fixed under or over the metal deck to cut solar heat ingress, lower the cooling load, and stop condensation forming on the underside of the roof. The same foam works behind wall cladding to reduce thermal transmission through the building envelope, while the closed-cell structure dampens rain drumming and ambient noise. The result is a cooler, quieter, more energy-efficient working space that installs fast in long, low-waste rolls.',
@@ -59,7 +61,7 @@ export const applications: Application[] = [
       '/applications/peb/peb-wall.jpg',
       '/applications/peb/Untitled-design-19.jpg',
     ],
-    linkedProductSlugs: ['thermal-duct-insulation-foam', 'oxide-acetete-foam', 'xpe-foam', 'ixpe-foam'],
+    linkedProductSlugs: ['peb-roof-insulation-foam', 'oxide-acetete-foam', 'xpe-foam', 'ixpe-foam'],
     keywords: [
       'PEB insulation',
       'pre-engineered building insulation',
@@ -101,6 +103,7 @@ export const applications: Application[] = [
     id: 'a007',
     name: 'Automotive',
     slug: 'automotive',
+    summary: 'Lightweight foam for NVH control in door panels, headliners and floor mats.',
     dominantConstraint: 'Thin gauge and weight',
     description:
       'Across the automotive industry, foam earns its place by delivering NVH (noise, vibration, harshness) control and weight reduction in a single component. Our cross-linked polyolefin foams go into door panels, air ducts, headliners, sunvisors, sealing tape, and floor mats, helping manufacturers hit lightweighting targets while improving acoustic and thermal comfort inside the cabin.',
@@ -111,7 +114,7 @@ export const applications: Application[] = [
       '/applications/automotive/automotive-3-1.jpg',
       '/applications/automotive/automotive-4.jpg',
     ],
-    linkedProductSlugs: ['ixpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'open-cell-foam'],
+    linkedProductSlugs: ['xpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'open-cell-foam'],
     keywords: [
       'automotive foam',
       'automotive NVH foam',
@@ -133,8 +136,9 @@ export const applications: Application[] = [
   },
   {
     id: 'a005',
-    name: 'HVAC System',
-    slug: 'insulation',
+    name: 'HVAC Systems',
+    slug: 'hvac',
+    summary: 'Closed-cell insulation that stops condensation on ducts, AC and chilled pipes.',
     dominantConstraint: 'Condensation on cold surfaces',
     description:
       'With its low thermal conductivity, cross-linked polyolefin foam is a natural fit for HVAC systems. It insulates air ducts and large-diameter air-conditioning pipes against both heat loss and noise, wraps hot and cold water lines around the building, and uses its closed-cell wall to stop surface condensation while holding energy losses down across the whole run.',
@@ -145,7 +149,7 @@ export const applications: Application[] = [
       '/applications/hvac/central-air-conditioning-pipe-cladding.jpg',
       '/applications/hvac/Hot-and-cold-water-pipe-cladding.jpg',
     ],
-    linkedProductSlugs: ['ixpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'thermal-duct-insulation-foam', 'pipe-insulation-foam', 'open-cell-foam'],
+    linkedProductSlugs: ['xpe-foam-tube-for-insulation', 'xpe-foam', 'ixpe-foam', 'peb-roof-insulation-foam', 'pipe-insulation-foam', 'open-cell-foam'],
     keywords: [
       'HVAC insulation foam',
       'AC duct insulation',
@@ -168,6 +172,7 @@ export const applications: Application[] = [
     id: 'a011',
     name: 'Foam Tape',
     slug: 'foam-tape',
+    summary: 'A stable, uniform foam carrier for industrial, automotive and medical tapes.',
     dominantConstraint: 'A consistent web, every run',
     description:
       'Closed-cell polyethylene foam makes a stable, heat-insulating carrier for adhesive tapes used across building, automotive, and industrial sectors. One foam chemistry carries through industrial, electronic, and medical-grade tapes, and can be supplied in a flame-retardant grade when codes or specifications call for it.',
@@ -200,8 +205,9 @@ export const applications: Application[] = [
   },
   {
     id: 'a012',
-    name: 'ESD Solution',
+    name: 'ESD Solutions',
     slug: 'esd-solution',
+    summary: 'Anti-static conductive IXPE that cushions electronics in storage and transit.',
     dominantConstraint: 'Static charge, not just cushioning',
     description:
       'Static-sensitive electronics need a cushion that guards against impact and electrostatic discharge at the same time. Our conductive IXPE grade is permanently anti-static, environmentally friendly, and odourless, and it supports glue-free heat-bonded processing, which makes it a dependable choice for protecting components, boards, and devices in storage and transit.',
@@ -235,6 +241,7 @@ export const applications: Application[] = [
     id: 'a010',
     name: 'Packaging',
     slug: 'packaging-oem',
+    summary: 'Shock-absorbing foam inserts, cushioning and cap gaskets for fragile goods.',
     dominantConstraint: 'Cushioning that survives the journey',
     description:
       'The shock absorption of closed-cell PE foam makes it a reliable packing material for delicate, fragile, electronic, medical, heavyweight, and high-value goods. The same foam can be die-cut or moulded into cap gaskets where a seal is needed, so one material serves as both protective cushioning and a functional seal in a single assembly.',
@@ -269,6 +276,7 @@ export const applications: Application[] = [
     id: 'a001',
     name: 'Sports & Leisure',
     slug: 'sports',
+    summary: 'Water-resistant foam for camping mats, floating mats, shock pads and pool covers.',
     dominantConstraint: 'Durability in water',
     description:
       'The uniform cell structure of soft XPE and IXPE foam, set in a cross-linked network, delivers consistent shock absorption while keeping the firmness a finished product needs to perform. That balance carries across camping and water sports through to play and sleep mats.',

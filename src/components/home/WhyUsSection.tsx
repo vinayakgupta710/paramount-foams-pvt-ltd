@@ -14,13 +14,13 @@ const reasons = [
     icon: Leaf,
     title: 'Sustainable & Efficient Solutions',
     description:
-      'Insulogy by Paramount is manufactured with sustainable production process by recycling 100% of the waste generated during production and is HCFC and CFC free. Our closed-cell foam cuts energy losses across HVAC, building and industrial systems.',
+      'Our Insulogy insulation range is manufactured using a sustainable process that recycles 100% of production waste, and is free of HCFCs and CFCs. The closed-cell foam cuts energy losses across HVAC, building and industrial systems.',
   },
   {
     icon: Handshake,
     title: 'Partnership Built on Trust',
     description:
-      'We supply to wholesalers, distributors, and institutional buyers in form of sheets, rolls, pipes and finished products. We manufacture with specifications given by our customers at competitive prices and lower lead times.',
+      'We supply wholesalers, distributors, and institutional buyers in the form of sheets, rolls, pipes and finished products, made to the specification each customer gives us, at competitive prices and with shorter lead times.',
   },
 ];
 
@@ -30,9 +30,9 @@ export function WhyUsSection() {
       <Container size="content">
         <ScrollReveal>
           <SectionHeading
-            eyebrow="Why Insulogy by Paramount"
+            eyebrow="Why Paramount Foams"
             title="Three pillars behind every material we ship"
-            subtitle="What manufacturers and distributors across India rely on when they specify Insulogy by Paramount."
+            subtitle="What manufacturers and distributors across India rely on when they specify Paramount foam and our Insulogy insulation range."
           />
         </ScrollReveal>
 

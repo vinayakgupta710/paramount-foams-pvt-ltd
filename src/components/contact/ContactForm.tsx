@@ -7,6 +7,7 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { Send, MessageCircle, Mail } from 'lucide-react';
 import { whatsappLink, mailtoLink } from '@/lib/contact';
+import { trackEvent } from '@/lib/analytics';
 
 const schema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters'),
@@ -44,6 +45,7 @@ export function ContactForm() {
 
     const wa = whatsappLink(body);
     setLinks({ wa, mail: mailtoLink(subject, body) });
+    trackEvent('generate_lead', { form_type: 'contact' });
     // Primary path: hand off to WhatsApp (new tab) with the message pre-filled.
     // The current tab keeps the confirmation screen with the email fallback.
     window.open(wa, '_blank', 'noopener');

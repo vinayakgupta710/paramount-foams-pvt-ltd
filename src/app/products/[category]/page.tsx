@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: cat.seoTitle ? { absolute: cat.seoTitle } : cat.name,
     description: cat.description,
     ...pageMetadata({
-      path: `/solutions/${cat.slug}`,
+      path: `/products/${cat.slug}`,
       title: shareTitle,
       description: cat.description,
     }),
@@ -55,11 +55,11 @@ export default async function CategoryPage({ params }: Props) {
       <section className="bg-surface py-16">
         <Container size="wide">
           <Link
-            href="/solutions"
+            href="/products"
             className="inline-flex items-center gap-2 text-slate-500 hover:text-primary-900 text-sm font-medium mb-10 transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-0.5" />
-            All Solutions
+            All Products
           </Link>
           {cat.intro && cat.intro.length > 0 && (
             <SectionIntro

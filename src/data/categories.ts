@@ -48,7 +48,7 @@ export const categories: Category[] = [
   */
   {
     slug: 'sports-fitness',
-    name: 'Sports & Fitness',
+    name: 'Sports & Leisure',
     description: 'XLPE foam mats and accessories engineered for consistent cushioning and performance across professional sport, water leisure, and fitness.',
     image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
     intro: [

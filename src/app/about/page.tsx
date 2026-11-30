@@ -81,7 +81,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="Our Story"
         title="India's Original XPE Pioneer"
-        subtitle="Paramount Foam Pvt Ltd became one of the first homegrown manufacturers of polyethylene insulation for thermal and acoustic insulation, engineering foam from our own plant in Sonipat, Haryana."
+        subtitle="Paramount Foams Pvt Ltd became one of the first homegrown manufacturers of polyethylene insulation for thermal and acoustic insulation, engineering foam from our own plant in Sonipat, Haryana."
       />
 
       {/* Who we are */}
@@ -96,7 +96,7 @@ export default function AboutPage() {
               Mr. Ajay Gupta (MSC. MEngg. in Polymer science & Technology from University of Sheffield, UK), is the
               first person to introduce and manufacture Crosslinked Polyethylene Foams in India. Paramount Foams Pvt. Ltd.
               has now started{' '}
-              <Link href="/solutions/insulation-thermal/xpe-foam" className={inlineLink}>
+              <Link href="/products/insulation-thermal/xpe-foam" className={inlineLink}>
                 Insulogy Brand XPE/XLPE foam
               </Link>{' '}
               for Thermal & Sound Insulation.
@@ -112,15 +112,15 @@ export default function AboutPage() {
 
               It is specified across HVAC, automotive, PEB structures, defence, sports, and waterproofing. 
               From sheets, rolls, and{' '}
-              <Link href="/solutions/insulation-thermal/pipe-insulation-foam" className={inlineLink}>
+              <Link href="/products/insulation-thermal/pipe-insulation-foam" className={inlineLink}>
                 pre-formed pipes
               </Link>{' '}
               to{' '}
-              <Link href="/solutions/sports-fitness/camping-mat" className={inlineLink}>
+              <Link href="/products/sports-fitness/camping-mat" className={inlineLink}>
                 camping mats
               </Link>
               ,{' '}
-              <Link href="/solutions/kids-education/play-mat" className={inlineLink}>
+              <Link href="/products/kids-education/play-mat" className={inlineLink}>
                 baby play mats
               </Link>
               , and sports flooring, every product

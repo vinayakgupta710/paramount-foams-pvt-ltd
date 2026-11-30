@@ -8,6 +8,7 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Button } from '@/components/ui/Button';
 import { Container } from '@/components/layout/Container';
 import { applications } from '@/data/applications';
+import { cn, stretchedLink, cardFocusRing } from '@/lib/utils';
 
 export function FeaturedCategories() {
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -26,7 +27,7 @@ export function FeaturedCategories() {
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
             <div>
               <p className="text-sm font-semibold uppercase tracking-widest text-accent mb-2">
-                Solutions by Sector
+                Industries we serve
               </p>
               <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-900 leading-tight">
                 Engineered for every sector
@@ -51,8 +52,8 @@ export function FeaturedCategories() {
               >
                 <ChevronRight className="w-5 h-5" />
               </button>
-              <Button href="/applications" variant="outline" size="sm">
-                Explore all applications
+              <Button href="/industries" variant="outline" size="sm">
+                Explore all industries
                 <ArrowRight className="w-4 h-4" />
               </Button>
             </div>
@@ -68,15 +69,18 @@ export function FeaturedCategories() {
             className="flex gap-5 overflow-x-auto pb-3 scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {applications.map((app) => (
-              <Link
+              <article
                 key={app.slug}
-                href={`/applications/${app.slug}`}
-                className="group flex-shrink-0 w-72 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-200"
+                className={cn(
+                  'group relative flex-shrink-0 w-72 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-200',
+                  cardFocusRing
+                )}
               >
                 <div className="relative h-48 overflow-hidden">
+                  {/* Decorative: the heading below already names the card. */}
                   <Image
                     src={app.image}
-                    alt={app.name}
+                    alt=""
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                     sizes="288px"
@@ -85,13 +89,15 @@ export function FeaturedCategories() {
 
                 <div className="px-5 py-4">
                   <h3 className="font-heading font-semibold text-base text-primary-900 leading-snug group-hover:text-primary-600 transition-colors">
-                    {app.name}
+                    <Link href={`/industries/${app.slug}`} className={stretchedLink}>
+                      {app.name}
+                    </Link>
                   </h3>
-                  <p className="text-slate-400 text-xs mt-1 line-clamp-1">
-                    {app.description}
+                  <p className="text-slate-500 text-xs mt-1 leading-relaxed line-clamp-2">
+                    {app.summary ?? app.description}
                   </p>
                 </div>
-              </Link>
+              </article>
             ))}
           </div>
         </div>
