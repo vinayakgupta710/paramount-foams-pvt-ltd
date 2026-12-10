@@ -7,8 +7,8 @@ This is a **fully static site**. `next build` exports plain HTML/CSS/JS to an `o
 to patch** at runtime. It can be hosted for free on any static host (Cloudflare Pages, Netlify,
 GitHub Pages, S3, etc.).
 
-The previous Node.js/server version is preserved on the branch
-`nodejs-approved-version-costly-be` for reference or rollback.
+The previous Node.js/server version is preserved as the tag `nodejs-version` for reference or
+rollback (`git checkout nodejs-version` to look at it).
 
 ---
 
