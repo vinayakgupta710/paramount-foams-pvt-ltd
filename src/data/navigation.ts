@@ -2,12 +2,9 @@ import { products } from '@/data/products';
 import { applications } from '@/data/applications';
 import type { Product } from '@/types';
 
-// Structure of the Products mega-menu. The site used to have two top-level
-// menus, "Solutions" and "Applications", that both read as "what we sell".
-// They are now "Products" (by material and format) and "Industries" (by
-// sector), with consumer mats split out so an engineering buyer sees a
-// focused industrial list. The URLs moved with the labels, from /solutions and
-// /applications to /products and /industries; public/.htaccess 301s the old ones.
+// Structure of the Products mega-menu, with consumer mats listed apart from the
+// industrial range. Old /solutions and /applications URLs are 301-redirected
+// in public/.htaccess.
 
 const bySlug = (slugs: string[]): Product[] =>
   slugs

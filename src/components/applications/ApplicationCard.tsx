@@ -34,9 +34,7 @@ export function ApplicationCard({ application }: ApplicationCardProps) {
           </Link>
         </h3>
 
-        {/* The differentiator between one sector and the next. Same foam, but a
-            different property is doing the work, which is what a buyer is
-            actually scanning this grid for. */}
+        {/* The foam property that matters most in this sector. */}
         {application.dominantConstraint && (
           <p className="mt-2 flex items-start gap-2 text-sm font-medium text-accent-dark">
             <span aria-hidden="true" className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent" />

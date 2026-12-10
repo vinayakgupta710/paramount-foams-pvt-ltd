@@ -8,10 +8,8 @@ import { SOCIAL_PROFILES } from '@/lib/site';
 import { locations } from '@/data/locations';
 import { FooterMaps } from '@/components/layout/FooterMaps';
 
-// Icons for SOCIAL_PROFILES, keyed by its `label`. These are inline SVG rather
-// than lucide imports because lucide dropped its brand icons in v1. All three
-// are copied from lucide's last brand set, outlined at stroke 2, so they read
-// as one family; mixing filled and outlined icons in this row looks broken.
+// Icons for SOCIAL_PROFILES, keyed by `label`. Inline SVG because lucide v1
+// dropped its brand icons; all three are outlined so they match.
 const socialIcons: Record<string, React.ReactNode> = {
   Instagram: (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
@@ -81,12 +79,8 @@ export function Footer() {
             </a>
           </div>
 
-          {/* Products. Every product page is linked from every page here, by
-              name. Before this, product pages were reachable only through
-              their category, while About Us was linked sitewide from the nav
-              and this footer, which is how About came to outrank product pages
-              for product searches. Categories stay linked sitewide from the
-              navbar dropdown. */}
+          {/* Products. Linking every product page from every page helps them
+              rank for product searches. */}
           <div>
             <h3 className="font-heading font-semibold text-primary-900 mb-4">Products</h3>
             <ul className="space-y-2">
@@ -179,10 +173,8 @@ export function Footer() {
             <Image
               src="/makeinindia.png"
               alt="Make in India"
-              // Declared at its rendered size (h-8, so roughly 69px wide),
-              // not the 943px intrinsic size of the source file. next/image
-              // builds the srcset from these numbers, and the old values made
-              // a 32px-tall footer badge download a 1080px-wide image.
+              // Declared at its rendered size, not the file's, so next/image
+              // does not fetch a large image for a small badge.
               width={138}
               height={64}
               className="h-8 w-auto"

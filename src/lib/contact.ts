@@ -6,21 +6,13 @@
 export const WHATSAPP_NUMBER = '919217002767';
 
 /**
- * Departmental sales inbox. This is the only address published on the site
- * (footer, contact page, structured data): a named personal inbox on a
- * company website reads as a one-person operation to a B2B buyer.
+ * Sales inbox: the only address published on the site.
  *
- * TODO: if an info@ alias is created, add it to PUBLIC_EMAILS below. It is
- * not listed yet because publishing an inbox that does not exist would bounce
- * enquiries.
+ * TODO: if an info@ alias is created, add it to PUBLIC_EMAILS below.
  */
 export const SALES_EMAIL = 'sales@foamparamount.com';
 
-/**
- * Inbox that has handled enquiries until now. It still receives every
- * form-generated enquiry (see ENQUIRY_EMAILS) so nothing is missed during the
- * switch, but it is no longer displayed anywhere.
- */
+/** Previous enquiry inbox. Not displayed, but still copied on every form enquiry. */
 export const CONTACT_EMAIL = 'cmoasaf@foamparamount.com';
 
 /** Addresses shown to visitors, in display order. */
@@ -37,9 +29,6 @@ export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
 
 /** tel: href for click-to-call. */
 export const TEL_HREF = `tel:+${WHATSAPP_NUMBER}`;
-
-/** mailto: href with no pre-filled subject/body, addressed to the public inbox. */
-export const EMAIL_HREF = `mailto:${SALES_EMAIL}`;
 
 /** Build a wa.me deep link with a pre-filled message. */
 export function whatsappLink(message: string): string {
@@ -73,11 +62,9 @@ const QUOTE_PREFILL_KEYS: (keyof QuotePrefill)[] = [
 ];
 
 /**
- * Link to the quote form with the product (by slug) and any known spec
- * already filled in, e.g. quoteHref({ product: 'xpe-foam' }) gives
- * /contact/?tab=quote&product=xpe-foam. Every "Get a Quote" button should use
- * this rather than a bare /contact link, so the buyer never has to re-select
- * the product they were just reading about.
+ * Link to the quote form with the product and any known spec filled in, e.g.
+ * quoteHref({ product: 'xpe-foam' }) gives /contact/?tab=quote&product=xpe-foam.
+ * Use it for every "Get a Quote" button.
  */
 export function quoteHref(prefill: QuotePrefill = {}): string {
   const params = new URLSearchParams({ tab: 'quote' });

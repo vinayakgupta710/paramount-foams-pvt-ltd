@@ -609,8 +609,7 @@ export const products: Product[] = [
     // "Oxide acetate" is a copyrighted name that we cannot use in our own
     // copy, so the product name, the visible text, and the URL slug all use
     // the deliberate "acetete" variant. This is intentional: do not "correct"
-    // it. Keywords still cover the hyphenated and unhyphenated spellings so
-    // buyers searching the term they know can still find the page.
+    // it.
     keywords: [
       'oxide acetate foam',
       'oxide-acetate foam',
@@ -749,16 +748,7 @@ export const products: Product[] = [
       'Three-layer ECO XPE foam water flotation pad with rolling pillow, anchor rope, and tear-proof construction.',
     description:
       'Our floating mat is a three-layer cross-linked polyethylene (ECO XPE) flotation pad engineered for water parks, lakes, pools, beaches, and open water. The tear-proof closed-cell foam does not absorb water and resists deformation, while the integrated rolling pillow provides head and neck support. Each mat ships with storage straps and a 3-metre tie-down rope for anchoring. Sizes range from single-person 1.8m mats up to 5.5m group mats for shared use.',
-    // DEACTIVATED 2026-06-05: technical specs table removed from floating mat per request.
-    specs: [
-      // { label: 'Material', value: 'ECO XPE Foam (3-layer tear-proof construction)' },
-      // { label: 'Thickness', value: '3.3cm' },
-      // { label: 'Single/Small Sizes', value: '1.8×0.6m, 1.8×0.9m, 2.2×0.9m, 2.6×0.9m' },
-      // { label: 'Multi-person Sizes', value: '2.2×1.8m, 2.4×1.8m, 2.7×1.8m, 3.5×1.8m, 5.5×1.8m' },
-      // { label: 'Colours', value: 'Customisable' },
-      // { label: 'Certifications', value: 'SGS, CE, REACH' },
-      // { label: 'Included Accessories', value: 'Storage straps + 3m anchor rope' },
-    ],
+    specs: [],
     features: [
       'Three-layer XPE foam, tear-proof and dimensionally stable',
       'Non-toxic and odourless construction',
@@ -767,7 +757,7 @@ export const products: Product[] = [
       'Does not absorb water, easy to clean after use',
       'Suitable for water parks, lakes, pools, beaches, and ocean settings',
     ],
-    applicationSlugs: ['sports' /*, 'wellness' DEACTIVATED 2026-05-17: not in cygtefa taxonomy */],
+    applicationSlugs: ['sports'],
     keywords: [
       'floating mat',
       'foam floating mat',
@@ -1004,133 +994,6 @@ export const products: Product[] = [
       '/solutions/play-mat/play-mat-15.jpg',
     ],
   },
-
-  /* ─────────────────────────────────────────────────────────────────────────
-   * LEGACY CATALOGUE deactivated 2026-05-17 during cygtefa.com alignment.
-   * Each entry below is preserved as an individual block-comment for
-   * reference. Cross-linked polyolefin foam raw materials (XPE, IXPE, IXPP,
-   * ESD, etc.) live separately on /foams via src/data/foams.ts.
-   * ──────────────────────────────────────────────────────────────────────── */
-
-  /* DEACTIVATED p011: Oxide-Acetate Foam (insulation-thermal)
-     slug: acco-isolate-acoustic
-     Premium oxide acetate acoustic insulation with NRC up to 0.86, Class O
-     BS 476 Pt 6, used in HVAC ducts, D.G. rooms, theatres, and partitions. */
-
-  /* DEACTIVATED p012: Thermo Isolate (insulation-thermal)
-     slug: thermo-isolate
-     High-performance XLPE thermal insulation foam for HVAC ducts, pipes,
-     and cold-chain applications, 10mm-100mm, 0.033-0.038 W/m·K. */
-
-  /* DEACTIVATED p013: XLPE/XPE Chemically Cross-linked Foam Sheets & Rolls
-     slug: fr-xpe (insulation-thermal)
-     Paramount FR-XPE fire-retardant chemically crosslinked closed-cell PE
-     foam, Class O BS 476 Pt 6, used in HVAC, duct insulation, automotive,
-     and PEB applications. */
-
-  /* Not in official product list (already inactive)
-     p014: Radiant Barrier Hybrid Reflective Insulation
-     slug: reflective-insulation (insulation-thermal) */
-
-  /* Not in official product list (already inactive)
-     p015: Waterproofing Foam Sheet
-     slug: waterproofing-foam-sheet (construction-waterproofing) */
-
-  /* Not in official product list (already inactive)
-     p016: Roofing Sheet
-     slug: roofing-sheet (construction-waterproofing) */
-
-  /* Not in official product list (already inactive)
-     p017: Floor Underlayment
-     slug: floor-underlayment (construction-waterproofing) */
-
-  /* DEACTIVATED p001: Yoga Mat (sports-fitness)
-     slug: yoga-mat
-     Closed-cell XLPE yoga mat 4/6/8mm, 28-32 kg/m³, non-slip textured. */
-
-  /* DEACTIVATED p002: Gym Mat (sports-fitness)
-     slug: gym-mat
-     Heavy-duty XLPE gym mat 10/15/20mm, 35-45 kg/m³, up to 500 kg/m². */
-
-  /* DEACTIVATED p003: Wrestling Mat (sports-fitness)
-     slug: wrestling-mat
-     Competition-grade XLPE wrestling mat 30/40mm, UWW spec, PVC cover. */
-
-  /* DEACTIVATED p004: Kabaddi Mat (sports-fitness)
-     slug: kabaddi-mat
-     Regulation AKFI-compliant kabaddi mat 13m × 10m, 20/25mm. */
-
-  /* DEACTIVATED p005: Sports Flooring Mat (sports-fitness)
-     slug: sports-flooring-mat
-     Interlocking XLPE flooring tiles 100×100cm, 10/12/20mm. */
-
-  /* DEACTIVATED p006: Yoga Block (sports-fitness)
-     slug: yoga-block
-     High-density XLPE yoga block 23×15×10cm, 55-65 kg/m³, bevelled edges. */
-
-  /* DEACTIVATED p007: Yoga Roller (sports-fitness)
-     slug: yoga-roller
-     High-density XLPE foam roller 30cm × Ø15cm, 60-70 kg/m³. */
-
-  /* DEACTIVATED p008: Cow Mat (agricultural)
-     slug: cow-mat
-     Anti-fatigue XLPE livestock mat 120×180cm, 15/20/25mm, 800 kg/m². */
-
-  /* DEACTIVATED p009: Kids Puzzle Mat (kids-education)
-     slug: kids-puzzle-mat
-     Interlocking XLPE puzzle tiles 60×60cm, 10/12mm, phthalate-free. */
-
-  /* DEACTIVATED p010: Puzzle Block (kids-education)
-     slug: puzzle-block
-     XLPE foam building blocks 10/15/20cm cubes, EN71 compliant. */
-
-  /* DEACTIVATED p018: XLPE Foam Tubes for Insulation (insulation-thermal)
-     slug: xpe-pipe-insulation
-     Pre-formed FR-grade XLPE foam tubes, 6mm-114mm pipe range, Class 1. */
-
-  /* Not in official product list (already inactive)
-     p019: NBR Elastomeric Foam
-     slug: nbr-elastomeric-foam (insulation-thermal) */
-
-  /* DEACTIVATED p020: Acoustic Insulation (insulation-thermal)
-     slug: acoustic-noise-barrier
-     Flexible mass-loaded acoustic barrier, 1800-2100 kg/m³, STC 30 dB. */
-
-  /* Not in official product list (already inactive)
-     p021: Prothin Foam
-     slug: prothin-foam (automotive-oem) */
-
-  /* Not in official product list (already inactive)
-     p022: ADHINS Contact Adhesive
-     slug: adhins-contact-adhesive (adhesives-coatings) */
-
-  /* Not in official product list (already inactive)
-     p023: ADHINS UV Coat
-     slug: adhins-uv-coat (adhesives-coatings) */
-
-  /* Not in official product list (already inactive)
-     p024: ADHINS Intumescent Fire Paint
-     slug: adhins-fire-paint (adhesives-coatings) */
-
-  /* Not in official product list (already inactive)
-     p025: ADHINS Air-Seal Duct Sealant
-     slug: adhins-duct-sealant (adhesives-coatings) */
-
-  /* DEACTIVATED p026: Baby Playmat (kids-education)
-     slug: baby-playmat
-     Foldable non-toxic foam playmat 200×137cm, 10mm, BPA-free. */
-
-  /* Not in official product list (already inactive)
-     p027: Corrugated Asphalt Roofing Sheet
-     slug: corrugated-asphalt-roofing-sheet (construction-waterproofing) */
-
-  /* DEACTIVATED p028: IXPE Irradiation Crosslinked PE Foam Sheets & Rolls
-     slug: ixpe-foam (insulation-thermal)
-     Electron-beam crosslinked PE foam, 2-50mm, 20-100 kg/m³, -60 to +120°C.
-     NOTE: now represented as a raw material on /foams (src/data/foams.ts). */
-
-  // Full prior product data (descriptions, specs, features) is preserved in
-  // git history; see commit ce8bdef and earlier for the previous catalogue.
 ];
 
 export function getProductBySlug(slug: string): Product | undefined {

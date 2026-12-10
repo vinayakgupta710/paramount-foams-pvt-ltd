@@ -5,10 +5,8 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { Container } from '@/components/layout/Container';
 import { XpeIxpeTable } from '@/components/products/XpeIxpeTable';
 
-// The two cross-linking routes. This is the first real decision a specifier
-// makes and the question we field most often at enquiry stage. The figures
-// used to be two bullet lists; they are now one table so the same property
-// can be read across both materials.
+// The two cross-linking routes, compared property by property. This is the
+// first decision a specifier makes.
 const routes = [
   {
     name: 'Choose XPE when',

@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/site';
 import { HeroSection } from '@/components/home/HeroSection';
-// import { StatsBar } from '@/components/home/StatsBar';
-// import { TrustedBySection } from '@/components/home/TrustedBySection';
 import { FeaturedCategories } from '@/components/home/FeaturedCategories';
 import { MaterialExplainer } from '@/components/home/MaterialExplainer';
 import { WhyUsSection } from '@/components/home/WhyUsSection';
@@ -26,8 +24,6 @@ export default function HomePage() {
     <>
       <HeroSection />
       <TrustStrip />
-      {/* <TrustedBySection /> unverified placeholder logos, see TrustStrip */}
-      {/* <StatsBar /> unverified figures, see TrustStrip */}
       <FeaturedCategories />
       <IndustryExplorer />
       <WhyUsSection />

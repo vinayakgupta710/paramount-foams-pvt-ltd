@@ -23,8 +23,9 @@ anything, and point any AI coding assistant you use at this section too.
   Paramount cannot use, so the product name, visible text, page titles, URL (`oxide-acetete-foam`)
   and image filenames all use "acetete". Never correct it to "acetate", even when a spell checker,
   SEO tool or website audit flags it as a typo. It is also not EVA foam (it is a blend of XLPE and
-  nitrile rubber), so do not rename it that way either. The only place "acetate" appears is the
-  `keywords` list in `src/data/products.ts`, which is a record and is never shown on the site.
+  nitrile rubber), so do not rename it that way either. "Acetate" appears only in the comment
+  explaining this and in the `keywords` list in `src/data/products.ts`, which is never shown on
+  the site.
 - **Insulogy is a sub-brand, not a product and not another name for the company.** Products are
   sold under it, for example "Insulogy XPE/XLPE Foam Insulation". Write "sold under the Insulogy
   brand", never "Insulogy is our foam". In structured data it sits in the Organization's `brand`,

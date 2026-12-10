@@ -5,8 +5,6 @@ interface GuideStepsProps {
   steps: GuideStep[];
 }
 
-// The numbered three-panel layout from the solutions page GradeGuide, so a
-// "how to fix it" sequence looks the same wherever it appears on the site.
 export function GuideSteps({ steps }: GuideStepsProps) {
   return (
     <div className="mt-14 grid grid-cols-1 divide-y divide-slate-200 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm md:grid-cols-3 md:divide-y-0 md:divide-x">

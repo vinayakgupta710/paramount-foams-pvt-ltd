@@ -1,11 +1,5 @@
 import { Application } from '@/types';
 
-// Applications list aligned to cygtefa.com (the OEM whose foam catalogue we
-// represent in India). Order and copy follow cygtefa's published taxonomy:
-// Construction, Automotive, HVAC Systems, Foam Tape, ESD Solutions, Packaging,
-// Sports & Leisure. Five legacy entries that are not part of the cygtefa
-// taxonomy are preserved below as block comments for future use.
-
 export const applications: Application[] = [
   {
     id: 'a006',
@@ -317,103 +311,6 @@ export const applications: Application[] = [
       'Surfboards, archery equipment, and foam shoes',
     ],
   },
-
-  /* ─────────────────────────────────────────────────────────────────────────
-   * DEACTIVATED 2026-05-17 during cygtefa.com alignment.
-   * The five entries below are not part of cygtefa's published taxonomy.
-   * Preserved verbatim so they can be restored if the catalogue expands.
-   * ──────────────────────────────────────────────────────────────────────── */
-
-  /* DEACTIVATED a008: Waterproofing
-     {
-       id: 'a008',
-       name: 'Waterproofing',
-       slug: 'waterproofing',
-       description:
-         'The inherently closed-cell nature of XLPE foam makes it a superior waterproofing material across a wide range of civil and building applications.',
-       image: 'https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80',
-       linkedProductSlugs: ['waterproofing-foam-sheet', 'roofing-sheet', 'reflective-insulation'],
-       useCases: [
-         'Below-grade foundation waterproofing',
-         'Flat and low-pitch roof membranes',
-         'Pond and water feature liners',
-         'Bathroom and kitchen wet-area isolation',
-         'Bridge expansion joints',
-       ],
-     } */
-
-  /* DEACTIVATED a002: Wellness & Yoga
-     {
-       id: 'a002',
-       name: 'Wellness & Yoga',
-       slug: 'wellness',
-       description:
-         'The moisture-resistant, non-toxic properties of XLPE foam make it ideal for yoga studios, physiotherapy clinics, and home wellness spaces.',
-       image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&q=80',
-       linkedProductSlugs: ['yoga-mat', 'yoga-block', 'yoga-roller'],
-       useCases: [
-         'Yoga studios and meditation centres',
-         'Physiotherapy and rehabilitation clinics',
-         'Home wellness and stretching routines',
-         'Pilates and barre studios',
-         'Corporate wellness programmes',
-       ],
-     } */
-
-  /* DEACTIVATED a003: Agriculture & Livestock
-     {
-       id: 'a003',
-       name: 'Agriculture & Livestock',
-       slug: 'agriculture',
-       description:
-         'In livestock management, foam matting significantly improves animal welfare, reduces veterinary costs, and boosts productivity by providing a hygienic, cushioned surface.',
-       image: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80',
-       linkedProductSlugs: ['cow-mat'],
-       useCases: [
-         'Dairy cow stall matting',
-         'Poultry house flooring',
-         'Equine stable mats',
-         'Livestock transport padding',
-         'Veterinary examination tables',
-       ],
-     } */
-
-  /* DEACTIVATED a004: Kids & Education
-     {
-       id: 'a004',
-       name: 'Kids & Education',
-       slug: 'kids-education',
-       description:
-         'Safe, non-toxic, and cushioning: XLPE foam products are widely used in early childhood education environments, playrooms, and paediatric care settings.',
-       image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80',
-       linkedProductSlugs: ['kids-puzzle-mat', 'puzzle-block', 'baby-playmat'],
-       useCases: [
-         'Nursery and kindergarten play areas',
-         'School gymnasium and PE rooms',
-         'Indoor play centres',
-         'Paediatric wards and play therapy',
-         'Home playroom flooring',
-       ],
-     } */
-
-  /* DEACTIVATED a009: Railway & Transit
-     {
-       id: 'a009',
-       name: 'Railway & Transit',
-       slug: 'railway',
-       description:
-         'Modern railway coaches and transit vehicles demand insulation and acoustic solutions that meet the most stringent fire, smoke, and toxicity standards. Our EN 45545-2 (HL3) rated and IMO-compliant products are engineered for rolling stock applications.',
-       image: 'https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80',
-       linkedProductSlugs: ['fr-xpe', 'nbr-elastomeric-foam', 'xpe-pipe-insulation', 'acco-isolate-acoustic', 'acoustic-noise-barrier', 'prothin-foam'],
-       useCases: [
-         'AC duct and pipe insulation in railway coaches',
-         'Heating, ventilation, and lavatory insulation',
-         'Floor, wall, and roof thermal insulation',
-         'Door seals and hatch seals',
-         'Power pack and undercarriage noise suppression',
-         'Interior acoustic treatment and road/rail noise reduction',
-       ],
-     } */
 ];
 
 export function getApplicationBySlug(slug: string): Application | undefined {

@@ -12,22 +12,9 @@ interface ScrollRevealProps {
 }
 
 /**
- * A subtle rise-into-place reveal on scroll.
- *
- * This deliberately animates transform only, never opacity. The previous
- * version faded in from `opacity: 0`, and framer-motion writes that initial
- * state into the server-rendered HTML, which caused two real problems:
- *
- *   1. Anything above the fold could not be painted until React had hydrated
- *      and the animation had run, so the Largest Contentful Paint measurement
- *      was gated on JavaScript no matter how well optimised the image was.
- *   2. If the animation never completed, and requestAnimationFrame is throttled
- *      in background or low-power tabs, the content stayed invisible. Whole
- *      sections of the page could render blank.
- *
- * Animating transform alone keeps the effect while guaranteeing the content is
- * readable from the first paint and stays readable if the animation stalls.
- * The worst case is now an element sitting a few pixels low, which nobody sees.
+ * A subtle rise-into-place reveal on scroll. Animates transform only, never
+ * opacity, so content is visible from the first paint and stays visible if the
+ * animation never runs.
  */
 export function ScrollReveal({
   children,

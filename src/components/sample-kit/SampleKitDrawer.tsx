@@ -71,10 +71,8 @@ interface SampleKitDrawerProps {
 
 /**
  * "Request a physical sample kit": a three-step slide-over. Buyers pick up to
- * four swatches (product, thickness, facing), enter company, GST, and
- * shipping details, then the request is handed off to WhatsApp or email the
- * same way the quote form works. There is no backend on a static site, so
- * dispatch tracking is the team replying with the courier number.
+ * four swatches, enter company, GST, and shipping details, and the request is
+ * handed off to WhatsApp or email like the quote form.
  */
 export function SampleKitDrawer({ initialProduct, onClose }: SampleKitDrawerProps) {
   const [step, setStep] = useState(0);

@@ -6,24 +6,12 @@ interface SectionIntroProps {
   heading: string;
   /** The one-sentence lead. Sits directly under the heading, centred. */
   lead: string;
-  /**
-   * Supporting prose. Laid out in two columns from md up, because a single
-   * 1440px-wide column of body copy is unreadable and a single narrow column
-   * of four stacked paragraphs reads as a wall.
-   */
+  /** Supporting prose, in two columns from md up. */
   body?: string[];
   className?: string;
 }
 
-/**
- * A designed lead-in for a page that is otherwise a grid of cards.
- *
- * Hub and category pages need real prose on them to rank for anything, but
- * prose dropped straight above a card grid reads as filler. This gives that
- * copy the same eyebrow, heading, and rhythm as every other section on the
- * site, and breaks the supporting paragraphs into columns so the page still
- * scans.
- */
+/** A lead-in section of prose for hub and category pages that are otherwise a grid of cards. */
 export function SectionIntro({ eyebrow, heading, lead, body, className }: SectionIntroProps) {
   return (
     <div className={className}>

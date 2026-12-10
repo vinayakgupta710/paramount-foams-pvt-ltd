@@ -1,19 +1,13 @@
 import type { Metadata } from 'next';
 import { SALES_EMAIL } from '@/lib/contact';
 
-// Canonical, absolute base URL of the live site. Used for metadataBase
-// (Open Graph / canonical resolution), the sitemap, and robots.txt.
-// Keep this in sync with the domain the site is actually served from.
+// Base URL of the live site, used for canonical URLs, the sitemap, and robots.txt.
 export const SITE_URL = 'https://foamparamount.com';
 
 /** Registered company name, used in titles and structured data. */
 export const SITE_NAME = 'Paramount Foams Pvt Ltd';
 
-/**
- * Default social share image (Open Graph / Twitter), 1200x630. Used as the
- * sitewide fallback; product and application pages override it with their own
- * image in their generateMetadata.
- */
+/** Default 1200x630 social share image. Product and application pages use their own. */
 export const OG_IMAGE = {
   url: '/og-image.png',
   width: 1200,
@@ -21,14 +15,8 @@ export const OG_IMAGE = {
   alt: 'Insulogy by Paramount, XPE / XLPE foam',
 } as const;
 
-// Brand and company terms we need to rank for. These used to be injected into
-// a meta keywords tag on every page, which did nothing: search engines have
-// ignored that tag for over a decade. The tag was removed on 21 Aug 2026.
-//
-// The list is kept because the terms themselves are still the goal. They now
-// have to appear in page titles, headings, and body copy to have any effect.
-// docs/seo-keywords.txt records the full inventory and which terms are still
-// missing from the site's visible content.
+// Brand terms to rank for. Not rendered: a term only counts when it appears in
+// a page's title, headings, or text. See docs/seo-keywords.txt.
 export const BRAND_KEYWORDS: string[] = [
   'Insulogy',
   'Insulogy foam',
@@ -53,26 +41,14 @@ export const BRAND_KEYWORDS: string[] = [
 
 
 /**
- * Verified third-party profiles for this exact legal entity, used as schema.org
- * `sameAs`. This is what tells Google that a four-month-old domain and the
- * long-established directory listings are one business, so the company's
- * existing reputation attaches to this site.
+ * Verified third-party profiles for this legal entity, used as schema.org
+ * `sameAs`. Only add a URL once it is confirmed to describe Paramount Foams Pvt
+ * Ltd (CIN U25209DL2003PTC122105), not a sibling group company such as
+ * Paramount Intercontinental. Social profiles are added from SOCIAL_PROFILES.
  *
- * Only add a URL here once it has been confirmed to describe Paramount Foams
- * Pvt Ltd (CIN U25209DL2003PTC122105) and not a sibling group company such as
- * Paramount Intercontinental or Paramount Iron & Steel Works. A wrong entry
- * actively misleads search engines about who we are.
- *
- * Social profiles live in SOCIAL_PROFILES below and are folded into `sameAs`
- * automatically, so they do not need to be repeated here.
- *
- * TODO: add both Google Business Profile URLs here as soon as they are created
- * and verified. A LinkedIn *company* page is also still outstanding: the URL in
- * SOCIAL_PROFILES is a personal member profile (/in/), which is a weaker entity
- * signal than a /company/ page for an Organization. Swap it for the
- * linkedin.com/company/... URL once that page exists. The Facebook URL is the
- * page's public /p/ address; if a username is ever set on the page, use
- * facebook.com/<username> instead.
+ * TODO: add both Google Business Profile URLs once they are verified, and swap
+ * the personal LinkedIn profile in SOCIAL_PROFILES for a company page once one
+ * exists.
  */
 export const COMPANY_PROFILES: string[] = [
   'https://www.indiamart.com/paramount-foams/',
@@ -80,13 +56,8 @@ export const COMPANY_PROFILES: string[] = [
 ];
 
 /**
- * Official social profiles, rendered as footer links and folded into the
- * Organization `sameAs` below. Kept in one place so the visible links and the
- * structured data can never disagree, which is the whole point of `sameAs`:
- * it only helps if Google can corroborate the link from the page itself.
- *
- * `label` doubles as the accessible name of the footer link and as the key
- * that picks the icon, so it has to match the icon map in Footer.tsx.
+ * Social profiles, shown as footer links and added to the Organization `sameAs`.
+ * `label` also picks the footer icon, so it must match the icon map in Footer.tsx.
  */
 export const SOCIAL_PROFILES: { label: string; href: string }[] = [
   { label: 'Instagram', href: 'https://www.instagram.com/insulogy/' },
@@ -95,19 +66,9 @@ export const SOCIAL_PROFILES: { label: string; href: string }[] = [
 ];
 
 /**
- * Build the canonical URL, Open Graph, and Twitter card block for a page.
- *
- * Two reasons this exists rather than each page hand-rolling its own:
- *
- * 1. Next merges metadata shallowly, so a page that sets only `openGraph.url`
- *    would drop siteName, locale, type, and images inherited from the root
- *    layout. The helper always returns a complete Open Graph object.
- * 2. Canonical URLs are the single most important tag on this site right now,
- *    because www and non-www both resolve. Centralising them means a page
- *    cannot ship without one.
- *
- * `path` is root-relative with a leading slash and no trailing slash ('' for
- * the home page). Next appends the trailing slash to match `trailingSlash: true`.
+ * Canonical URL, Open Graph, and Twitter card block for a page. Next merges
+ * metadata shallowly, so this always returns a complete Open Graph object.
+ * `path` starts with a slash and has no trailing slash ('' for the home page).
  */
 export function pageMetadata(opts: {
   path: string;
@@ -142,12 +103,9 @@ export function pageMetadata(opts: {
 }
 
 /**
- * Organization structured data (schema.org JSON-LD). Rendered once sitewide
- * from the root layout so Google can attach the Paramount Insulation alias and
- * the Insulogy brand to a single business entity.
- *
- * Insulogy is a sub-brand of Paramount Foams, not another name for the
- * company, so it goes in `brand` rather than `alternateName`.
+ * Organization JSON-LD, rendered sitewide from the root layout. Insulogy is a
+ * sub-brand, not another name for the company, so it goes in `brand`, not
+ * `alternateName`.
  */
 export const ORGANIZATION_JSON_LD = {
   '@context': 'https://schema.org',
@@ -182,10 +140,8 @@ export const ORGANIZATION_JSON_LD = {
 } as const;
 
 /**
- * LocalBusiness structured data for each physical location (Sonipat factory and
- * Delhi office). Rendered on the contact page so Google can associate the
- * business with real addresses, which strengthens local and brand search.
- * Keep these addresses in sync with LocationsMap.tsx.
+ * LocalBusiness JSON-LD for the Sonipat factory and Delhi office, rendered on
+ * the contact page. Keep these addresses in sync with src/data/locations.ts.
  */
 export const LOCATIONS_JSON_LD = [
   {

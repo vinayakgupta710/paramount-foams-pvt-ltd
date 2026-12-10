@@ -1,17 +1,9 @@
 'use client';
 
-// Custom next/image loader for a static export.
-//
-// `output: 'export'` means the Next image optimizer cannot run, so images used
-// to be served at full size with no srcset: one product page shipped 6.6 MB of
-// JPEGs. This loader points next/image at the WebP variants that
-// scripts/optimize-images.mjs generates into public/_opt/ at build time, which
-// gives real responsive images on a host with no image server.
-//
-// The mapping has to be pure and synchronous, so it cannot check the
-// filesystem. imageManifest.json is the substitute: the optimizer records the
-// largest width it actually produced for each source, and this clamps to that,
-// so a narrow image never gets asked for a variant that was never written.
+// Custom next/image loader for the static export. Maps an image and width onto
+// the WebP variants in public/_opt/. A loader cannot read the filesystem, so
+// imageManifest.json records the largest width generated for each source, and
+// requests are clamped to it.
 
 import { ALL_WIDTHS, OPT_DIR, RASTER_RE } from '../../image-config.mjs';
 import manifest from './imageManifest.json';

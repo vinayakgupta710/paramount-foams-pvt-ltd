@@ -87,9 +87,7 @@ export default async function GuidePage({ params }: Props) {
         subtitle={guide.description}
       />
 
-      {/* The answer comes first. Someone who searched a question should get it
-          in the first screen, and Google lifts exactly this kind of block into
-          its answer boxes. The reasoning follows for anyone who wants it. */}
+      {/* The answer comes first, on the first screen; the reasoning follows. */}
       <section className="bg-white py-16">
         <Container size="prose">
           <Link

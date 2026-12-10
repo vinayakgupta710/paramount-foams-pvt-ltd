@@ -36,10 +36,8 @@ export interface Product {
   slug: string;
   category: CategorySlug;
   /**
-   * Set to 'consumer' for finished retail products (mats, pool covers). They
-   * are listed apart from the industrial range in the navigation and the
-   * catalogue so engineering buyers see a focused B2B list. Leave unset for
-   * industrial products. This does not change the URL.
+   * 'consumer' lists a retail product (mats, pool covers) apart from the
+   * industrial range in the navigation and catalogue. Does not change the URL.
    */
   audience?: 'consumer';
   /** One short line of headline specs, shown in the mega-menu. */
@@ -54,32 +52,14 @@ export interface Product {
   image: string;
   gallery?: string[];
   /**
-   * Complete <title> for this page, replacing the `%s | Paramount Foams Pvt Ltd`
-   * template rather than feeding it. Set it when the display `name` is
-   * brand-first, because a title has to lead with the term a buyer actually
-   * types. `name` stays the display string for the H1, breadcrumbs, cards, and
-   * Product JSON-LD, so changing this does not touch the visible page.
-   *
-   * Keep the whole string under about 60 characters. Google truncates past
-   * that, and the part it cuts is the end.
+   * Full <title>, replacing the layout template. Use it when `name` is
+   * brand-first, so the title leads with the term buyers search. Keep it under
+   * about 60 characters.
    */
   seoTitle?: string;
-  /**
-   * Target search terms for this entity. No longer rendered anywhere: the
-   * meta keywords tag was removed on 21 Aug 2026 because search engines ignore
-   * it. Kept as content-planning input, since these terms still need to be
-   * worked into the title, H1, and body copy of the matching page, which is
-   * what actually ranks. Full inventory in docs/seo-keywords.txt.
-   */
+  /** Target search terms, for planning only; not rendered. See docs/seo-keywords.txt. */
   keywords?: string[];
-  /**
-   * Buyer questions answered on the product page and emitted as FAQPage
-   * structured data. These exist mainly to match the long-tail, question-shaped
-   * queries a specifier actually types, which is where a new domain can realistically
-   * compete. Note that Google restricted FAQ rich results to authoritative
-   * health and government sites in 2023, so treat the markup as a bonus and
-   * the on-page answers as the real value.
-   */
+  /** Buyer questions shown on the product page and emitted as FAQPage structured data. */
   faqs?: ProductFaq[];
 }
 
@@ -88,31 +68,15 @@ export interface Category {
   name: string;
   description: string;
   image: string;
-  /**
-   * Long-form copy shown above the product grid. Category pages were a hero
-   * plus a grid of cards, which gave a crawler almost nothing to rank: the
-   * only text was product names already covered better by the product pages
-   * themselves. Each paragraph here should help a buyer actually choose.
-   */
+  /** Copy shown above the product grid. Each paragraph should help a buyer choose. */
   intro?: string[];
   /**
-   * Complete <title> for this page, replacing the `%s | Paramount Foams Pvt Ltd`
-   * template rather than feeding it. Set it when the display `name` is
-   * brand-first, because a title has to lead with the term a buyer actually
-   * types. `name` stays the display string for the H1, breadcrumbs, cards, and
-   * Product JSON-LD, so changing this does not touch the visible page.
-   *
-   * Keep the whole string under about 60 characters. Google truncates past
-   * that, and the part it cuts is the end.
+   * Full <title>, replacing the layout template. Use it when `name` is
+   * brand-first, so the title leads with the term buyers search. Keep it under
+   * about 60 characters.
    */
   seoTitle?: string;
-  /**
-   * Target search terms for this entity. No longer rendered anywhere: the
-   * meta keywords tag was removed on 21 Aug 2026 because search engines ignore
-   * it. Kept as content-planning input, since these terms still need to be
-   * worked into the title, H1, and body copy of the matching page, which is
-   * what actually ranks. Full inventory in docs/seo-keywords.txt.
-   */
+  /** Target search terms, for planning only; not rendered. See docs/seo-keywords.txt. */
   keywords?: string[];
 }
 
@@ -129,32 +93,16 @@ export interface Application {
   name: string;
   slug: string;
   description: string;
-  /**
-   * Two-line card summary for the home carousel and the industries grid. The
-   * full `description` belongs on the detail page; on a card it ran to five or
-   * six lines (the PEB one most of all) and buried the one thing a buyer is
-   * scanning for. Keep it under about 110 characters.
-   */
+  /** Two-line summary for cards on the home page and industries grid. Keep under about 110 characters. */
   summary?: string;
-  /**
-   * The one property that dominates in this sector, shown on the application
-   * card. Every sector uses the same base foam, so what actually differs is
-   * which of its properties the job leans on, and that is the useful thing to
-   * tell a buyer scanning the grid.
-   */
+  /** The foam property that matters most in this sector, shown on the application card. */
   dominantConstraint?: string;
   image: string;
   gallery?: string[];
   linkedProductSlugs: string[];
   useCases: string[];
   comparison?: ApplicationComparison;
-  /**
-   * Target search terms for this entity. No longer rendered anywhere: the
-   * meta keywords tag was removed on 21 Aug 2026 because search engines ignore
-   * it. Kept as content-planning input, since these terms still need to be
-   * worked into the title, H1, and body copy of the matching page, which is
-   * what actually ranks. Full inventory in docs/seo-keywords.txt.
-   */
+  /** Target search terms, for planning only; not rendered. See docs/seo-keywords.txt. */
   keywords?: string[];
 }
 
@@ -188,11 +136,9 @@ export interface GuideComparison {
 }
 
 /**
- * A plain-language guide under /guides. These exist to catch the searches that
- * product pages cannot: buyers who describe a problem ("tin shed too hot",
- * "AC pipe dripping") rather than name a material, and buyers comparing XLPE
- * with something they already know. Copy here must stay honest about where
- * the other material is the better choice; that candour is the brand.
+ * A plain-language guide under /guides, for buyers who search by problem or who
+ * compare XLPE with another material. Stay honest about where the other
+ * material is the better choice.
  */
 export interface Guide {
   slug: string;

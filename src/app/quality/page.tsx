@@ -8,9 +8,6 @@ import { qualityStandards, processSteps } from '@/data/quality';
 import { ShieldCheck, FlaskConical, CheckCircle2 } from 'lucide-react';
 import { pageMetadata, SITE_NAME } from '@/lib/site';
 
-// Certificates section is currently hidden; restore the `certificates` array,
-// the `Award` import, and the commented JSX in QualityPage when real images are ready.
-
 const TITLE = 'Quality & Testing';
 const DESCRIPTION =
   'Paramount Foams quality standards: RoHS 2015/863 PASS, BS 476 Part 6 Class 0, BS 476 Part 7 Class 1. NABL-accredited third-party test reports.';
@@ -36,7 +33,6 @@ export default function QualityPage() {
         subtitle="Every Paramount Foams batch is checked in-house and validated by NABL-accredited laboratories against international standards before it leaves the factory."
       />
 
-      {/* Process */}
       {/* Standards */}
       <section className="bg-white py-16">
         <Container size="content">
@@ -115,42 +111,6 @@ export default function QualityPage() {
         </Container>
       </section>
 
-      {/* Certificates - hidden until real certificate images are available
-      <section className="bg-white py-16">
-        <Container size="content">
-          <ScrollReveal>
-            <SectionHeading
-              eyebrow="Certifications"
-              title="Our Certifications"
-              subtitle="Independently verified compliance with national and international standards."
-            />
-          </ScrollReveal>
-          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {certificates.map((cert, i) => (
-              <ScrollReveal key={cert.name} delay={i * 0.08}>
-                <div className="bg-surface border border-slate-100 rounded-2xl p-6 flex flex-col items-center text-center gap-4 h-full">
-                  <div className="w-full aspect-[4/3] rounded-xl bg-slate-100 flex items-center justify-center overflow-hidden">
-                    {cert.image ? (
-                      <span className="text-slate-400 text-xs">Certificate image</span>
-                    ) : (
-                      <div className="flex flex-col items-center gap-2 text-slate-300">
-                        <Award className="w-10 h-10" />
-                        <span className="text-xs font-medium text-slate-400">Certificate coming soon</span>
-                      </div>
-                    )}
-                  </div>
-                  <div>
-                    <p className="font-heading font-bold text-primary-900 text-sm">{cert.name}</p>
-                    <p className="text-slate-500 text-xs mt-1 leading-relaxed">{cert.issuer}</p>
-                    <p className="text-slate-400 text-xs mt-1">{cert.year}</p>
-                  </div>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
-        </Container>
-      </section>
-      */}
 
     </>
   );

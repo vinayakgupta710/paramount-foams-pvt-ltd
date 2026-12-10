@@ -47,10 +47,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) return {};
-  // `seoTitle` replaces the layout's `%s | Paramount Foams Pvt Ltd` template
-  // outright, so a page whose display name leads with the brand can still lead
-  // its title with the term buyers search. Products without one keep the
-  // template. `product.name` stays the display string everywhere on the page.
+  // `seoTitle` replaces the title template outright, so a brand-first product
+  // name can still have a title that leads with the term buyers search.
   const shareTitle = product.seoTitle ?? `${product.name} | ${SITE_NAME}`;
   return {
     title: product.seoTitle ? { absolute: product.seoTitle } : product.name,
@@ -80,13 +78,9 @@ export default async function ProductDetailPage({ params }: Props) {
     .filter((p) => p.slug !== slug)
     .slice(0, 3);
 
-  // No Product structured data on purpose. Google only accepts a Product node
-  // that carries a price (in `offers`), a review, or an aggregate rating, and
-  // every grade here is quoted to order with no reviews on the site. The
-  // priceless Offer this page used to emit was reported in Search Console as an
-  // invalid item under both Product snippets and Merchant listings ("Either
-  // price or priceSpecification.price should be specified"). Re-add it only
-  // with a real published price, never a placeholder.
+  // No Product structured data on purpose: Google rejects a Product without a
+  // price, review, or rating, and every grade is quoted to order. Re-add it only
+  // with a real published price.
   const faqJsonLd = product.faqs?.length
     ? {
         '@context': 'https://schema.org',
@@ -297,8 +291,7 @@ export default async function ProductDetailPage({ params }: Props) {
       />
 
       {/* Common questions. Plain <details> so the answers are in the initial
-          HTML and readable with JavaScript disabled, which matters both for
-          crawlers and for buyers on poor connections. */}
+          HTML and readable without JavaScript. */}
       {product.faqs && product.faqs.length > 0 && (
         <section className="bg-white pb-16 pt-4">
           <Container size="content">

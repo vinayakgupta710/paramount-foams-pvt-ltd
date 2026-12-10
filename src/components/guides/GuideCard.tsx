@@ -13,8 +13,6 @@ export const GUIDE_KIND_LABEL: Record<Guide['kind'], string> = {
   comparison: 'Material comparison',
 };
 
-// Same shape as ApplicationCard so the guides hub reads as part of the site
-// rather than a bolted-on blog.
 export function GuideCard({ guide }: GuideCardProps) {
   return (
     <article

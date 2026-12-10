@@ -12,14 +12,9 @@ function productSlugFromPath(pathname: string): string | undefined {
 }
 
 /**
- * Always-available lead channels.
- *
- * Desktop: a small floating WhatsApp button, bottom right. It never opens
- * itself or pops a chat bubble; it waits to be clicked.
- *
- * Mobile: a sticky bottom bar with Call, WhatsApp, and Request Quote. The
- * floating button is hidden there so the two never overlap. The footer
- * carries matching bottom padding so the bar never covers its last line.
+ * Always-available lead channels: a floating WhatsApp button on desktop, and a
+ * sticky Call / WhatsApp / Request Quote bar on mobile. The footer has matching
+ * bottom padding so the bar never covers it.
  */
 export function LeadChannels() {
   const pathname = usePathname();

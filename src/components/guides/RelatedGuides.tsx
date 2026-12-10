@@ -9,10 +9,7 @@ interface RelatedGuidesProps {
   className?: string;
 }
 
-// Chip links from product and application pages to the guides that cover
-// them, in the same pill style as the Applications links on a product page.
-// The anchor text is the guide title, which is also what tells search engines
-// what the guide is about.
+// Pill links from product and application pages to the guides that cover them.
 export function RelatedGuides({ guides, className = 'bg-white py-16' }: RelatedGuidesProps) {
   if (guides.length === 0) return null;
 

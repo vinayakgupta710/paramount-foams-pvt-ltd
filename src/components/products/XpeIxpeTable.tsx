@@ -1,9 +1,7 @@
 import Link from 'next/link';
 
-// XPE vs IXPE, side by side. Figures are the published specs from the two
-// product pages (src/data/products.ts); update both together. Neither column
-// is styled as the "winner": both are ours, and each is the right answer for
-// a different job.
+// XPE vs IXPE, side by side. Figures come from src/data/products.ts; update both
+// together.
 const rows: { label: string; xpe: string; ixpe: string }[] = [
   { label: 'Cross-linking', xpe: 'Chemical, foamed continuously at high temperature', ixpe: 'Electron beam (irradiation) before foaming' },
   { label: 'Cell structure', xpe: 'Uniform closed cell', ixpe: 'Finer, more uniform closed cell, smoother surface' },

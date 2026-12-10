@@ -8,11 +8,8 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { CheckCircle } from 'lucide-react';
 import { pageMetadata, SITE_NAME } from '@/lib/site';
 
-// This page is about the company, not the products. It used to describe itself
-// as an "XPE and XLPE foam manufacturer" in its description and an H2, and
-// Search Console showed it outranking the XPE/XLPE product page for "xpe foam
-// manufacturer". Product terms belong on product pages; here they are links
-// to those pages, so this page passes its relevance on instead of competing.
+// This page is about the company. Product terms here link to the product pages
+// instead of competing with them in search.
 const TITLE = 'About Us';
 const DESCRIPTION =
   'Paramount Foams Pvt Ltd was incorporated in 2000 and was among the first companies to make cross-linked polyethylene foam in India. Our story, our Sonipat plant, and the Insulogy brand.';

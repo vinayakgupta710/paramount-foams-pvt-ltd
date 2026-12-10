@@ -7,11 +7,8 @@ export function cn(...inputs: ClassValue[]) {
 
 /**
  * Classes for the "stretched link" card pattern. Only the card title is the
- * <a>; its ::after pseudo-element is stretched over the nearest positioned
- * ancestor (the card, which must be `relative`) so the whole card stays
- * clickable. Wrapping an entire card in one <a> made screen readers announce
- * the image alt, title, and every paragraph as a single link name, which is
- * how "Construction Construction" came to be read out.
+ * <a>; its ::after is stretched over the card (which must be `relative`) so the
+ * whole card is clickable without screen readers reading the card twice.
  */
 export const stretchedLink =
   "after:absolute after:inset-0 after:z-[1] after:content-[''] focus-visible:outline-none";

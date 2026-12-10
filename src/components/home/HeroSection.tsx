@@ -24,9 +24,7 @@ export function HeroSection() {
           <span className="text-white/90 text-sm font-medium">Made in India, since 2000</span>
         </div>
 
-        {/* The H1 carries the search a B2B buyer actually types. The old
-            headline ("Engineered foam, built to perform.") said nothing a
-            search engine could match, so it stays on as the tagline below. */}
+        {/* The H1 carries the term B2B buyers search; the tagline sits below. */}
         <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
           XPE &amp; XLPE cross-linked foam{' '}
           <span className="text-accent">manufacturer in India</span>

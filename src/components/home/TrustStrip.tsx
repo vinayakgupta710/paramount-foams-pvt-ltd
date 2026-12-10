@@ -10,8 +10,7 @@ import { products } from '@/data/products';
 // certification, UL 94, BIS, annual production capacity, number of clients
 // served, and client logos. A B2B buyer who checks one unsupported claim
 // stops trusting all of them. Add them here once the certificates or figures
-// are in hand (see the commented-out StatsBar and TrustedBySection for the
-// old placeholders, which were never verified).
+// are in hand.
 const metrics = [
   { value: '2000', label: 'Incorporated, among the first XLPE makers in India' },
   { value: `${products.length}`, label: 'Grades and formats in production' },

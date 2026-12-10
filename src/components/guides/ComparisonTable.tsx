@@ -6,22 +6,14 @@ interface ComparisonTableProps {
   comparison: GuideComparison;
 }
 
-// Table styling follows ParameterTable on the product pages; the two
-// "choose when" cards follow the comparison block on the applications pages.
-// Both lists use a tick: the point of these pages is that each material is
-// the right answer somewhere, not that one side is all crosses.
-//
 // Labels are stored mid-sentence ("thermocol (EPS)", "XLPE foam") so they read
-// correctly inside "Choose ... when"; the table headers capitalise the first
-// letter in CSS.
+// correctly inside "Choose ... when"; the table headers capitalise them in CSS.
 export function ComparisonTable({ comparison }: ComparisonTableProps) {
   const { ourLabel, theirLabel, rows, chooseOurs, chooseTheirs } = comparison;
 
   return (
     <div className="space-y-10">
-      {/* Phones get one stacked card per property instead of the table. A
-          sideways-scrolling table hides the second material's column, which on
-          a comparison page is the column the reader came for. */}
+      {/* Phones get one stacked card per property, so neither column scrolls out of view. */}
       <ScrollReveal className="md:hidden">
         <div className="divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white">
           {rows.map((row) => (
